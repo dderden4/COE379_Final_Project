@@ -26,7 +26,6 @@ The goal of this project is to make planning a college semester easy by developi
   - E.g. (Safety Property): A schedule will only be considered valid if and only if all prerequisites are complete, the total credit hours for the semester are less than or equal to the maximum required hours and greater than or equal to the minimum required hours, and there are no overlapping class times.
 
 ## Architecture Diagram
-## System Architecture
 
 ```mermaid
 flowchart TD
