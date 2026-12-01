@@ -25,6 +25,28 @@ The goal of this project is to make planning a college semester easy by developi
 - **Formal Methods Components:** Verifies that a given schedule is valid if prerequisites are fulfilled, the credit hours fall within given bounds, and there are no scheduling conflicts.
   - E.g. (Safety Property): A schedule will only be considered valid if and only if all prerequisites are complete, the total credit hours for the semester are less than or equal to the maximum required hours and greater than or equal to the minimum required hours, and there are no overlapping class times.
 
+## Architecture Diagram
+## System Architecture
+
+```mermaid
+flowchart TD
+    A[Student input: academic record and preferences] --> B[LLM planning agent]
+    C[Trusted course catalog: synthetic or permitted UT data] --> D[Embedding-based course retrieval]
+    B -->|Course search tool calls| D
+    D -->|Matching course IDs and details| B
+    B --> E[Untrusted candidate schedule: structured JSON and course IDs]
+    E --> F[Formal Methods verifier]
+    C --> F
+    A -->|Trusted academic record and credit limits| F
+    F --> G{Verification passed?}
+    G -->|Yes| H[Display verified schedule in user interface]
+    G -->|No| I[Identify constraint violations]
+    I --> J{Retry limit reached?}
+    J -->|No: return feedback| B
+    J -->|Yes| K[Report that no verified schedule was generated]
+    F -->|Parsing error or verifier failure| K
+```
+
 ## Expected Deliverables
 
 - Data Collection
