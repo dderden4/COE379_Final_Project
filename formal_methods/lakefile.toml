@@ -1,0 +1,10 @@
+name = "schedule_verifier"
+version = "0.1.0"
+defaultTargets = ["schedule_verifier"]
+
+[[lean_lib]]
+name = "ScheduleVerifier"
+
+[[lean_exe]]
+name = "schedule_verifier"
+root = "Main"
