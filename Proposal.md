@@ -27,24 +27,64 @@ The goal of this project is to make planning a college semester easy by developi
 
 ## Architecture Diagram
 
+The system combines an LLM-based planning pipeline with a formal verification component written in Lean 4. The course catalog is treated as trusted data, while AI-generated candidate schedules must be verified before being presented to the student.
+
 ```mermaid
 flowchart TD
-    A[Student input: academic record and preferences] --> B[LLM planning agent]
-    C[Trusted course catalog: synthetic or permitted UT data] --> D[Embedding-based course retrieval]
-    B -->|Course search tool calls| D
-    D -->|Matching course IDs and details| B
-    B --> E[Untrusted candidate schedule: structured JSON and course IDs]
-    E --> F[Formal Methods verifier]
-    C --> F
-    A -->|Trusted academic record and credit limits| F
-    F --> G{Verification passed?}
-    G -->|Yes| H[Display verified schedule in user interface]
-    G -->|No| I[Identify constraint violations]
-    I --> J{Retry limit reached?}
-    J -->|No: return feedback| B
-    J -->|Yes| K[Report that no verified schedule was generated]
-    F -->|Parsing error or verifier failure| K
+    A["Student Input: Academic Record and Preferences"]
+    B["Streamlit User Interface"]
+    C["Structured Input Parsing — Pydantic"]
+    D["Python Planning Pipeline — Qwen3:8B via Ollama"]
+    E["Embedding-Based Course Retrieval — Nomic Embed Text"]
+    F["Trusted Synthetic Course Catalog"]
+    G["Untrusted Candidate Schedule — JSON Section IDs"]
+    H["Lean 4 Schedule Verifier"]
+    I{"Verification Passed?"}
+    J["Display Verified Schedule"]
+    K["Identify Constraint Violations"]
+    L{"Retry Limit Reached?"}
+    M["Report No Verified Schedule Generated"]
+    N["Handle Parsing or Verifier Error"]
+
+    A --> B
+    B --> C
+    C --> D
+    D -->|"Retrieval request"| E
+    F --> E
+    E -->|"Relevant section IDs and details"| D
+    D -->|"Generate candidate"| G
+    G --> H
+    F --> H
+    C -->|"Academic record and credit limits"| H
+    H --> I
+    I -->|"Yes"| J
+    I -->|"No"| K
+    K --> L
+    L -->|"No: return feedback"| D
+    L -->|"Yes"| M
+    C -->|"Parsing failure"| N
+    H -->|"Verifier failure"| N
+    N --> M
 ```
+
+## Architecture Components
+
+- **User Interface:** Streamlit collects student information and displays verified schedules.
+- **AI Component:** Qwen3:8B interprets student preferences and proposes candidate schedules.
+- **Retrieval Component:** Nomic embeddings identify relevant courses from the trusted catalog.
+- **Structured Data:** Pydantic validates structured inputs and model outputs.
+- **Formal Methods Component:** Lean 4 verifies prerequisites, credit-hour limits, scheduling conflicts, duplicate courses, valid meeting times, and recognized section IDs.
+- **Bounded Revision Loop:** Rejected candidates are returned to the LLM with constraint violations for revision within a limited number of attempts.
+- **Failure Handling:** If no verified schedule can be generated, the system reports failure instead of returning an invalid schedule.
+
+## Safety Property
+
+Every schedule accepted by the formal verifier satisfies all modeled scheduling constraints, assuming the supplied catalog and student records are accurate.
+
+## AI Usage Disclosure
+
+ChatGPT assisted with updating and formatting the architecture diagram to reflect the implemented system components.
+
 
 ## Expected Deliverables
 
