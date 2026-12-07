@@ -1,0 +1,573 @@
+[
+    {
+        "course_id": "ECE107H",
+        "reason": "Unparsed prerequisites",
+        "text": null
+    },
+    {
+        "course_id": "ECE411",
+        "section_id": "17885",
+        "reason": "Unrecognized meeting details: JIA, Y 0"
+    },
+    {
+        "course_id": "ECE411",
+        "section_id": "17895",
+        "reason": "Unrecognized meeting details: JIA, Y /"
+    },
+    {
+        "course_id": "ECE111S",
+        "reason": "Unparsed prerequisites",
+        "text": null
+    },
+    {
+        "course_id": "ECE312",
+        "section_id": "17910",
+        "reason": "Section requires manual review"
+    },
+    {
+        "course_id": "ECE412",
+        "section_id": "17927",
+        "reason": "Section requires manual review"
+    },
+    {
+        "course_id": "ECE312H",
+        "section_id": "17935",
+        "reason": "Section requires manual review"
+    },
+    {
+        "course_id": "ECE312H",
+        "section_id": "17940",
+        "reason": "Section requires manual review"
+    },
+    {
+        "course_id": "ECE316",
+        "section_id": "17985",
+        "reason": "Unrecognized meeting details: 0"
+    },
+    {
+        "course_id": "ECE316",
+        "section_id": "17995",
+        "reason": "Unrecognized meeting details: 1"
+    },
+    {
+        "course_id": "ECE316",
+        "section_id": "18005",
+        "reason": "Unrecognized meeting details: 716"
+    },
+    {
+        "course_id": "ECE316",
+        "section_id": "18015",
+        "reason": "Unrecognized meeting details: E f CJ 1.214 ORSHANSKY, M E"
+    },
+    {
+        "course_id": "ECE319H",
+        "section_id": "18060",
+        "reason": "Unrecognized meeting details: E"
+    },
+    {
+        "course_id": "ECE419H",
+        "section_id": "18077",
+        "reason": "Invalid hour: 2020P"
+    },
+    {
+        "course_id": "ECE419K",
+        "section_id": "18137",
+        "reason": "Unrecognized meeting details: 0"
+    },
+    {
+        "course_id": "ECE419K",
+        "section_id": "18139",
+        "reason": "Unrecognized meeting details: /"
+    },
+    {
+        "course_id": "ECE419K",
+        "section_id": "18142",
+        "reason": "Section requires manual review"
+    },
+    {
+        "course_id": "ECE325",
+        "section_id": "18170",
+        "reason": "Section requires manual review"
+    },
+    {
+        "course_id": "ECE325",
+        "reason": "No valid sections"
+    },
+    {
+        "course_id": "ECE125S",
+        "section_id": "18180",
+        "reason": "Section requires manual review"
+    },
+    {
+        "course_id": "ECE125S",
+        "reason": "No valid sections"
+    },
+    {
+        "course_id": "ECE333T",
+        "section_id": "18190",
+        "reason": "Section requires manual review"
+    },
+    {
+        "course_id": "ECE333T",
+        "section_id": "18205",
+        "reason": "Section requires manual review"
+    },
+    {
+        "course_id": "ECE333T",
+        "section_id": "18209",
+        "reason": "Section requires manual review"
+    },
+    {
+        "course_id": "ECE445L",
+        "section_id": "18265",
+        "reason": "Section requires manual review"
+    },
+    {
+        "course_id": "ECE445L",
+        "section_id": "18270",
+        "reason": "Unrecognized meeting details: E"
+    },
+    {
+        "course_id": "ECE445M",
+        "section_id": "18285",
+        "reason": "Invalid hour: 3320P"
+    },
+    {
+        "course_id": "ECE445M",
+        "section_id": "18295",
+        "reason": "Section requires manual review"
+    },
+    {
+        "course_id": "ECE445S",
+        "section_id": "18300",
+        "reason": "Section requires manual review"
+    },
+    {
+        "course_id": "ECE445S",
+        "reason": "Unparsed prerequisites",
+        "text": "Electrical and Computer Engineering 312 (or Electrical Engineering 312) or 312H (or Electri- /cal Engineering 312H) and 319K (or Electrical Engineering 319K) or 319H (or Electrical Engineering 319H) with a grade of at least Cin each; Biomedical Engineering 1343, Electrical and Computer Engineering 313 (or Electrical Engineering 313),or 313H with a grade of at least C-; credit with a grade of at least Cor registration for Aerospace Engineering 333T, Biomedical Engineering 333T, Chemical Engineering 333T, Civil Engineering 333T, Electrical and Computer Engineering 333T (or Electrical Engi- 0neering 333T), Engineering Studies 333T, Mechanical Engineering 333T, Petroleum and Geosystems Engineering 333T or Business Administration 324H; and credit with a grade of at least Cor registration for Biomedical Engineering 335, Electrical and Computer Engineering 351K (or Electrical Engineering 351K), or 351H."
+    },
+    {
+        "course_id": "ECE360",
+        "section_id": "18340",
+        "reason": "Section requires manual review"
+    },
+    {
+        "course_id": "ECE360",
+        "reason": "No valid sections"
+    },
+    {
+        "course_id": "ECE460",
+        "section_id": "18345",
+        "reason": "Section requires manual review"
+    },
+    {
+        "course_id": "ECE460",
+        "reason": "No valid sections"
+    },
+    {
+        "course_id": "ECE460J",
+        "reason": "Unparsed prerequisites",
+        "text": "The following with a grade of at least Cin each: Biomedical Engineering 343 or Electrical and Computer Engineering 313 (or Electrical Engineering 3103), or 313H; and Biomedical Engineering 335, Electrical and Computer Engineering 351K (or Electrical Engineering 351K), 351H, or Mathematics 362K; and Mathematics 340L or 311. Credit with a grade of at least Cor registration for Aerospace Engineering 333T, Biomedical Engineering 333T, Chemical Engineering 333T, Civil/ Engineering 333T, Electrical and Computer Engineering 333T (or Electrical Engineering 333T), Engineering Studies 333T, Mechanical Engineering 333T, Petroleum and Geosystem Engineering 333T, or BusinessAdministration 324H."
+    },
+    {
+        "course_id": "ECE460M",
+        "section_id": "18375",
+        "reason": "Section requires manual review"
+    },
+    {
+        "course_id": "ECE460M",
+        "reason": "Unparsed prerequisites",
+        "text": null
+    },
+    {
+        "course_id": "ECE360P",
+        "section_id": "18410",
+        "reason": "Section requires manual review"
+    },
+    {
+        "course_id": "ECE360P",
+        "reason": "No valid sections"
+    },
+    {
+        "course_id": "ECE361E",
+        "reason": "Unparsed prerequisites",
+        "text": null
+    },
+    {
+        "course_id": "ECE461L",
+        "section_id": "18425",
+        "reason": "Section requires manual review"
+    },
+    {
+        "course_id": "ECE462L",
+        "section_id": "18470",
+        "reason": "Unrecognized meeting details: 0"
+    },
+    {
+        "course_id": "ECE464K",
+        "section_id": "18510",
+        "reason": "Section requires manual review"
+    },
+    {
+        "course_id": "ECE464K",
+        "section_id": "18520",
+        "reason": "Section requires manual review"
+    },
+    {
+        "course_id": "ECE374N",
+        "reason": "Unparsed prerequisites",
+        "text": "Upper-division standing; Electrical and Computer Engineering 351M (or Electrical Engineering 351M) or 445S (or ElectricalEngineering 351M); Biomedical Engineering 214L, Electrical and Computer Engineering 461P (or Electrical Engineering 461P) or 460J (or ElectricalEngineering 460J); and consent of instructor. meets with BME 384J, ECE 385J (TOPIC 1)."
+    },
+    {
+        "course_id": "ECE381K",
+        "section_id": "18565",
+        "reason": "Section requires manual review"
+    },
+    {
+        "course_id": "ECE381K",
+        "section_id": "18570",
+        "reason": "Section requires manual review"
+    },
+    {
+        "course_id": "ECE381K",
+        "reason": "Unparsed prerequisites",
+        "text": "Graduate standing; additional prerequisites vary with topic."
+    },
+    {
+        "course_id": "ECE381V",
+        "section_id": "18580",
+        "reason": "Section requires manual review"
+    },
+    {
+        "course_id": "ECE381V",
+        "section_id": "18585",
+        "reason": "Section requires manual review"
+    },
+    {
+        "course_id": "ECE381V",
+        "reason": "No valid sections"
+    },
+    {
+        "course_id": "ECE382C",
+        "section_id": "18590",
+        "reason": "Section requires manual review"
+    },
+    {
+        "course_id": "ECE382C",
+        "section_id": "18595",
+        "reason": "Section requires manual review"
+    },
+    {
+        "course_id": "ECE382C",
+        "section_id": "18600",
+        "reason": "Section requires manual review"
+    },
+    {
+        "course_id": "ECE382M",
+        "section_id": "18610",
+        "reason": "Section requires manual review"
+    },
+    {
+        "course_id": "ECE382M",
+        "section_id": "18615",
+        "reason": "Section requires manual review"
+    },
+    {
+        "course_id": "ECE382M",
+        "section_id": "18620",
+        "reason": "Section requires manual review"
+    },
+    {
+        "course_id": "ECE382N",
+        "section_id": "18630",
+        "reason": "Section requires manual review"
+    },
+    {
+        "course_id": "ECE382N",
+        "reason": "Unparsed prerequisites",
+        "text": "Graduate standing."
+    },
+    {
+        "course_id": "ECE382V",
+        "section_id": "18640",
+        "reason": "Section requires manual review"
+    },
+    {
+        "course_id": "ECE382V",
+        "section_id": "18645",
+        "reason": "Section requires manual review"
+    },
+    {
+        "course_id": "ECE382V",
+        "section_id": "18650",
+        "reason": "Section requires manual review"
+    },
+    {
+        "course_id": "ECE382V",
+        "reason": "Unparsed prerequisites",
+        "text": "Graduate standing."
+    },
+    {
+        "course_id": "ECE383V",
+        "section_id": "18665",
+        "reason": "Section requires manual review"
+    },
+    {
+        "course_id": "ECE384N",
+        "section_id": "18675",
+        "reason": "Section requires manual review"
+    },
+    {
+        "course_id": "ECE384N",
+        "section_id": "18680",
+        "reason": "Section requires manual review"
+    },
+    {
+        "course_id": "ECE385J",
+        "section_id": "18690",
+        "reason": "Section requires manual review"
+    },
+    {
+        "course_id": "ECE385J",
+        "reason": "Unparsed prerequisites",
+        "text": "Graduate standsing in engineering and consent of instructor. Additional prerequisite: Course in Data Mining or Data Science Principles and course in Digital Signal Processing or equivalent; or consent of instructor. meets with BME 384J, ECE 374N."
+    },
+    {
+        "course_id": "ECE394",
+        "section_id": "18715",
+        "reason": "Invalid hour: 3020P"
+    },
+    {
+        "course_id": "ECE394",
+        "section_id": "18720",
+        "reason": "Section requires manual review"
+    },
+    {
+        "course_id": "ECE394J",
+        "reason": "Unparsed prerequisites",
+        "text": "Graduate standing."
+    },
+    {
+        "course_id": "ECE396K",
+        "section_id": "18750",
+        "reason": "Section requires manual review"
+    },
+    {
+        "course_id": "ECE396K",
+        "section_id": "18755",
+        "reason": "Section requires manual review"
+    },
+    {
+        "course_id": "ECE396K",
+        "reason": "Unparsed prerequisites",
+        "text": "Graduate standing and consent of instructor. Additional prerequisite: Knowledge in solidstate electronic devices. meets with ECE 440."
+    },
+    {
+        "course_id": "ECE197C",
+        "section_id": "18770",
+        "reason": "Section requires manual review"
+    },
+    {
+        "course_id": "ECE197C",
+        "reason": "No valid sections"
+    },
+    {
+        "course_id": "ECE297C",
+        "section_id": "18775",
+        "reason": "Section requires manual review"
+    },
+    {
+        "course_id": "ECE297C",
+        "reason": "No valid sections"
+    },
+    {
+        "course_id": "ECE397C",
+        "section_id": "18780",
+        "reason": "Section requires manual review"
+    },
+    {
+        "course_id": "ECE397C",
+        "reason": "No valid sections"
+    },
+    {
+        "course_id": "ECE697C",
+        "section_id": "18785",
+        "reason": "Section requires manual review"
+    },
+    {
+        "course_id": "ECE697C",
+        "reason": "No valid sections"
+    },
+    {
+        "course_id": "ECE997C",
+        "section_id": "18790",
+        "reason": "Section requires manual review"
+    },
+    {
+        "course_id": "ECE997C",
+        "reason": "No valid sections"
+    },
+    {
+        "course_id": "ECE197M",
+        "section_id": "18795",
+        "reason": "Section requires manual review"
+    },
+    {
+        "course_id": "ECE197M",
+        "reason": "No valid sections"
+    },
+    {
+        "course_id": "ECE397M",
+        "section_id": "18800",
+        "reason": "Section requires manual review"
+    },
+    {
+        "course_id": "ECE397M",
+        "reason": "No valid sections"
+    },
+    {
+        "course_id": "ECE698A",
+        "section_id": "18805",
+        "reason": "Section requires manual review"
+    },
+    {
+        "course_id": "ECE698A",
+        "reason": "No valid sections"
+    },
+    {
+        "course_id": "ECE698B",
+        "section_id": "18810",
+        "reason": "Section requires manual review"
+    },
+    {
+        "course_id": "ECE698B",
+        "reason": "No valid sections"
+    },
+    {
+        "course_id": "ECE398R",
+        "section_id": "18815",
+        "reason": "Section requires manual review"
+    },
+    {
+        "course_id": "ECE398R",
+        "section_id": "18820",
+        "reason": "Section requires manual review"
+    },
+    {
+        "course_id": "ECE398R",
+        "reason": "No valid sections"
+    },
+    {
+        "course_id": "ECE398T",
+        "section_id": "18825",
+        "reason": "Section requires manual review"
+    },
+    {
+        "course_id": "ECE398T",
+        "reason": "No valid sections"
+    },
+    {
+        "course_id": "ECE399W",
+        "section_id": "18830",
+        "reason": "Section requires manual review"
+    },
+    {
+        "course_id": "ECE399W",
+        "reason": "No valid sections"
+    },
+    {
+        "course_id": "ECE499W",
+        "section_id": "18835",
+        "reason": "Section requires manual review"
+    },
+    {
+        "course_id": "ECE499W",
+        "reason": "No valid sections"
+    },
+    {
+        "course_id": "ECE599W",
+        "section_id": "18840",
+        "reason": "Section requires manual review"
+    },
+    {
+        "course_id": "ECE599W",
+        "reason": "No valid sections"
+    },
+    {
+        "course_id": "ECE699W",
+        "section_id": "18845",
+        "reason": "Section requires manual review"
+    },
+    {
+        "course_id": "ECE699W",
+        "reason": "No valid sections"
+    },
+    {
+        "course_id": "ECE799W",
+        "section_id": "18850",
+        "reason": "Section requires manual review"
+    },
+    {
+        "course_id": "ECE799W",
+        "reason": "No valid sections"
+    },
+    {
+        "course_id": "ECE899W",
+        "section_id": "18855",
+        "reason": "Section requires manual review"
+    },
+    {
+        "course_id": "ECE899W",
+        "reason": "No valid sections"
+    },
+    {
+        "course_id": "ECE999W",
+        "section_id": "18860",
+        "reason": "Section requires manual review"
+    },
+    {
+        "course_id": "ECE999W",
+        "reason": "No valid sections"
+    },
+    {
+        "course_id": "ECE312",
+        "reason": "Duplicate course removed"
+    },
+    {
+        "course_id": "ECE412",
+        "reason": "Duplicate course removed"
+    },
+    {
+        "course_id": "ECE312H",
+        "reason": "Duplicate course removed"
+    },
+    {
+        "course_id": "ECE412H",
+        "reason": "Duplicate course removed"
+    },
+    {
+        "course_id": "ECE319H",
+        "reason": "Duplicate course removed"
+    },
+    {
+        "course_id": "ECE419H",
+        "reason": "Duplicate course removed"
+    },
+    {
+        "course_id": "ECE319K",
+        "reason": "Duplicate course removed"
+    },
+    {
+        "course_id": "ECE419K",
+        "reason": "Duplicate course removed"
+    },
+    {
+        "course_id": "ECE319K",
+        "reason": "Duplicate course removed"
+    },
+    {
+        "course_id": "ECE419K",
+        "reason": "Duplicate course removed"
+    }
+]

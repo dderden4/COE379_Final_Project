@@ -1,0 +1,4988 @@
+[
+    {
+        "course_id": "ECE402",
+        "department": "ECE",
+        "title": "INTRO ELECTRICAL ENGINEERING",
+        "description": "Examine the scope and nature of professional activities of electrical engineers, including problem-solving techniques; analysis and design methods; engineering professional ethics; analysis of analog resistive circuits, including Thevenin/Norton equivalents, mesh analysis, and nodal analysis; and operational amplifiers (DC response). Only one of the following may be counted: Electrical and Computer Engineering 302, 302H, Electrical Engineering 302, 302H.",
+        "credit_hours": 4,
+        "semester": "Spring 2027",
+        "prerequisites": [],
+        "sections": [
+            {
+                "section_id": "17842",
+                "instructor": "TELANG, N",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "M",
+                            "W"
+                        ],
+                        "start_time": "13:30:00",
+                        "end_time": "15:00:00",
+                        "location": "BUR 134"
+                    },
+                    {
+                        "days": [
+                            "F"
+                        ],
+                        "start_time": "14:00:00",
+                        "end_time": "16:00:00",
+                        "location": "EER 1.826"
+                    }
+                ]
+            },
+            {
+                "section_id": "17843",
+                "instructor": "TELANG, N",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "M",
+                            "W"
+                        ],
+                        "start_time": "13:30:00",
+                        "end_time": "15:00:00",
+                        "location": "BUR 134"
+                    },
+                    {
+                        "days": [
+                            "F"
+                        ],
+                        "start_time": "12:00:00",
+                        "end_time": "14:00:00",
+                        "location": "EER 1.826"
+                    }
+                ]
+            },
+            {
+                "section_id": "17844",
+                "instructor": "TELANG, N",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "M",
+                            "W"
+                        ],
+                        "start_time": "13:30:00",
+                        "end_time": "15:00:00",
+                        "location": "BUR 134"
+                    },
+                    {
+                        "days": [
+                            "F"
+                        ],
+                        "start_time": "10:00:00",
+                        "end_time": "12:00:00",
+                        "location": "EER 1.826"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_id": "ECE306",
+        "department": "ECE",
+        "title": "INTRODUCTION TO COMPUTING",
+        "description": "Introduction to computing including bits and operations on bits, number formats, arithmetic and logic operations, and digital logic. Explore theVon Neumann model of processing including memory, arithmetic logic unit, registers, and instruction decoding and execution. Examine structured programming and debugging, machine and assembly language programming, the structure of an assembler, physical input/output through device registers, subroutine call/return; trap instruction, stacks and applications of stacks. Only one of the following may be counted: Biomedical Engineering 306, Electrical and Computer Engineering 306, 306H, Electrical Engineering 306, 306H.",
+        "credit_hours": 3,
+        "semester": "Spring 2027",
+        "prerequisites": [],
+        "sections": [
+            {
+                "section_id": "17845",
+                "instructor": "TELANG, N",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "M",
+                            "W"
+                        ],
+                        "start_time": "15:00:00",
+                        "end_time": "16:30:00",
+                        "location": null
+                    },
+                    {
+                        "days": [
+                            "F"
+                        ],
+                        "start_time": "09:00:00",
+                        "end_time": "10:00:00",
+                        "location": null
+                    }
+                ]
+            },
+            {
+                "section_id": "17850",
+                "instructor": "TELANG, N",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "M",
+                            "W"
+                        ],
+                        "start_time": "15:00:00",
+                        "end_time": "16:30:00",
+                        "location": null
+                    },
+                    {
+                        "days": [
+                            "F"
+                        ],
+                        "start_time": "10:00:00",
+                        "end_time": "11:00:00",
+                        "location": null
+                    }
+                ]
+            },
+            {
+                "section_id": "17855",
+                "instructor": "TELANG, N",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "M",
+                            "W"
+                        ],
+                        "start_time": "15:00:00",
+                        "end_time": "16:30:00",
+                        "location": null
+                    },
+                    {
+                        "days": [
+                            "F"
+                        ],
+                        "start_time": "11:00:00",
+                        "end_time": "12:00:00",
+                        "location": null
+                    }
+                ]
+            },
+            {
+                "section_id": "17860",
+                "instructor": "TELANG, N",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "M",
+                            "W"
+                        ],
+                        "start_time": "15:00:00",
+                        "end_time": "16:30:00",
+                        "location": null
+                    },
+                    {
+                        "days": [
+                            "F"
+                        ],
+                        "start_time": "12:00:00",
+                        "end_time": "13:00:00",
+                        "location": null
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_id": "ECE406",
+        "department": "ECE",
+        "title": "INTRODUCTION TO COMPUTING",
+        "description": "Introduction to computing including bits and operations on bits, number formats, arithmetic and logic operations, and digital logic. Explore theVon Neumann model of processing including memory, arithmetic logic unit, registers, and instruction decoding and execution. Examine structured programming and debugging, machine and assembly language programming, the structure of an assembler, physical input/output through device registers, subroutine call/return; trap instruction, stacks and applications of stacks. Only one of the following may be counted: Biomedical Engineering 306, Electrical and Computer Engineering 306, 306H, Electrical Engineering 306, 306H.",
+        "credit_hours": 4,
+        "semester": "Spring 2027",
+        "prerequisites": [],
+        "sections": [
+            {
+                "section_id": "17861",
+                "instructor": "TELANG, N",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "M",
+                            "W"
+                        ],
+                        "start_time": "15:00:00",
+                        "end_time": "16:30:00",
+                        "location": "ACS 0.104"
+                    },
+                    {
+                        "days": [
+                            "F"
+                        ],
+                        "start_time": "12:00:00",
+                        "end_time": "13:00:00",
+                        "location": "ECJ 1.304"
+                    }
+                ]
+            },
+            {
+                "section_id": "17862",
+                "instructor": "TELANG, N",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "M",
+                            "W"
+                        ],
+                        "start_time": "15:00:00",
+                        "end_time": "16:30:00",
+                        "location": "ACS 0.104"
+                    },
+                    {
+                        "days": [
+                            "F"
+                        ],
+                        "start_time": "11:00:00",
+                        "end_time": "12:00:00",
+                        "location": "ECJ 1.304"
+                    }
+                ]
+            },
+            {
+                "section_id": "17863",
+                "instructor": "TELANG, N",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "M",
+                            "W"
+                        ],
+                        "start_time": "15:00:00",
+                        "end_time": "16:30:00",
+                        "location": "ACS 0.104"
+                    },
+                    {
+                        "days": [
+                            "F"
+                        ],
+                        "start_time": "10:00:00",
+                        "end_time": "11:00:00",
+                        "location": "ECJ 1.304"
+                    }
+                ]
+            },
+            {
+                "section_id": "17864",
+                "instructor": "TELANG, N",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "M",
+                            "W"
+                        ],
+                        "start_time": "15:00:00",
+                        "end_time": "16:30:00",
+                        "location": "ACS 0.104"
+                    },
+                    {
+                        "days": [
+                            "F"
+                        ],
+                        "start_time": "09:00:00",
+                        "end_time": "10:00:00",
+                        "location": "ECJ 1.304"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_id": "ECE107H",
+        "department": "ECE",
+        "title": "ENGINEERING LEADERSHIP: HONORS",
+        "description": "Offered on the letter-grade basis only. Explore different research areas in electrical and computer engineering and participate in community service projects within the discipline.",
+        "credit_hours": 1,
+        "semester": "Spring 2027",
+        "prerequisites": null,
+        "sections": [
+            {
+                "section_id": "17865",
+                "instructor": "TELANG, N",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "TH"
+                        ],
+                        "start_time": "13:00:00",
+                        "end_time": "14:00:00",
+                        "location": "EER 0.810"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_id": "ECE411",
+        "department": "ECE",
+        "title": "CIRCUIT THEORY",
+        "description": "Examine capacitance and inductance; firstand second-order transient circuit response, including operational amplifier circuits; sinusoidal steady state analysis; Bode plots; complex power in single and balanced three-phase systems; transformers; twoport networks (Z-parameters and Y-parameters); and computer-aided analysis and design. Only one of the following may be counted: Biomedical Engineering 311, Electrical and Computer Engineering 411, 411H, Electrical Engineering 411.",
+        "credit_hours": 4,
+        "semester": "Spring 2027",
+        "prerequisites": [
+            [
+                "ECE302"
+            ],
+            [
+                "ECE302H"
+            ]
+        ],
+        "sections": [
+            {
+                "section_id": "17870",
+                "instructor": "SWARTZLANDER, E",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "M",
+                            "W"
+                        ],
+                        "start_time": "13:30:00",
+                        "end_time": "15:00:00",
+                        "location": "EER 1.516"
+                    },
+                    {
+                        "days": [
+                            "T"
+                        ],
+                        "start_time": "11:00:00",
+                        "end_time": "13:00:00",
+                        "location": "EER 0.818"
+                    }
+                ]
+            },
+            {
+                "section_id": "17875",
+                "instructor": "SWARTZLANDER, E",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "M",
+                            "W"
+                        ],
+                        "start_time": "13:30:00",
+                        "end_time": "15:00:00",
+                        "location": "EER 1.516"
+                    },
+                    {
+                        "days": [
+                            "T"
+                        ],
+                        "start_time": "14:30:00",
+                        "end_time": "16:30:00",
+                        "location": "EER 0.818"
+                    }
+                ]
+            },
+            {
+                "section_id": "17880",
+                "instructor": "SWARTZLANDER, E",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "M",
+                            "W"
+                        ],
+                        "start_time": "13:30:00",
+                        "end_time": "15:00:00",
+                        "location": "EER 1.516"
+                    },
+                    {
+                        "days": [
+                            "T"
+                        ],
+                        "start_time": "16:30:00",
+                        "end_time": "18:30:00",
+                        "location": "EER 0.818"
+                    }
+                ]
+            },
+            {
+                "section_id": "17890",
+                "instructor": "JIA, Y",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "M",
+                            "W"
+                        ],
+                        "start_time": "15:00:00",
+                        "end_time": "16:30:00",
+                        "location": "ECJ 1.214"
+                    },
+                    {
+                        "days": [
+                            "M"
+                        ],
+                        "start_time": "16:30:00",
+                        "end_time": "18:30:00",
+                        "location": "EER 0.818"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_id": "ECE111S",
+        "department": "ECE",
+        "title": "TOOLS TO ENHANCE ACDMC SUCCESS 0",
+        "description": "Explore the components necessary to enhance academic success in engineering coursework including academic self-regulation, time management, self-discipline, goal-setting, weekly and semester planning, growth mindset, self-motivation, management of anxiety and stress, learning and1 memory, learning strategies, retrieval practices, and exam preparation. Only one of the following may be counted: Electrical and Computer Engineering 111S, Electrical Engineering 109K (Topic: Enhancing AcademicSuccess), 111S.",
+        "credit_hours": 1,
+        "semester": "Spring 2027",
+        "prerequisites": null,
+        "sections": [
+            {
+                "section_id": "17900",
+                "instructor": "TELANG, N",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "T"
+                        ],
+                        "start_time": "13:00:00",
+                        "end_time": "14:00:00",
+                        "location": "EER 0.810"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_id": "ECE312",
+        "department": "ECE",
+        "title": "SOFTWR DSGN AND IMPLEMENTATN I",
+        "description": "Explore basic problem solving, design and implementation techniques for imperative programming; structured programming in the C/C++ language; programming idioms. Examine softwareo design principles, including modularity, coupling and cohesion; software engineering tools; elementary data structures; and asymptotic analysis. Only one of the following may be counted: Electrical and Computer Engineering 312, 312H Electrical Engineering 312, 312H.",
+        "credit_hours": 3,
+        "semester": "Spring 2027",
+        "prerequisites": [
+            [
+                "BME306",
+                "ECE319K"
+            ],
+            [
+                "BME306",
+                "ECE319H"
+            ],
+            [
+                "ECE306",
+                "ECE319K"
+            ],
+            [
+                "ECE306",
+                "ECE319H"
+            ],
+            [
+                "ECE306H",
+                "ECE319K"
+            ],
+            [
+                "ECE306H",
+                "ECE319H"
+            ]
+        ],
+        "sections": [
+            {
+                "section_id": "17905",
+                "instructor": "SPEIGHT, E",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "M",
+                            "W"
+                        ],
+                        "start_time": "09:00:00",
+                        "end_time": "10:30:00",
+                        "location": null
+                    },
+                    {
+                        "days": [
+                            "W"
+                        ],
+                        "start_time": "10:00:00",
+                        "end_time": "11:00:00",
+                        "location": null
+                    }
+                ]
+            },
+            {
+                "section_id": "17915",
+                "instructor": "ZHAO, Z",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "M",
+                            "W"
+                        ],
+                        "start_time": "15:00:00",
+                        "end_time": "16:30:00",
+                        "location": null
+                    },
+                    {
+                        "days": [
+                            "M"
+                        ],
+                        "start_time": "11:00:00",
+                        "end_time": "12:00:00",
+                        "location": null
+                    }
+                ]
+            },
+            {
+                "section_id": "17920",
+                "instructor": "ZHAO, Z",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "M",
+                            "W"
+                        ],
+                        "start_time": "15:00:00",
+                        "end_time": "16:30:00",
+                        "location": null
+                    },
+                    {
+                        "days": [
+                            "M"
+                        ],
+                        "start_time": "12:00:00",
+                        "end_time": "13:00:00",
+                        "location": null
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_id": "ECE412",
+        "department": "ECE",
+        "title": "SOFTWR DSGN AND IMPLEMENTATN I",
+        "description": "Explore basic problem solving, design and implementation techniques for imperative programming; structured programming in the C/C++ language; programming idioms. Examine software design principles, including modularity, coupling and cohesion; software engineering tools; elementary data structures; and asymptotic analysis. Only one of the following may be counted: Electrical and Computer Engineering 312, 312H Electrical Engineering 312, 312H.",
+        "credit_hours": 4,
+        "semester": "Spring 2027",
+        "prerequisites": [
+            [
+                "BME306",
+                "ECE319K"
+            ],
+            [
+                "BME306",
+                "ECE319H"
+            ],
+            [
+                "ECE306",
+                "ECE319K"
+            ],
+            [
+                "ECE306",
+                "ECE319H"
+            ],
+            [
+                "ECE306H",
+                "ECE319K"
+            ],
+            [
+                "ECE306H",
+                "ECE319H"
+            ]
+        ],
+        "sections": [
+            {
+                "section_id": "17924",
+                "instructor": "BAKER, J",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "M",
+                            "W"
+                        ],
+                        "start_time": "15:00:00",
+                        "end_time": "16:30:00",
+                        "location": "ART 1.110"
+                    },
+                    {
+                        "days": [
+                            "M"
+                        ],
+                        "start_time": "14:00:00",
+                        "end_time": "15:00:00",
+                        "location": "EER 0.818"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_id": "ECE312H",
+        "department": "ECE",
+        "title": "SOFTWR DSGN/IMPLEMNTATN I: HON",
+        "description": "Explore basic problem solving, design and implementation techniques for imperative programming; structured programming in the C/C++ language; programming idioms. Examine software design principles, including modularity, coupling and cohesion; software engineering tools; elementary data structures; and asymptotic analysis. Only one of the following may be counted: Electrical and Computer Engineering 312, 312H, Electrical Engineering 312, 312H.",
+        "credit_hours": 3,
+        "semester": "Spring 2027",
+        "prerequisites": [
+            [
+                "BME306"
+            ],
+            [
+                "ECE306"
+            ],
+            [
+                "ECE306H"
+            ]
+        ],
+        "sections": [
+            {
+                "section_id": "17930",
+                "instructor": "SPEIGHT, E",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "M",
+                            "W"
+                        ],
+                        "start_time": "12:00:00",
+                        "end_time": "13:30:00",
+                        "location": null
+                    },
+                    {
+                        "days": [
+                            "TH"
+                        ],
+                        "start_time": "09:00:00",
+                        "end_time": "10:00:00",
+                        "location": null
+                    }
+                ]
+            },
+            {
+                "section_id": "17945",
+                "instructor": "SPEIGHT, E",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "M",
+                            "W"
+                        ],
+                        "start_time": "12:00:00",
+                        "end_time": "13:30:00",
+                        "location": null
+                    },
+                    {
+                        "days": [
+                            "TH"
+                        ],
+                        "start_time": "19:00:00",
+                        "end_time": "20:00:00",
+                        "location": null
+                    }
+                ]
+            },
+            {
+                "section_id": "17950",
+                "instructor": "SANTACRUZ, P",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "T",
+                            "TH"
+                        ],
+                        "start_time": "14:00:00",
+                        "end_time": "15:30:00",
+                        "location": null
+                    },
+                    {
+                        "days": [
+                            "TH"
+                        ],
+                        "start_time": "11:00:00",
+                        "end_time": "12:00:00",
+                        "location": null
+                    }
+                ]
+            },
+            {
+                "section_id": "17955",
+                "instructor": "SANTACRUZ, P",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "T",
+                            "TH"
+                        ],
+                        "start_time": "14:00:00",
+                        "end_time": "15:30:00",
+                        "location": null
+                    },
+                    {
+                        "days": [
+                            "TH"
+                        ],
+                        "start_time": "12:00:00",
+                        "end_time": "13:00:00",
+                        "location": null
+                    }
+                ]
+            },
+            {
+                "section_id": "17960",
+                "instructor": "SANTACRUZ, P",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "T",
+                            "TH"
+                        ],
+                        "start_time": "14:00:00",
+                        "end_time": "15:30:00",
+                        "location": null
+                    },
+                    {
+                        "days": [
+                            "TH"
+                        ],
+                        "start_time": "17:00:00",
+                        "end_time": "18:00:00",
+                        "location": null
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_id": "ECE412H",
+        "department": "ECE",
+        "title": "SOFTWR DSGN/IMPLEMNTATN I: HON",
+        "description": "Explore basic problem solving, design and implementation techniques for imperative programming; structured programming in the C/C++ language; programming idioms. Examine software design principles, including modularity, coupling and cohesion; software engineering tools; elementary data structures; and asymptotic analysis. Only one of the following may be counted: Electrical and Computer Engineering 312, 312H, H, Electrical Engineering 312, 312H.",
+        "credit_hours": 4,
+        "semester": "Spring 2027",
+        "prerequisites": [
+            [
+                "BME306"
+            ],
+            [
+                "ECE306"
+            ],
+            [
+                "ECE306H"
+            ]
+        ],
+        "sections": [
+            {
+                "section_id": "17961",
+                "instructor": "SANTACRUZ, P",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "T",
+                            "TH"
+                        ],
+                        "start_time": "14:00:00",
+                        "end_time": "15:30:00",
+                        "location": "PMA 5.104"
+                    },
+                    {
+                        "days": [
+                            "TH"
+                        ],
+                        "start_time": "12:00:00",
+                        "end_time": "13:00:00",
+                        "location": "EER 0.818"
+                    }
+                ]
+            },
+            {
+                "section_id": "17962",
+                "instructor": "SANTACRUZ, P",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "T",
+                            "TH"
+                        ],
+                        "start_time": "14:00:00",
+                        "end_time": "15:30:00",
+                        "location": "PMA 5.104"
+                    },
+                    {
+                        "days": [
+                            "TH"
+                        ],
+                        "start_time": "11:00:00",
+                        "end_time": "12:00:00",
+                        "location": "EER 0.818"
+                    }
+                ]
+            },
+            {
+                "section_id": "17963",
+                "instructor": "SANTACRUZ, P",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "T",
+                            "TH"
+                        ],
+                        "start_time": "14:00:00",
+                        "end_time": "15:30:00",
+                        "location": "PMA 5.104"
+                    },
+                    {
+                        "days": [
+                            "TH"
+                        ],
+                        "start_time": "18:00:00",
+                        "end_time": "19:00:00",
+                        "location": "EER 0.818"
+                    }
+                ]
+            },
+            {
+                "section_id": "17964",
+                "instructor": "SANTACRUZ, P",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "T",
+                            "TH"
+                        ],
+                        "start_time": "14:00:00",
+                        "end_time": "15:30:00",
+                        "location": "PMA 5.104"
+                    },
+                    {
+                        "days": [
+                            "TH"
+                        ],
+                        "start_time": "17:00:00",
+                        "end_time": "18:00:00",
+                        "location": "EER 0.818"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_id": "ECE313",
+        "department": "ECE",
+        "title": "LINEAR SYSTEMS AND SIGNALS",
+        "description": "Examine representation of signals and systems; system properties; sampling; Laplace and z-transforms; transfer functions and frequency response; convolution; stability; Fourier transform; feedback; and control applications. Explore computer analysis us- E ing MATLAB or Python. Only one of the following may be counted: Biomedical Engineering 343, Electrical and Computer Engineering 313, 313H, Electrical Engineering 313.",
+        "credit_hours": 3,
+        "semester": "Spring 2027",
+        "prerequisites": [
+            [
+                "ECE302",
+                "M427J"
+            ],
+            [
+                "ECE302",
+                "M427K"
+            ],
+            [
+                "ECE302H",
+                "M427J"
+            ],
+            [
+                "ECE302H",
+                "M427K"
+            ]
+        ],
+        "sections": [
+            {
+                "section_id": "17970",
+                "instructor": "HALL, N",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "T",
+                            "TH"
+                        ],
+                        "start_time": "09:30:00",
+                        "end_time": "11:00:00",
+                        "location": "EER 1.516"
+                    }
+                ]
+            },
+            {
+                "section_id": "17975",
+                "instructor": "CHOWDHURY, S",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "M",
+                            "W"
+                        ],
+                        "start_time": "15:00:00",
+                        "end_time": "16:30:00",
+                        "location": "BUR 216"
+                    }
+                ]
+            },
+            {
+                "section_id": "17980",
+                "instructor": "SANTACRUZ, P",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "T",
+                            "TH"
+                        ],
+                        "start_time": "15:30:00",
+                        "end_time": "17:00:00",
+                        "location": "ECJ 1.214"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_id": "ECE316",
+        "department": "ECE",
+        "title": "DIGITAL LOGIC DESIGN",
+        "description": "Explore boolean algebra; analysis and design of combinational and sequential logic circuits; state machine design and state tables and graphs; simulation of combination- E al and sequential circuits; applications to computer design; and hardware description languages (HDLs) and field-programmable gate arrays (FPGAs). Electrical and Computer Engineering 316 and Electrical Engineering 316 may not both be counted.",
+        "credit_hours": 3,
+        "semester": "Spring 2027",
+        "prerequisites": [
+            [
+                "BME306"
+            ],
+            [
+                "CS429"
+            ],
+            [
+                "ECE306"
+            ],
+            [
+                "ECE306H"
+            ]
+        ],
+        "sections": [
+            {
+                "section_id": "17990",
+                "instructor": "KULKARNI, J",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "M",
+                            "W"
+                        ],
+                        "start_time": "10:30:00",
+                        "end_time": "12:00:00",
+                        "location": "BUR 224"
+                    },
+                    {
+                        "days": [
+                            "W"
+                        ],
+                        "start_time": "13:00:00",
+                        "end_time": "14:00:00",
+                        "location": "EER 0.716"
+                    }
+                ]
+            },
+            {
+                "section_id": "18000",
+                "instructor": "KULKARNI, J",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "M",
+                            "W"
+                        ],
+                        "start_time": "10:30:00",
+                        "end_time": "12:00:00",
+                        "location": "BUR 224"
+                    },
+                    {
+                        "days": [
+                            "W"
+                        ],
+                        "start_time": "15:00:00",
+                        "end_time": "16:00:00",
+                        "location": "EER 0.716"
+                    }
+                ]
+            },
+            {
+                "section_id": "18010",
+                "instructor": "ORSHANSKY, M",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "T",
+                            "TH"
+                        ],
+                        "start_time": "11:00:00",
+                        "end_time": "12:30:00",
+                        "location": "ECJ 1.214"
+                    },
+                    {
+                        "days": [
+                            "W"
+                        ],
+                        "start_time": "11:00:00",
+                        "end_time": "12:00:00",
+                        "location": "EER 0.716"
+                    }
+                ]
+            },
+            {
+                "section_id": "18020",
+                "instructor": "ORSHANSKY, M",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "T",
+                            "TH"
+                        ],
+                        "start_time": "11:00:00",
+                        "end_time": "12:30:00",
+                        "location": "ECJ 1.214"
+                    },
+                    {
+                        "days": [
+                            "TH"
+                        ],
+                        "start_time": "14:00:00",
+                        "end_time": "15:00:00",
+                        "location": "EER 0.716"
+                    }
+                ]
+            },
+            {
+                "section_id": "18025",
+                "instructor": "ORSHANSKY, M",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "T",
+                            "TH"
+                        ],
+                        "start_time": "12:30:00",
+                        "end_time": "14:00:00",
+                        "location": null
+                    },
+                    {
+                        "days": [
+                            "T"
+                        ],
+                        "start_time": "16:00:00",
+                        "end_time": "17:00:00",
+                        "location": "EER 0.716"
+                    }
+                ]
+            },
+            {
+                "section_id": "18030",
+                "instructor": "ORSHANSKY, M",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "T",
+                            "TH"
+                        ],
+                        "start_time": "12:30:00",
+                        "end_time": "14:00:00",
+                        "location": null
+                    },
+                    {
+                        "days": [
+                            "W"
+                        ],
+                        "start_time": "16:00:00",
+                        "end_time": "17:00:00",
+                        "location": "EER 0.716"
+                    }
+                ]
+            },
+            {
+                "section_id": "18040",
+                "instructor": "ORSHANSKY, M",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "T",
+                            "TH"
+                        ],
+                        "start_time": "12:30:00",
+                        "end_time": "14:00:00",
+                        "location": null
+                    },
+                    {
+                        "days": [
+                            "W"
+                        ],
+                        "start_time": "17:00:00",
+                        "end_time": "18:00:00",
+                        "location": "EER 0.716"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_id": "ECE319H",
+        "department": "ECE",
+        "title": "INTRO EMBEDDED SYS: HONORS",
+        "description": "Examine embedded systems; machine language execution; assembly and C language programming; local variables and subroutines; input/output synchronization; analog to digital conversion and digital to analog conversion; debugging; and interrupts. Only one of the following may be counted: Electrical and Computer Engineering 319K, 319H, Electrical Engineering 319K, 319H.",
+        "credit_hours": 3,
+        "semester": "Spring 2027",
+        "prerequisites": [
+            [
+                "BME306"
+            ],
+            [
+                "ECE306"
+            ],
+            [
+                "ECE306H"
+            ]
+        ],
+        "sections": [
+            {
+                "section_id": "18045",
+                "instructor": "YERRABALLI, R",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "T",
+                            "TH"
+                        ],
+                        "start_time": "09:30:00",
+                        "end_time": "11:00:00",
+                        "location": null
+                    },
+                    {
+                        "days": [
+                            "TH"
+                        ],
+                        "start_time": "11:00:00",
+                        "end_time": "12:00:00",
+                        "location": null
+                    }
+                ]
+            },
+            {
+                "section_id": "18050",
+                "instructor": "YERRABALLI, R",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "T",
+                            "TH"
+                        ],
+                        "start_time": "09:30:00",
+                        "end_time": "11:00:00",
+                        "location": null
+                    },
+                    {
+                        "days": [
+                            "W"
+                        ],
+                        "start_time": "12:00:00",
+                        "end_time": "13:00:00",
+                        "location": null
+                    }
+                ]
+            },
+            {
+                "section_id": "18055",
+                "instructor": "YERRABALLI, R",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "T",
+                            "TH"
+                        ],
+                        "start_time": "09:30:00",
+                        "end_time": "11:00:00",
+                        "location": null
+                    },
+                    {
+                        "days": [
+                            "W"
+                        ],
+                        "start_time": "13:00:00",
+                        "end_time": "14:00:00",
+                        "location": null
+                    }
+                ]
+            },
+            {
+                "section_id": "18065",
+                "instructor": "HOLT, L",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "T",
+                            "TH"
+                        ],
+                        "start_time": "14:00:00",
+                        "end_time": "15:30:00",
+                        "location": null
+                    },
+                    {
+                        "days": [
+                            "W"
+                        ],
+                        "start_time": "11:00:00",
+                        "end_time": "12:00:00",
+                        "location": null
+                    }
+                ]
+            },
+            {
+                "section_id": "18070",
+                "instructor": "HOLT, L",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "T",
+                            "TH"
+                        ],
+                        "start_time": "14:00:00",
+                        "end_time": "15:30:00",
+                        "location": null
+                    },
+                    {
+                        "days": [
+                            "TH"
+                        ],
+                        "start_time": "12:00:00",
+                        "end_time": "13:00:00",
+                        "location": null
+                    }
+                ]
+            },
+            {
+                "section_id": "18075",
+                "instructor": "HOLT, L",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "T",
+                            "TH"
+                        ],
+                        "start_time": "14:00:00",
+                        "end_time": "15:30:00",
+                        "location": null
+                    },
+                    {
+                        "days": [
+                            "TH"
+                        ],
+                        "start_time": "13:00:00",
+                        "end_time": "14:00:00",
+                        "location": null
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_id": "ECE419H",
+        "department": "ECE",
+        "title": "INTRO EMBEDDED SYS: HONORS",
+        "description": "Examine embedded systems; machine language execution; assembly and C language programming; local variables and subroutines; input/output synchronization; analog to digital conversion and digital to analog conversion; debugging; and interrupts. Only one of the following may be counted: Electrical and Computer Engineering 319K, 319H, Electrical Engineering 319K, 319H.",
+        "credit_hours": 4,
+        "semester": "Spring 2027",
+        "prerequisites": [
+            [
+                "BME306"
+            ],
+            [
+                "ECE306"
+            ],
+            [
+                "ECE306H"
+            ]
+        ],
+        "sections": [
+            {
+                "section_id": "18076",
+                "instructor": "YERRABALLI, R",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "T",
+                            "TH"
+                        ],
+                        "start_time": "09:30:00",
+                        "end_time": "11:00:00",
+                        "location": "BUR 136"
+                    },
+                    {
+                        "days": [
+                            "TH"
+                        ],
+                        "start_time": "17:00:00",
+                        "end_time": "18:00:00",
+                        "location": "EER 1.826"
+                    }
+                ]
+            },
+            {
+                "section_id": "18078",
+                "instructor": "YERRABALLI, R",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "T",
+                            "TH"
+                        ],
+                        "start_time": "09:30:00",
+                        "end_time": "11:00:00",
+                        "location": "BUR 136"
+                    },
+                    {
+                        "days": [
+                            "W"
+                        ],
+                        "start_time": "12:00:00",
+                        "end_time": "13:00:00",
+                        "location": "EER 1.826"
+                    }
+                ]
+            },
+            {
+                "section_id": "18079",
+                "instructor": "YERRABALLI, R",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "T",
+                            "TH"
+                        ],
+                        "start_time": "09:30:00",
+                        "end_time": "11:00:00",
+                        "location": "BUR 136"
+                    },
+                    {
+                        "days": [
+                            "TH"
+                        ],
+                        "start_time": "11:00:00",
+                        "end_time": "12:00:00",
+                        "location": "EER 1.826"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_id": "ECE319K",
+        "department": "ECE",
+        "title": "INTRO TO EMBEDDED SYSTEMS",
+        "description": "Explore embedded systems; machine language execution; assembly and C language programming; local variables and subroutines; input/output synchronization; analog to digital conversion and digital to analog conversion; debugging; and interrupts. Only one of the following may be counted: Electrical and Computer Engineering 319K, 319H, Electrical Engineering 319K, 319H.",
+        "credit_hours": 3,
+        "semester": "Spring 2027",
+        "prerequisites": [
+            [
+                "BME306"
+            ],
+            [
+                "ECE306"
+            ],
+            [
+                "ECE306H"
+            ],
+            [
+                "ME340",
+                "ME140L"
+            ]
+        ],
+        "sections": [
+            {
+                "section_id": "18085",
+                "instructor": "CHIN, L",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "M",
+                            "W"
+                        ],
+                        "start_time": "09:00:00",
+                        "end_time": "10:30:00",
+                        "location": null
+                    },
+                    {
+                        "days": [
+                            "W"
+                        ],
+                        "start_time": "15:00:00",
+                        "end_time": "16:00:00",
+                        "location": null
+                    }
+                ]
+            },
+            {
+                "section_id": "18090",
+                "instructor": "CHIN, L",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "M",
+                            "W"
+                        ],
+                        "start_time": "09:00:00",
+                        "end_time": "10:30:00",
+                        "location": null
+                    },
+                    {
+                        "days": [
+                            "W"
+                        ],
+                        "start_time": "16:00:00",
+                        "end_time": "17:00:00",
+                        "location": null
+                    }
+                ]
+            },
+            {
+                "section_id": "18095",
+                "instructor": "CHIN, L",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "M",
+                            "W"
+                        ],
+                        "start_time": "09:00:00",
+                        "end_time": "10:30:00",
+                        "location": null
+                    },
+                    {
+                        "days": [
+                            "W"
+                        ],
+                        "start_time": "17:00:00",
+                        "end_time": "18:00:00",
+                        "location": null
+                    }
+                ]
+            },
+            {
+                "section_id": "18100",
+                "instructor": "CHIN, L",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "M",
+                            "W"
+                        ],
+                        "start_time": "09:00:00",
+                        "end_time": "10:30:00",
+                        "location": null
+                    },
+                    {
+                        "days": [
+                            "W"
+                        ],
+                        "start_time": "18:00:00",
+                        "end_time": "19:00:00",
+                        "location": null
+                    }
+                ]
+            },
+            {
+                "section_id": "18105",
+                "instructor": "VALVANO, J",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "M",
+                            "W"
+                        ],
+                        "start_time": "12:00:00",
+                        "end_time": "13:30:00",
+                        "location": null
+                    },
+                    {
+                        "days": [
+                            "T"
+                        ],
+                        "start_time": "10:00:00",
+                        "end_time": "11:00:00",
+                        "location": null
+                    }
+                ]
+            },
+            {
+                "section_id": "18110",
+                "instructor": "VALVANO, J",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "M",
+                            "W"
+                        ],
+                        "start_time": "12:00:00",
+                        "end_time": "13:30:00",
+                        "location": null
+                    },
+                    {
+                        "days": [
+                            "T"
+                        ],
+                        "start_time": "11:00:00",
+                        "end_time": "12:00:00",
+                        "location": null
+                    }
+                ]
+            },
+            {
+                "section_id": "18115",
+                "instructor": "VALVANO, J",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "M",
+                            "W"
+                        ],
+                        "start_time": "12:00:00",
+                        "end_time": "13:30:00",
+                        "location": null
+                    },
+                    {
+                        "days": [
+                            "T"
+                        ],
+                        "start_time": "12:00:00",
+                        "end_time": "13:00:00",
+                        "location": null
+                    }
+                ]
+            },
+            {
+                "section_id": "18120",
+                "instructor": "VALVANO, J",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "M",
+                            "W"
+                        ],
+                        "start_time": "12:00:00",
+                        "end_time": "13:30:00",
+                        "location": null
+                    },
+                    {
+                        "days": [
+                            "T"
+                        ],
+                        "start_time": "13:00:00",
+                        "end_time": "14:00:00",
+                        "location": null
+                    }
+                ]
+            },
+            {
+                "section_id": "18125",
+                "instructor": "YERRABALLI, R",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "M",
+                            "W"
+                        ],
+                        "start_time": "15:00:00",
+                        "end_time": "16:30:00",
+                        "location": null
+                    },
+                    {
+                        "days": [
+                            "T"
+                        ],
+                        "start_time": "14:00:00",
+                        "end_time": "15:00:00",
+                        "location": null
+                    }
+                ]
+            },
+            {
+                "section_id": "18130",
+                "instructor": "YERRABALLI, R",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "M",
+                            "W"
+                        ],
+                        "start_time": "15:00:00",
+                        "end_time": "16:30:00",
+                        "location": null
+                    },
+                    {
+                        "days": [
+                            "T"
+                        ],
+                        "start_time": "15:00:00",
+                        "end_time": "16:00:00",
+                        "location": null
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_id": "ECE419K",
+        "department": "ECE",
+        "title": "INTRO TO EMBEDDED SYSTEMS",
+        "description": "Explore embedded systems; machine language execution; assembly and C language programming; local variables and subroutines; input/output synchronization; analog to digital conversion and digital to analog conversion; debugging; and interrupts. Only one of the following may be counted: Electrical and Computer Engineering 319K, 319H, Electrical Engineering 319K, 319H.",
+        "credit_hours": 4,
+        "semester": "Spring 2027",
+        "prerequisites": [
+            [
+                "BME306"
+            ],
+            [
+                "ECE306"
+            ],
+            [
+                "ECE306H"
+            ],
+            [
+                "ME340",
+                "ME140L"
+            ]
+        ],
+        "sections": [
+            {
+                "section_id": "18131",
+                "instructor": "YERRABALLI, R",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "M",
+                            "W"
+                        ],
+                        "start_time": "15:00:00",
+                        "end_time": "16:30:00",
+                        "location": "ETC 2.136"
+                    },
+                    {
+                        "days": [
+                            "T"
+                        ],
+                        "start_time": "17:00:00",
+                        "end_time": "18:00:00",
+                        "location": "EER 1.826"
+                    }
+                ]
+            },
+            {
+                "section_id": "18132",
+                "instructor": "YERRABALLI, R",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "M",
+                            "W"
+                        ],
+                        "start_time": "15:00:00",
+                        "end_time": "16:30:00",
+                        "location": "ETC 2.136"
+                    },
+                    {
+                        "days": [
+                            "T"
+                        ],
+                        "start_time": "16:00:00",
+                        "end_time": "17:00:00",
+                        "location": "EER 1.826"
+                    }
+                ]
+            },
+            {
+                "section_id": "18133",
+                "instructor": "YERRABALLI, R",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "M",
+                            "W"
+                        ],
+                        "start_time": "15:00:00",
+                        "end_time": "16:30:00",
+                        "location": "ETC 2.136"
+                    },
+                    {
+                        "days": [
+                            "T"
+                        ],
+                        "start_time": "15:00:00",
+                        "end_time": "16:00:00",
+                        "location": "EER 1.826"
+                    }
+                ]
+            },
+            {
+                "section_id": "18134",
+                "instructor": "YERRABALLI, R",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "M",
+                            "W"
+                        ],
+                        "start_time": "15:00:00",
+                        "end_time": "16:30:00",
+                        "location": "ETC 2.136"
+                    },
+                    {
+                        "days": [
+                            "T"
+                        ],
+                        "start_time": "14:00:00",
+                        "end_time": "15:00:00",
+                        "location": "EER 1.826"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_id": "ECE422C",
+        "department": "ECE",
+        "title": "SOFTWR DESIGN/IMPLEMENTATN II",
+        "description": "Explore methods for engineering software with a focus on abstraction; specification, design, implementation, and testing of object-oriented code using a modern development tool-set for complex systems; design and implementation of object-oriented programs in Java; abstract data types;inheritance; polymorphism; parameterized types and generic programming; the operation and application of commonly used data struc tures; exception handling and fault tolerance; algorithm analysis; and teamworkmodels. Electrical and Computer Engineering 422C and Electrical Engineering 422Cmay not both be counted.",
+        "credit_hours": 4,
+        "semester": "Spring 2027",
+        "prerequisites": [
+            [
+                "ECE312"
+            ],
+            [
+                "ECE312H"
+            ]
+        ],
+        "sections": [
+            {
+                "section_id": "18145",
+                "instructor": "SHI, A",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "T",
+                            "TH"
+                        ],
+                        "start_time": "14:00:00",
+                        "end_time": "15:30:00",
+                        "location": "ACS 0.104"
+                    },
+                    {
+                        "days": [
+                            "F"
+                        ],
+                        "start_time": "10:30:00",
+                        "end_time": "12:00:00",
+                        "location": "EER 0.818"
+                    }
+                ]
+            },
+            {
+                "section_id": "18150",
+                "instructor": "SHI, A",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "T",
+                            "TH"
+                        ],
+                        "start_time": "14:00:00",
+                        "end_time": "15:30:00",
+                        "location": "ACS 0.104"
+                    },
+                    {
+                        "days": [
+                            "F"
+                        ],
+                        "start_time": "12:00:00",
+                        "end_time": "13:30:00",
+                        "location": "EER 0.818"
+                    }
+                ]
+            },
+            {
+                "section_id": "18155",
+                "instructor": "SHI, A",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "T",
+                            "TH"
+                        ],
+                        "start_time": "14:00:00",
+                        "end_time": "15:30:00",
+                        "location": "ACS 0.104"
+                    },
+                    {
+                        "days": [
+                            "F"
+                        ],
+                        "start_time": "13:30:00",
+                        "end_time": "15:00:00",
+                        "location": "EER 0.818"
+                    }
+                ]
+            },
+            {
+                "section_id": "18160",
+                "instructor": "SHI, A",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "T",
+                            "TH"
+                        ],
+                        "start_time": "14:00:00",
+                        "end_time": "15:30:00",
+                        "location": "ACS 0.104"
+                    },
+                    {
+                        "days": [
+                            "W"
+                        ],
+                        "start_time": "15:00:00",
+                        "end_time": "16:30:00",
+                        "location": "EER 0.818"
+                    }
+                ]
+            },
+            {
+                "section_id": "18165",
+                "instructor": "SHI, A",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "T",
+                            "TH"
+                        ],
+                        "start_time": "14:00:00",
+                        "end_time": "15:30:00",
+                        "location": "ACS 0.104"
+                    },
+                    {
+                        "days": [
+                            "W"
+                        ],
+                        "start_time": "16:30:00",
+                        "end_time": "18:00:00",
+                        "location": "EER 0.818"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_id": "ECE325K",
+        "department": "ECE",
+        "title": "ANTENNAS AND WIRELESS PROPGATN",
+        "description": "Explore solutions of time-2varying Maxwell's equations with applications to antennas and wireless propagation; antenna theory and design, array synthesis; electromagnetic wave propagation, scattering, and diffraction; and numerical methods for solving Maxwell's equations. Electrical and Computer Engineering 325K and Electrical Engineering 3250Kmay not both be counted.",
+        "credit_hours": 3,
+        "semester": "Spring 2027",
+        "prerequisites": [
+            [
+                "ECE325"
+            ]
+        ],
+        "sections": [
+            {
+                "section_id": "18175",
+                "instructor": "CHEN, R",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "M",
+                            "W"
+                        ],
+                        "start_time": "09:00:00",
+                        "end_time": "10:30:00",
+                        "location": "EER 1.512"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_id": "ECE333T",
+        "department": "ECE",
+        "title": "ENGINEERING COMMUNICATION",
+        "description": "Explore advanced engineering communication skills, with emphasis on technical documents, oral reports, and graphics. Participate in collaborative work involving online communication and research. Only one of the following may be counted: Aerospace Engineering 333T, Biomedical Engineering 333T, Communication 333T, Civil Engineering 333T,Chemical Engineering 333T, Electrical and Computer Engineering 333T, 0Electrical Engineering 333T, Engineering Studies 333T, Mechanical Engineering 333T, Petroleum and Geosystems Engineering 333T. Restricted to electrical engineering majors.",
+        "credit_hours": 3,
+        "semester": "Spring 2027",
+        "prerequisites": [
+            [
+                "RHE306",
+                "ECE319K"
+            ],
+            [
+                "RHE306",
+                "ECE319H"
+            ]
+        ],
+        "sections": [
+            {
+                "section_id": "18185",
+                "instructor": "FAGELSON, W",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "M",
+                            "W",
+                            "F"
+                        ],
+                        "start_time": "11:00:00",
+                        "end_time": "12:00:00",
+                        "location": "PMA 5.122"
+                    }
+                ]
+            },
+            {
+                "section_id": "18195",
+                "instructor": "EAZOR, H",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "M",
+                            "W"
+                        ],
+                        "start_time": "12:00:00",
+                        "end_time": "13:30:00",
+                        "location": "ECJ 1.222"
+                    }
+                ]
+            },
+            {
+                "section_id": "18200",
+                "instructor": "EAZOR, H",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "T",
+                            "TH"
+                        ],
+                        "start_time": "12:30:00",
+                        "end_time": "14:00:00",
+                        "location": "GDC 1.406"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_id": "ECE334M",
+        "department": "ECE",
+        "title": "MAGNETIC MATERIALS AND DEVICES",
+        "description": "Explore the fundamentals and applications of magnetic materials, in particular to nano-devices; examine the origin of magnetism in oxides and metals; magnetic switching mechanisms, and how spin structures arise such as domain walls and topologically-protected spin states; discuss applications to future computing nano-devices. Electrical and Computer Engineering 334M and Electrical Engineering 379K(Topic: Magnetic Materials and Devices) may not both be counted. Restricted to Electrical and Computer Engineering Majors.",
+        "credit_hours": 3,
+        "semester": "Spring 2027",
+        "prerequisites": [
+            [
+                "M427J",
+                "PHY303E"
+            ],
+            [
+                "M427J",
+                "PHY303L",
+                "PHY105N"
+            ],
+            [
+                "M427J",
+                "PHY303L",
+                "PHY103N"
+            ],
+            [
+                "M427K",
+                "PHY303E"
+            ],
+            [
+                "M427K",
+                "PHY303L",
+                "PHY105N"
+            ],
+            [
+                "M427K",
+                "PHY303L",
+                "PHY103N"
+            ]
+        ],
+        "sections": [
+            {
+                "section_id": "18210",
+                "instructor": "INCORVIA, J",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "M",
+                            "W"
+                        ],
+                        "start_time": "09:00:00",
+                        "end_time": "10:30:00",
+                        "location": "ECJ 1.318"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_id": "ECE438",
+        "department": "ECE",
+        "title": "FUNDMNTLS ELEC CIRCUITS I LAB",
+        "description": "Explore the analysis and design of electronic circuits using semiconductor devices. c- Examine basic device physics and small-signal modeling for diodes, bipolar junction transistors, and metal-oxide-semiconductor transistors; operation region and biasing; basic switching circuits; single-stage and multi-stage amplifier design and analysis; input and output impedance characteristics of amplifiers; frequency response; AC and DC coupling techniques; and differential amplifiers and output stages. Electrical and Computer Engineering 438 and Electrical Engineering 438 may not both be counted.",
+        "credit_hours": 4,
+        "semester": "Spring 2027",
+        "prerequisites": [
+            [
+                "BME311"
+            ],
+            [
+                "ECE411"
+            ],
+            [
+                "ECE411H"
+            ]
+        ],
+        "sections": [
+            {
+                "section_id": "18215",
+                "instructor": "CUEVAS, A",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "T",
+                            "TH"
+                        ],
+                        "start_time": "11:00:00",
+                        "end_time": "12:30:00",
+                        "location": null
+                    },
+                    {
+                        "days": [
+                            "F"
+                        ],
+                        "start_time": "09:00:00",
+                        "end_time": "12:00:00",
+                        "location": "EER 1.828"
+                    }
+                ]
+            },
+            {
+                "section_id": "18220",
+                "instructor": "CUEVAS, A",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "T",
+                            "TH"
+                        ],
+                        "start_time": "11:00:00",
+                        "end_time": "12:30:00",
+                        "location": null
+                    },
+                    {
+                        "days": [
+                            "F"
+                        ],
+                        "start_time": "12:00:00",
+                        "end_time": "15:00:00",
+                        "location": "EER 1.828"
+                    }
+                ]
+            },
+            {
+                "section_id": "18225",
+                "instructor": "CUEVAS, A",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "T",
+                            "TH"
+                        ],
+                        "start_time": "11:00:00",
+                        "end_time": "12:30:00",
+                        "location": null
+                    },
+                    {
+                        "days": [
+                            "TH"
+                        ],
+                        "start_time": "12:30:00",
+                        "end_time": "15:30:00",
+                        "location": "EER 1.828"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_id": "ECE438K",
+        "department": "ECE",
+        "title": "ANALOG ELECTRONICS",
+        "description": "Explore the analysis and design of analog electronic circuits; transistor models; singleended amplifiers; differential amplifiers; operational amplifiers; frequency response; feedback theory; stability analysis; circuit nonidealities; op-amp-based circuits; output stages; power amplifiers; passive and active analog filters; and relaxation oscillators Electrical and Computer Engineering 438K and Electrical Engineering 438Kmay not both be counted.",
+        "credit_hours": 4,
+        "semester": "Spring 2027",
+        "prerequisites": [
+            [
+                "ECE438"
+            ]
+        ],
+        "sections": [
+            {
+                "section_id": "18230",
+                "instructor": "CUEVAS, A",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "T",
+                            "TH"
+                        ],
+                        "start_time": "12:30:00",
+                        "end_time": "14:00:00",
+                        "location": "ECJ 1.306"
+                    },
+                    {
+                        "days": [
+                            "T",
+                            "TH"
+                        ],
+                        "start_time": "15:30:00",
+                        "end_time": "17:00:00",
+                        "location": "EER 1.828"
+                    }
+                ]
+            },
+            {
+                "section_id": "18235",
+                "instructor": "CUEVAS, A",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "T",
+                            "TH"
+                        ],
+                        "start_time": "12:30:00",
+                        "end_time": "14:00:00",
+                        "location": "ECJ 1.306"
+                    },
+                    {
+                        "days": [
+                            "T",
+                            "TH"
+                        ],
+                        "start_time": "17:00:00",
+                        "end_time": "20:00:00",
+                        "location": "EER 1.828"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_id": "ECE339",
+        "department": "ECE",
+        "title": "SOLID-STATE ELECTRONIC DEVICES",
+        "description": "Examine semiconductor materials; atomic orbitals to energy band structure of semiconductors; charge carrier transport, electron-hole generation and recombination; p-n junctions and Schottky barriers; bipolar and field-effect transistors; and optoelectronic devices. Electrical and Computer Engineering 339 and Electrical Engineering 339 may not both be counted.",
+        "credit_hours": 3,
+        "semester": "Spring 2027",
+        "prerequisites": [
+            [
+                "M427J",
+                "PHY303E"
+            ],
+            [
+                "M427J",
+                "PHY303L",
+                "PHY105N"
+            ],
+            [
+                "M427J",
+                "PHY303L",
+                "PHY103N"
+            ],
+            [
+                "M427K",
+                "PHY303E"
+            ],
+            [
+                "M427K",
+                "PHY303L",
+                "PHY105N"
+            ],
+            [
+                "M427K",
+                "PHY303L",
+                "PHY103N"
+            ]
+        ],
+        "sections": [
+            {
+                "section_id": "18240",
+                "instructor": "REGISTER, L",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "T",
+                            "TH"
+                        ],
+                        "start_time": "11:00:00",
+                        "end_time": "12:30:00",
+                        "location": "EER 1.518"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_id": "ECE440",
+        "department": "ECE",
+        "title": "INTEG CIRC NANOMANUFAC TECHNQS",
+        "description": "Laboratory hour(s) to be arranged. Examine integrated circuit processing; crystal growth and wafer preparation; epitaxial growth; oxidation, diffusion, and ion implantation; thin-film deposition techniques; and lithography and etching. Electrical and Computer Engineering 440 and Electrical Engineering 440 may not both be counted.",
+        "credit_hours": 4,
+        "semester": "Spring 2027",
+        "prerequisites": [
+            [
+                "M427J",
+                "PHY303E"
+            ],
+            [
+                "M427J",
+                "PHY303L",
+                "PHY105N"
+            ],
+            [
+                "M427J",
+                "PHY303L",
+                "PHY103N"
+            ],
+            [
+                "M427K",
+                "PHY303E"
+            ],
+            [
+                "M427K",
+                "PHY303L",
+                "PHY105N"
+            ],
+            [
+                "M427K",
+                "PHY303L",
+                "PHY103N"
+            ]
+        ],
+        "sections": [
+            {
+                "section_id": "18245",
+                "instructor": "LI, X",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "M",
+                            "W"
+                        ],
+                        "start_time": "10:30:00",
+                        "end_time": "12:00:00",
+                        "location": "ECJ 1.306"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_id": "ECE445L",
+        "department": "ECE",
+        "title": "EMBEDDED SYSTEMS DESIGN LAB",
+        "description": "Explore the design of microcontroller-based embedded systems; interfacing from both a hardware and software perspective; and applicati1ons, including audio, data acquisition, and communication systems. Electrical and Computer Engineering 445L and Electrical Engineering 445Lmay not both be counted.",
+        "credit_hours": 4,
+        "semester": "Spring 2027",
+        "prerequisites": [
+            [
+                "ECE312",
+                "ECE319K",
+                "ECE411",
+                "ECE313"
+            ],
+            [
+                "ECE312",
+                "ECE319K",
+                "ECE411",
+                "ECE313H"
+            ],
+            [
+                "ECE312",
+                "ECE319K",
+                "ECE411H",
+                "ECE313"
+            ],
+            [
+                "ECE312",
+                "ECE319K",
+                "ECE411H",
+                "ECE313H"
+            ],
+            [
+                "ECE312",
+                "ECE319K",
+                "BME311",
+                "BME343"
+            ],
+            [
+                "ECE312",
+                "ECE319K",
+                "ME348E"
+            ],
+            [
+                "ECE312",
+                "ECE319H",
+                "ECE411",
+                "ECE313"
+            ],
+            [
+                "ECE312",
+                "ECE319H",
+                "ECE411",
+                "ECE313H"
+            ],
+            [
+                "ECE312",
+                "ECE319H",
+                "ECE411H",
+                "ECE313"
+            ],
+            [
+                "ECE312",
+                "ECE319H",
+                "ECE411H",
+                "ECE313H"
+            ],
+            [
+                "ECE312",
+                "ECE319H",
+                "BME311",
+                "BME343"
+            ],
+            [
+                "ECE312",
+                "ECE319H",
+                "ME348E"
+            ],
+            [
+                "ECE312H",
+                "ECE319K",
+                "ECE411",
+                "ECE313"
+            ],
+            [
+                "ECE312H",
+                "ECE319K",
+                "ECE411",
+                "ECE313H"
+            ],
+            [
+                "ECE312H",
+                "ECE319K",
+                "ECE411H",
+                "ECE313"
+            ],
+            [
+                "ECE312H",
+                "ECE319K",
+                "ECE411H",
+                "ECE313H"
+            ],
+            [
+                "ECE312H",
+                "ECE319K",
+                "BME311",
+                "BME343"
+            ],
+            [
+                "ECE312H",
+                "ECE319K",
+                "ME348E"
+            ],
+            [
+                "ECE312H",
+                "ECE319H",
+                "ECE411",
+                "ECE313"
+            ],
+            [
+                "ECE312H",
+                "ECE319H",
+                "ECE411",
+                "ECE313H"
+            ],
+            [
+                "ECE312H",
+                "ECE319H",
+                "ECE411H",
+                "ECE313"
+            ],
+            [
+                "ECE312H",
+                "ECE319H",
+                "ECE411H",
+                "ECE313H"
+            ],
+            [
+                "ECE312H",
+                "ECE319H",
+                "BME311",
+                "BME343"
+            ],
+            [
+                "ECE312H",
+                "ECE319H",
+                "ME348E"
+            ]
+        ],
+        "sections": [
+            {
+                "section_id": "18250",
+                "instructor": "VALVANO, J",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "T",
+                            "TH"
+                        ],
+                        "start_time": "12:30:00",
+                        "end_time": "14:00:00",
+                        "location": "BUR 112"
+                    },
+                    {
+                        "days": [
+                            "M",
+                            "W"
+                        ],
+                        "start_time": "10:30:00",
+                        "end_time": "12:00:00",
+                        "location": "EER 1.806"
+                    }
+                ]
+            },
+            {
+                "section_id": "18260",
+                "instructor": "VALVANO, J",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "T",
+                            "TH"
+                        ],
+                        "start_time": "12:30:00",
+                        "end_time": "14:00:00",
+                        "location": "BUR 112"
+                    },
+                    {
+                        "days": [
+                            "M",
+                            "W"
+                        ],
+                        "start_time": "12:00:00",
+                        "end_time": "13:30:00",
+                        "location": "EER 1.806"
+                    }
+                ]
+            },
+            {
+                "section_id": "18275",
+                "instructor": "VALVANO, J",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "T",
+                            "TH"
+                        ],
+                        "start_time": "12:30:00",
+                        "end_time": "14:00:00",
+                        "location": "BUR 112"
+                    },
+                    {
+                        "days": [
+                            "T",
+                            "TH"
+                        ],
+                        "start_time": "17:00:00",
+                        "end_time": "18:30:00",
+                        "location": "EER 1.806"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_id": "ECE445M",
+        "department": "ECE",
+        "title": "EMBEDDED AND REAL-TIME SYS LAB",
+        "description": "Explore real-time operating systems; implementation of context switching, threads, multitasking, real-time scheduling, synchronization,communication, storage, file systems, memory management, process linking and loading, hardware interfacing, and networking; debugging and testing; operating system performance, including latency, jitter, deadlines, deadlocks, and starvation; real-time systems, including data acquisition, sensing, actuating, digital control, signal processing, androbotics. Electrical and Computer Engineering 445M and Electrical Engineering 445Mmay not both be counted.",
+        "credit_hours": 4,
+        "semester": "Spring 2027",
+        "prerequisites": [
+            [
+                "ECE306",
+                "ECE312",
+                "ECE319K"
+            ],
+            [
+                "ECE306",
+                "ECE312",
+                "ECE319H"
+            ],
+            [
+                "ECE306",
+                "ECE312H",
+                "ECE319K"
+            ],
+            [
+                "ECE306",
+                "ECE312H",
+                "ECE319H"
+            ],
+            [
+                "ECE306H",
+                "ECE312",
+                "ECE319K"
+            ],
+            [
+                "ECE306H",
+                "ECE312",
+                "ECE319H"
+            ],
+            [
+                "ECE306H",
+                "ECE312H",
+                "ECE319K"
+            ],
+            [
+                "ECE306H",
+                "ECE312H",
+                "ECE319H"
+            ]
+        ],
+        "sections": [
+            {
+                "section_id": "18280",
+                "instructor": "GERSTLAUER, A",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "T",
+                            "TH"
+                        ],
+                        "start_time": "12:30:00",
+                        "end_time": "14:00:00",
+                        "location": "GSB 2.126"
+                    },
+                    {
+                        "days": [
+                            "M",
+                            "W"
+                        ],
+                        "start_time": "13:30:00",
+                        "end_time": "15:00:00",
+                        "location": "EER 1.806"
+                    }
+                ]
+            },
+            {
+                "section_id": "18290",
+                "instructor": "GERSTLAUER, A",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "T",
+                            "TH"
+                        ],
+                        "start_time": "12:30:00",
+                        "end_time": "14:00:00",
+                        "location": "GSB 2.126"
+                    },
+                    {
+                        "days": [
+                            "M",
+                            "W"
+                        ],
+                        "start_time": "18:30:00",
+                        "end_time": "20:00:00",
+                        "location": "EER 1.806"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_id": "ECE445S",
+        "department": "ECE",
+        "title": "REAL-TIME DIGITAL SIG PROC LAB",
+        "description": "Explore digital signal processing algorithms; simulation and real-time implementation of audio and communication systems; filters; pulse shaping and matched filters; modulation and demodulation; adaptive filters; carrier recovery; symbol synchronization; equalization; quantization; and data conversion. Electrical and Computer Engineering 445S and Electrical Engineering 445Smay not both be counted.",
+        "credit_hours": 4,
+        "semester": "Spring 2027",
+        "prerequisites": null,
+        "sections": [
+            {
+                "section_id": "18305",
+                "instructor": "EVANS, B",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "M",
+                            "W"
+                        ],
+                        "start_time": "10:30:00",
+                        "end_time": "12:00:00",
+                        "location": "ECJ 1.318"
+                    },
+                    {
+                        "days": [
+                            "T"
+                        ],
+                        "start_time": "15:30:00",
+                        "end_time": "18:30:00",
+                        "location": "EER 1.810"
+                    }
+                ]
+            },
+            {
+                "section_id": "18310",
+                "instructor": "EVANS, B",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "M",
+                            "W"
+                        ],
+                        "start_time": "10:30:00",
+                        "end_time": "12:00:00",
+                        "location": "ECJ 1.318"
+                    },
+                    {
+                        "days": [
+                            "M"
+                        ],
+                        "start_time": "18:30:00",
+                        "end_time": "21:30:00",
+                        "location": "EER 1.810"
+                    }
+                ]
+            },
+            {
+                "section_id": "18315",
+                "instructor": "EVANS, B",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "M",
+                            "W"
+                        ],
+                        "start_time": "10:30:00",
+                        "end_time": "12:00:00",
+                        "location": "ECJ 1.318"
+                    },
+                    {
+                        "days": [
+                            "W"
+                        ],
+                        "start_time": "18:30:00",
+                        "end_time": "21:30:00",
+                        "location": "EER 1.810"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_id": "ECE351H",
+        "department": "ECE",
+        "title": "PROBABLTY/RNDM PRCSES: HONORS",
+        "description": "Offered on the letter-grade basis only. Examine probability, random variables, statistics, and random processes,including counting, independence, conditioning, expectation, density functions, distributions, law of large numbers, central limit theorem, confidence intervals, hypothesis testing, statistical estimation, stationary processes, Markov chains, and ergodicity. Only one of the following may be counted: Electrical and Computer Engineering 351H, 351K, Electrical Engineering 351K.",
+        "credit_hours": 3,
+        "semester": "Spring 2027",
+        "prerequisites": [
+            [
+                "M427J"
+            ],
+            [
+                "M427K"
+            ]
+        ],
+        "sections": [
+            {
+                "section_id": "18320",
+                "instructor": "DE VECIANA, G",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "T",
+                            "TH"
+                        ],
+                        "start_time": "09:30:00",
+                        "end_time": "11:00:00",
+                        "location": "ECJ 1.214"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_id": "ECE351K",
+        "department": "ECE",
+        "title": "PROBABILITY/RANDOM PROCESSES",
+        "description": "Examine probability, random variables, statistics, and random processes,including counting, independence, conditioning, expectation, density functions, distributions, law of large numbers, central limit theorem, confidence intervals, hypothesis testing, statistical estimation, stationary processes, Markov chains, and ergodicity. Only one of the following may be counted: Electrical and Computer Engineering 351H, 351K, Electrical Engineering 351K.",
+        "credit_hours": 3,
+        "semester": "Spring 2027",
+        "prerequisites": [
+            [
+                "M427J"
+            ],
+            [
+                "M427K"
+            ]
+        ],
+        "sections": [
+            {
+                "section_id": "18325",
+                "instructor": "KIM, H",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "M",
+                            "W"
+                        ],
+                        "start_time": "10:30:00",
+                        "end_time": "12:00:00",
+                        "location": "ECJ 1.214"
+                    }
+                ]
+            },
+            {
+                "section_id": "18330",
+                "instructor": "SHAKKOTTAI, S",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "T",
+                            "TH"
+                        ],
+                        "start_time": "12:30:00",
+                        "end_time": "14:00:00",
+                        "location": "PMA 6.104"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_id": "ECE351M",
+        "department": "ECE",
+        "title": "DIGITAL SIGNAL PROCESSING",
+        "description": "Explore sampling, aliasing, truncation effects; discrete and fast Fourier transform methods; convolution and deconvolution; finite and infinite impulse response filter design methods; Wiener, Kalman, noncausal, linear phase, median, and prediction filters; and spectral estimation. Electrical and Computer Engineering 351M and Electrical Engineering 351Mmay not both be counted.",
+        "credit_hours": 3,
+        "semester": "Spring 2027",
+        "prerequisites": [
+            [
+                "BME343"
+            ],
+            [
+                "ECE313"
+            ],
+            [
+                "ECE313H"
+            ]
+        ],
+        "sections": [
+            {
+                "section_id": "18335",
+                "instructor": "TELANG, V",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "T",
+                            "TH"
+                        ],
+                        "start_time": "09:30:00",
+                        "end_time": "11:00:00",
+                        "location": "ACS 0.108"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_id": "ECE360C",
+        "department": "ECE",
+        "title": "ALGORITHMS",
+        "description": "Explore advanced problem-solving methods; algorithm design principles; complexity analysis; the study of the nature, impact, and handling of intractability; and the study o common algorithmic classes and their applications. Electrical and Computer Engineer ing 360C and Electrical Engineering 360Cmay not both be counted.",
+        "credit_hours": 3,
+        "semester": "Spring 2027",
+        "prerequisites": [
+            [
+                "ECE312",
+                "M325K"
+            ],
+            [
+                "ECE312",
+                "CS311"
+            ],
+            [
+                "ECE312",
+                "CS311H"
+            ],
+            [
+                "ECE312H",
+                "M325K"
+            ],
+            [
+                "ECE312H",
+                "CS311"
+            ],
+            [
+                "ECE312H",
+                "CS311H"
+            ]
+        ],
+        "sections": [
+            {
+                "section_id": "18350",
+                "instructor": "GARG, V",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "T",
+                            "TH"
+                        ],
+                        "start_time": "12:30:00",
+                        "end_time": "14:00:00",
+                        "location": null
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_id": "ECE360F",
+        "department": "ECE",
+        "title": "INTRO TO SOFTWARE ENGINEERING",
+        "description": "Introduction to the discipline of software engineering. Explore softwaresystem creation and evolution; fundamental concepts and principles of software product and software process systems, including requirements, architecture and design, construction, deployment, and maintenance; and documentation and document management, measurement and evaluation, software evolution, teamwork, and project management. Electrical and Computer Engineering 360F and Electrical Engineering 360Fmay not both be counted.",
+        "credit_hours": 3,
+        "semester": "Spring 2027",
+        "prerequisites": [
+            [
+                "CS314"
+            ],
+            [
+                "CS314H"
+            ],
+            [
+                "ECE422C"
+            ]
+        ],
+        "sections": [
+            {
+                "section_id": "18355",
+                "instructor": "GLIGORIC, M",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "T",
+                            "TH"
+                        ],
+                        "start_time": "09:30:00",
+                        "end_time": "11:00:00",
+                        "location": "EER 1.518"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_id": "ECE460J",
+        "department": "ECE",
+        "title": "DATA SCIENCE LABORATORY",
+        "description": "Explore predictive modeling, regression and classification, data cleaning and preprocessing, feature engineering, unsupervised methods, principal component analysis, data clustering, model selection and feature selection, entropy and information theory neural networks, deeplearning, and machine learning for signals and time-series data Only one of the following may be counted: Electrical and Computer Engineering 460J, Electrical Engineering 460J, 379K (Topic: Data ScienceLaboratory), 379K (Topic 24).",
+        "credit_hours": 4,
+        "semester": "Spring 2027",
+        "prerequisites": null,
+        "sections": [
+            {
+                "section_id": "18360",
+                "instructor": "CARAMANIS, C",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "T",
+                            "TH"
+                        ],
+                        "start_time": "15:30:00",
+                        "end_time": "17:00:00",
+                        "location": "ECJ 1.202"
+                    },
+                    {
+                        "days": [
+                            "F"
+                        ],
+                        "start_time": "12:00:00",
+                        "end_time": "15:00:00",
+                        "location": "CBA 4.330"
+                    }
+                ]
+            },
+            {
+                "section_id": "18365",
+                "instructor": "CARAMANIS, C",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "T",
+                            "TH"
+                        ],
+                        "start_time": "15:30:00",
+                        "end_time": "17:00:00",
+                        "location": "ECJ 1.202"
+                    },
+                    {
+                        "days": [
+                            "W"
+                        ],
+                        "start_time": "18:00:00",
+                        "end_time": "21:00:00",
+                        "location": "EER 1.512"
+                    }
+                ]
+            },
+            {
+                "section_id": "18370",
+                "instructor": "CARAMANIS, C",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "T",
+                            "TH"
+                        ],
+                        "start_time": "15:30:00",
+                        "end_time": "17:00:00",
+                        "location": "ECJ 1.202"
+                    },
+                    {
+                        "days": [
+                            "TH"
+                        ],
+                        "start_time": "18:30:00",
+                        "end_time": "21:30:00",
+                        "location": "EER 1.512"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_id": "ECE460M",
+        "department": "ECE",
+        "title": "DGTL SYS DSGN HRDWR DESCR LANG",
+        "description": "Explore organization, design, simulation, synthesis, and testing of digital systems; hardware description languages (HDLs); field programmable gate arrays (FPGAs); hardware implementation of arithmetic and other algorithmic processes; state machine charts; microprogramming;and microprocessor design. Electrical and Computer Engineering 460M and Electrical Engineering 460Mmay not both be counted. Prerequisite Electrical and Computer Engineering 312 (or Electrical Engineering 312) or 312H (or Electrical Engineering 312H), 316 (or Electrical Engineering 316), and 319K (or Electrical Engineering 319K) or 319H (or Electrical Engineering 319H) with a grade of at least Cin each.",
+        "credit_hours": 4,
+        "semester": "Spring 2027",
+        "prerequisites": null,
+        "sections": [
+            {
+                "section_id": "18380",
+                "instructor": "CUEVAS, A",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "T",
+                            "TH"
+                        ],
+                        "start_time": "09:30:00",
+                        "end_time": "11:00:00",
+                        "location": null
+                    },
+                    {
+                        "days": [
+                            "F"
+                        ],
+                        "start_time": "15:00:00",
+                        "end_time": "18:00:00",
+                        "location": "EER 0.716"
+                    }
+                ]
+            },
+            {
+                "section_id": "18385",
+                "instructor": "CUEVAS, A",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "T",
+                            "TH"
+                        ],
+                        "start_time": "09:30:00",
+                        "end_time": "11:00:00",
+                        "location": null
+                    },
+                    {
+                        "days": [
+                            "TH"
+                        ],
+                        "start_time": "15:30:00",
+                        "end_time": "18:30:00",
+                        "location": "EER 0.716"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_id": "ECE460N",
+        "department": "ECE",
+        "title": "COMPUTER ARCHITECTURE",
+        "description": "Examine characteristics of instruction set architecture and microarchitecture; physical and virtual memory; caches and cache design;interrupts and exceptions; integer and floating-point arithmetic; I/O processing; buses; pipelining, out-of-order execution, branch prediction, and other performance enhancements; design trade-offs; and case studies of commercial microprocessors. Explore behavioral-level design of a microarchitecture in a laboratory setting. Electrical and Computer Engineering 460N and Elec trical Engineering 460Nmay not both be counted.",
+        "credit_hours": 4,
+        "semester": "Spring 2027",
+        "prerequisites": [
+            [
+                "CS312",
+                "CS429"
+            ],
+            [
+                "CS312",
+                "CS429H"
+            ],
+            [
+                "CS312H",
+                "CS429"
+            ],
+            [
+                "CS312H",
+                "CS429H"
+            ],
+            [
+                "ECE306",
+                "ECE312",
+                "ECE319K"
+            ],
+            [
+                "ECE306",
+                "ECE312",
+                "ECE319H"
+            ],
+            [
+                "ECE306",
+                "ECE312H",
+                "ECE319K"
+            ],
+            [
+                "ECE306",
+                "ECE312H",
+                "ECE319H"
+            ],
+            [
+                "ECE306H",
+                "ECE312",
+                "ECE319K"
+            ],
+            [
+                "ECE306H",
+                "ECE312",
+                "ECE319H"
+            ],
+            [
+                "ECE306H",
+                "ECE312H",
+                "ECE319K"
+            ],
+            [
+                "ECE306H",
+                "ECE312H",
+                "ECE319H"
+            ]
+        ],
+        "sections": [
+            {
+                "section_id": "18390",
+                "instructor": "DAS, P",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "T",
+                            "TH"
+                        ],
+                        "start_time": "14:00:00",
+                        "end_time": "15:30:00",
+                        "location": "EER 1.516"
+                    },
+                    {
+                        "days": [
+                            "F"
+                        ],
+                        "start_time": "12:00:00",
+                        "end_time": "13:30:00",
+                        "location": "ECJ 1.308"
+                    }
+                ]
+            },
+            {
+                "section_id": "18395",
+                "instructor": "DAS, P",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "T",
+                            "TH"
+                        ],
+                        "start_time": "14:00:00",
+                        "end_time": "15:30:00",
+                        "location": "EER 1.516"
+                    },
+                    {
+                        "days": [
+                            "F"
+                        ],
+                        "start_time": "13:30:00",
+                        "end_time": "15:00:00",
+                        "location": "EER 1.512"
+                    }
+                ]
+            },
+            {
+                "section_id": "18400",
+                "instructor": "DAS, P",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "T",
+                            "TH"
+                        ],
+                        "start_time": "14:00:00",
+                        "end_time": "15:30:00",
+                        "location": "EER 1.516"
+                    },
+                    {
+                        "days": [
+                            "F"
+                        ],
+                        "start_time": "15:00:00",
+                        "end_time": "16:30:00",
+                        "location": "ECJ 1.314"
+                    }
+                ]
+            },
+            {
+                "section_id": "18405",
+                "instructor": "DAS, P",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "T",
+                            "TH"
+                        ],
+                        "start_time": "14:00:00",
+                        "end_time": "15:30:00",
+                        "location": "EER 1.516"
+                    },
+                    {
+                        "days": [
+                            "TH"
+                        ],
+                        "start_time": "17:00:00",
+                        "end_time": "18:30:00",
+                        "location": "GDC 4.302"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_id": "ECE361E",
+        "department": "ECE",
+        "title": "MCHN LRN/DATA ANLYTCS EDGE AI",
+        "description": "Examine edge computing; Internet-of-Things (IoT); cyber-physical systems; energyaware machine learning (ML); deep learning; model compression; knowledge distillation; federated learning; ML security; system optimization; model-architecture codesign; object detection; andsocial sensing. Electrical and Computer Engineering 361E and Electrical Engineering 379K(Topic: ML/Data Analytc for EDGE AI) may not n both be counted. Prerequ2isite: Electrical and Computer Engineering 460J (or Electrical Engineering 460J) or Computer Science 342 with a grade of at least C-.",
+        "credit_hours": 3,
+        "semester": "Spring 2027",
+        "prerequisites": null,
+        "sections": [
+            {
+                "section_id": "18415",
+                "instructor": "MARCULESCU, R",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "T",
+                            "TH"
+                        ],
+                        "start_time": "15:30:00",
+                        "end_time": "17:00:00",
+                        "location": "ECJ 1.318"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_id": "ECE461L",
+        "department": "ECE",
+        "title": "SOFTWARE ENGR AND DESIGN LAB",
+        "description": "Examine generation of concrete software engineering artifacts at all stages of the software life-cycle processes; stakeholder needs to systemrequirements mapping; object-oriented design and analysis; and test driven development. Study design principles and methods; design and modeling tools; collaborative development environ- 2ment; design patterns and refactoring; integration and testing tools. Examine emerging concepts in cloud native devops, including microservices, containers, and application programming interfaces (APIs). Explore design and development of at-scale software system using modern software development techniques, including re-usable front-end /and back-end components, and cloud deployment. Electrical and Computer Engineery, ing 461L and Electrical Engineering 461Lmay not both be counted.",
+        "credit_hours": 4,
+        "semester": "Spring 2027",
+        "prerequisites": [
+            [
+                "CS314",
+                "M325K"
+            ],
+            [
+                "CS314H",
+                "M325K"
+            ],
+            [
+                "ECE422C",
+                "M325K"
+            ]
+        ],
+        "sections": [
+            {
+                "section_id": "18420",
+                "instructor": "SAMANT, A",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "T",
+                            "TH"
+                        ],
+                        "start_time": "17:00:00",
+                        "end_time": "18:30:00",
+                        "location": "ETC 2.136"
+                    },
+                    {
+                        "days": [
+                            "W"
+                        ],
+                        "start_time": "09:00:00",
+                        "end_time": "12:00:00",
+                        "location": "EER 0.810"
+                    }
+                ]
+            },
+            {
+                "section_id": "18430",
+                "instructor": "SAMANT, A",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "T",
+                            "TH"
+                        ],
+                        "start_time": "17:00:00",
+                        "end_time": "18:30:00",
+                        "location": "ETC 2.136"
+                    },
+                    {
+                        "days": [
+                            "F"
+                        ],
+                        "start_time": "12:00:00",
+                        "end_time": "15:00:00",
+                        "location": "EER 0.810"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_id": "ECE461P",
+        "department": "ECE",
+        "title": "DATA SCIENCE PRINCIPLES",
+        "description": "Additional hour(s) to be arranged. Examine principles of unsupervised and supervised learning; exploratory data analysis; feature engineering; predictive modeling for regression and classification; clustering algorithms; neural networks and stochastic gradient descent methods; scalable models for Big Data sets; case studies; and programming predictive models in Python and R. Only one of following may be counted: Electrical and Computer Engineering 461P, Electrical Engineering 361M, 461P.",
+        "credit_hours": 4,
+        "semester": "Spring 2027",
+        "prerequisites": [
+            [
+                "M340L",
+                "BME343",
+                "BME335"
+            ],
+            [
+                "M340L",
+                "BME343",
+                "ECE351K"
+            ],
+            [
+                "M340L",
+                "BME343",
+                "ECE351H"
+            ],
+            [
+                "M340L",
+                "BME343",
+                "M362K"
+            ],
+            [
+                "M340L",
+                "ECE313",
+                "BME335"
+            ],
+            [
+                "M340L",
+                "ECE313",
+                "ECE351K"
+            ],
+            [
+                "M340L",
+                "ECE313",
+                "ECE351H"
+            ],
+            [
+                "M340L",
+                "ECE313",
+                "M362K"
+            ],
+            [
+                "M340L",
+                "ECE313H",
+                "BME335"
+            ],
+            [
+                "M340L",
+                "ECE313H",
+                "ECE351K"
+            ],
+            [
+                "M340L",
+                "ECE313H",
+                "ECE351H"
+            ],
+            [
+                "M340L",
+                "ECE313H",
+                "M362K"
+            ],
+            [
+                "M311",
+                "BME343",
+                "BME335"
+            ],
+            [
+                "M311",
+                "BME343",
+                "ECE351K"
+            ],
+            [
+                "M311",
+                "BME343",
+                "ECE351H"
+            ],
+            [
+                "M311",
+                "BME343",
+                "M362K"
+            ],
+            [
+                "M311",
+                "ECE313",
+                "BME335"
+            ],
+            [
+                "M311",
+                "ECE313",
+                "ECE351K"
+            ],
+            [
+                "M311",
+                "ECE313",
+                "ECE351H"
+            ],
+            [
+                "M311",
+                "ECE313",
+                "M362K"
+            ],
+            [
+                "M311",
+                "ECE313H",
+                "BME335"
+            ],
+            [
+                "M311",
+                "ECE313H",
+                "ECE351K"
+            ],
+            [
+                "M311",
+                "ECE313H",
+                "ECE351H"
+            ],
+            [
+                "M311",
+                "ECE313H",
+                "M362K"
+            ]
+        ],
+        "sections": [
+            {
+                "section_id": "18435",
+                "instructor": "GHOSH, J",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "T",
+                            "TH"
+                        ],
+                        "start_time": "12:30:00",
+                        "end_time": "14:00:00",
+                        "location": "ACS 0.104"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_id": "ECE361Q",
+        "department": "ECE",
+        "title": "REQUIREMENTS ENGINEERING",
+        "description": "Explore the methods and technology for acquiring, representing, documenting, verifying, validating, and maintaining requirements; text-based, graphic-based, and computational requirements model representations; requirements analysis to synthesize and resolve conflicts among disparate stakeholder viewpoints; requirements traceability and evolution; and change management. Electrical and Computer Engineering 361Q and Electrical Engineering 361Qmay not both be counted.",
+        "credit_hours": 3,
+        "semester": "Spring 2027",
+        "prerequisites": [
+            [
+                "CS312"
+            ],
+            [
+                "CS312H"
+            ],
+            [
+                "ECE312"
+            ],
+            [
+                "ECE312H"
+            ]
+        ],
+        "sections": [
+            {
+                "section_id": "18440",
+                "instructor": "BARBER, S",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "M",
+                            "W"
+                        ],
+                        "start_time": "10:30:00",
+                        "end_time": "12:00:00",
+                        "location": "EER 1.516"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_id": "ECE461S",
+        "department": "ECE",
+        "title": "OPERATING SYSTEMS",
+        "description": "e Laboratory hour(s) to be arranged. Introduction to operating system design and implementation; the shell; process management and system calls; memory managecment; thread management, scheduling, synchronization and concurrency; file sys- 2 tems; input/output systems; virtual machines; and networking and security. Only one of the following may be counted: Electrical and Computer Engineering 461S, Electrical - Engineering 461S, Electrical Engineering 379K (Topic: Operating Systems).",
+        "credit_hours": 4,
+        "semester": "Spring 2027",
+        "prerequisites": [
+            [
+                "ECE312",
+                "ECE319K",
+                "M325K"
+            ],
+            [
+                "ECE312",
+                "ECE319H",
+                "M325K"
+            ],
+            [
+                "ECE312H",
+                "ECE319K",
+                "M325K"
+            ],
+            [
+                "ECE312H",
+                "ECE319H",
+                "M325K"
+            ]
+        ],
+        "sections": [
+            {
+                "section_id": "18445",
+                "instructor": "YERRABALLI, R",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "T",
+                            "TH"
+                        ],
+                        "start_time": "12:30:00",
+                        "end_time": "14:00:00",
+                        "location": "ETC 2.136"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_id": "ECE461T",
+        "department": "ECE",
+        "title": "COMPILERS",
+        "description": "Course number may be repeated for credit when the topics vary. Explore program compilation and translation from high-level into machinelanguages; compiler structure; syntax analysis; semantic analysis; type systems; code generation; intermediate language and representation; control and data flow analysis; and optimization techniques. Electrical and Computer Engineering 461T and Electrical Engineering 479K(Topic: Compilers) may not both be counted. Restricted to electrical and computer engineering majors.",
+        "credit_hours": 4,
+        "semester": "Spring 2027",
+        "prerequisites": [
+            [
+                "ECE306",
+                "ECE312"
+            ],
+            [
+                "ECE306",
+                "ECE312H"
+            ],
+            [
+                "ECE306H",
+                "ECE312"
+            ],
+            [
+                "ECE306H",
+                "ECE312H"
+            ],
+            [
+                "CS429",
+                "CS312"
+            ],
+            [
+                "CS429",
+                "CS312H"
+            ],
+            [
+                "CS429H",
+                "CS312"
+            ],
+            [
+                "CS429H",
+                "CS312H"
+            ]
+        ],
+        "sections": [
+            {
+                "section_id": "18450",
+                "instructor": "EREZ, M",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "T",
+                            "TH"
+                        ],
+                        "start_time": "11:00:00",
+                        "end_time": "12:30:00",
+                        "location": "ECJ 1.204"
+                    },
+                    {
+                        "days": [
+                            "F"
+                        ],
+                        "start_time": "10:30:00",
+                        "end_time": "12:00:00",
+                        "location": "EER 0.810"
+                    }
+                ]
+            },
+            {
+                "section_id": "18455",
+                "instructor": "EREZ, M E",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "T",
+                            "TH"
+                        ],
+                        "start_time": "11:00:00",
+                        "end_time": "12:30:00",
+                        "location": "ECJ 1.204"
+                    },
+                    {
+                        "days": [
+                            "TH"
+                        ],
+                        "start_time": "17:00:00",
+                        "end_time": "18:30:00",
+                        "location": "EER 0.810"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_id": "ECE362K",
+        "department": "ECE",
+        "title": "INTRO TO AUTOMATIC CONTROL",
+        "description": "Explore analysis of linear automatic control systems in time and frequency domains; stability analysis; state variable analysis of continuous-time and discrete-time systems; root locus; Nyquist diagrams; Bode plots; sensitivity; and lead and lag compensation. Electrical and Computer Engineering 362K and Electrical Engineering 362Kmay not both be counted. Restricted to engineering majors.",
+        "credit_hours": 3,
+        "semester": "Spring 2027",
+        "prerequisites": [
+            [
+                "ECE313",
+                "M340L"
+            ],
+            [
+                "ECE313H",
+                "M340L"
+            ]
+        ],
+        "sections": [
+            {
+                "section_id": "18460",
+                "instructor": "CHINCHALI, S",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "T",
+                            "TH"
+                        ],
+                        "start_time": "17:00:00",
+                        "end_time": "18:30:00",
+                        "location": "ECJ 1.214"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_id": "ECE462L",
+        "department": "ECE",
+        "title": "POWER ELECTRNCS LABORATORY",
+        "description": "Explore the analysis, design, and operation of power electronic circuits; power conversion from AC to DC, DC to DC, and DC to AC; rectifiers, inverters, and pulse width modulated motor drives. Examine the use of energy from renewable sources such as photovoltaics and wind in a laboratory setting. Electrical and Computer Engineering 462L and Electrical Engineering 462Lmay not both be counted.",
+        "credit_hours": 4,
+        "semester": "Spring 2027",
+        "prerequisites": [
+            [
+                "ECE411"
+            ],
+            [
+                "ECE411H"
+            ]
+        ],
+        "sections": [
+            {
+                "section_id": "18465",
+                "instructor": "ZHU, Y",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "T",
+                            "TH"
+                        ],
+                        "start_time": "12:30:00",
+                        "end_time": "14:00:00",
+                        "location": "PMA 5.104"
+                    },
+                    {
+                        "days": [
+                            "F"
+                        ],
+                        "start_time": "09:00:00",
+                        "end_time": "12:00:00",
+                        "location": "EER 1.808"
+                    }
+                ]
+            },
+            {
+                "section_id": "18475",
+                "instructor": "ZHU, Y",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "T",
+                            "TH"
+                        ],
+                        "start_time": "12:30:00",
+                        "end_time": "14:00:00",
+                        "location": "PMA 5.104"
+                    },
+                    {
+                        "days": [
+                            "TH"
+                        ],
+                        "start_time": "14:00:00",
+                        "end_time": "17:00:00",
+                        "location": "EER 1.808"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_id": "ECE363M",
+        "department": "ECE",
+        "title": "MICROWAVE AND RADIO FREQ ENGR",
+        "description": "Examine design principles in microwave and radio frequency systems; transmission lines and waveguides; S-parameter representation; impedancematching; microwave network analysis; microwave devices and components; and electromagnetic effects in high-speed and high-frequency applications. Electrical and Computer Engineering 363M and Electrical Engineering 363Mmay not both be counted.",
+        "credit_hours": 3,
+        "semester": "Spring 2027",
+        "prerequisites": [
+            [
+                "ECE325"
+            ]
+        ],
+        "sections": [
+            {
+                "section_id": "18480",
+                "instructor": "LU, R",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "M",
+                            "W"
+                        ],
+                        "start_time": "10:30:00",
+                        "end_time": "12:00:00",
+                        "location": "PMA 7.116"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_id": "ECE364D",
+        "department": "ECE",
+        "title": "INTRO TO ENGINEERING DESIGN",
+        "description": "Introduction to the engineering design process. Explore the assessment and documentation of engineering problems and customer needs, such as acquiring, documenting, and verifying requirements; h f igh-level system design principles; effects of E economic, environmental, ethical, safety, and social issues in design; writing and presenting design specifications; and effective teamwork. Only one of the following may be counted: Electrical anod Computer Engineering 155, Electrical Engineering 155, Electrical and Computer Engineering 364D, Electrical Engineering 364D. Only one of the following may be counted: Electrical and Computer Engineering 364E, 364D, Electrical Engineering 364D, 364E.",
+        "credit_hours": 3,
+        "semester": "Spring 2027",
+        "prerequisites": [
+            [
+                "ASE333T"
+            ],
+            [
+                "BME333T"
+            ],
+            [
+                "CHE333T"
+            ],
+            [
+                "CE333T"
+            ],
+            [
+                "ECE333T"
+            ],
+            [
+                "ES333T"
+            ],
+            [
+                "ME333T"
+            ],
+            [
+                "PGE333T"
+            ],
+            [
+                "BA324H"
+            ]
+        ],
+        "sections": [
+            {
+                "section_id": "18485",
+                "instructor": "SALEH, S",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "M",
+                            "W"
+                        ],
+                        "start_time": "12:00:00",
+                        "end_time": "13:00:00",
+                        "location": "ECJ 1.202"
+                    },
+                    {
+                        "days": [
+                            "M",
+                            "W"
+                        ],
+                        "start_time": "13:30:00",
+                        "end_time": "15:00:00",
+                        "location": null
+                    }
+                ]
+            },
+            {
+                "section_id": "18490",
+                "instructor": "SALEH, S",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "M",
+                            "W"
+                        ],
+                        "start_time": "12:00:00",
+                        "end_time": "13:00:00",
+                        "location": "ECJ 1.202"
+                    },
+                    {
+                        "days": [
+                            "M",
+                            "W"
+                        ],
+                        "start_time": "15:00:00",
+                        "end_time": "16:30:00",
+                        "location": null
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_id": "ECE464H",
+        "department": "ECE",
+        "title": "HONORS SENIOR DESIGN PROJECT",
+        "description": "Additional hour(s) to be arranged. Implement the previously developed engineering system design, including design review, prototyping, project testing and any subsequent design modifications; addressing economic, environmental, ethical, safety, and social issues; documentation of each of the preceding and publicly presenting design results; and working effectively in teams. Only one of the following may be counted: Electrical and Computer Engineering 464H, 464K, 464R, 464S, Electrical Engineering 464H, 464K, 464R, 464S.",
+        "credit_hours": 4,
+        "semester": "Spring 2027",
+        "prerequisites": [
+            [
+                "ECE364D",
+                "ECE438"
+            ],
+            [
+                "ECE364D",
+                "ECE440"
+            ],
+            [
+                "ECE364D",
+                "ECE445L"
+            ],
+            [
+                "ECE364D",
+                "ECE445S"
+            ],
+            [
+                "ECE364D",
+                "ECE460J"
+            ],
+            [
+                "ECE364D",
+                "ECE461L"
+            ],
+            [
+                "ECE364D",
+                "ECE462L"
+            ],
+            [
+                "ECE364D",
+                "ECE468L"
+            ],
+            [
+                "ECE364D",
+                "ECE368L"
+            ],
+            [
+                "ECE364D",
+                "ECE471C"
+            ]
+        ],
+        "sections": [
+            {
+                "section_id": "18495",
+                "instructor": "JOHNSON, B",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "M",
+                            "W"
+                        ],
+                        "start_time": "15:00:00",
+                        "end_time": "16:30:00",
+                        "location": "JGB 2.216"
+                    },
+                    {
+                        "days": [
+                            "M",
+                            "W"
+                        ],
+                        "start_time": "12:00:00",
+                        "end_time": "13:30:00",
+                        "location": null
+                    }
+                ]
+            },
+            {
+                "section_id": "18500",
+                "instructor": "SPEIGHT, E",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "M",
+                            "W"
+                        ],
+                        "start_time": "15:00:00",
+                        "end_time": "16:30:00",
+                        "location": "WEL 2.224"
+                    },
+                    {
+                        "days": [
+                            "M",
+                            "W"
+                        ],
+                        "start_time": "12:00:00",
+                        "end_time": "13:30:00",
+                        "location": null
+                    }
+                ]
+            },
+            {
+                "section_id": "18505",
+                "instructor": "SPEIGHT, E",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "M",
+                            "W"
+                        ],
+                        "start_time": "15:00:00",
+                        "end_time": "16:30:00",
+                        "location": "WEL 2.224"
+                    },
+                    {
+                        "days": [
+                            "M",
+                            "W"
+                        ],
+                        "start_time": "13:30:00",
+                        "end_time": "15:00:00",
+                        "location": null
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_id": "ECE464K",
+        "department": "ECE",
+        "title": "SENIOR DESIGN PROJECT",
+        "description": "Additional hour(s) to be arranged. Implement the previously developed engineering system design, including design review, prototyping, project testing and any subsequent design modifications; addressing economic, environmental, ethical, safety, and social issues; documentation of each of the pr6eceding and publicly presenting design results; and working effectively in teams. Only one of the following may be counted: Electrical and Computer Engineering 464H, 464K, 464R, 464S, Electrical Engineering 464H, 464K, 464R, 464S.",
+        "credit_hours": 4,
+        "semester": "Spring 2027",
+        "prerequisites": [
+            [
+                "ECE364D",
+                "ECE438"
+            ],
+            [
+                "ECE364D",
+                "ECE440"
+            ],
+            [
+                "ECE364D",
+                "ECE445L"
+            ],
+            [
+                "ECE364D",
+                "ECE445S"
+            ],
+            [
+                "ECE364D",
+                "ECE460J"
+            ],
+            [
+                "ECE364D",
+                "ECE461L"
+            ],
+            [
+                "ECE364D",
+                "ECE462L"
+            ],
+            [
+                "ECE364D",
+                "ECE468L"
+            ],
+            [
+                "ECE364D",
+                "ECE368L"
+            ],
+            [
+                "ECE364D",
+                "ECE471C"
+            ]
+        ],
+        "sections": [
+            {
+                "section_id": "18515",
+                "instructor": "SPEIGHT, E",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "M",
+                            "W"
+                        ],
+                        "start_time": "15:00:00",
+                        "end_time": "16:30:00",
+                        "location": "WEL 2.224"
+                    },
+                    {
+                        "days": [
+                            "M",
+                            "W"
+                        ],
+                        "start_time": "12:00:00",
+                        "end_time": "13:30:00",
+                        "location": null
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_id": "ECE468L",
+        "department": "ECE",
+        "title": "POWER SYSTEMS APPARATUS/LAB",
+        "description": "Laboratory hour(s) to be arranged. Explore fundamentals of power systems emphasized through laboratory experiments; complex power, three-phase circuits, per-unit system, transformers, synchronous machines, transmission line models, steady-state analysis, induction machines, capacitor banks, protective relaying, surge arrestors, 0and instrumentation. Electrical and Computer Engineering 368L and Electrical Engineering 368Lmay not both be counted.",
+        "credit_hours": 4,
+        "semester": "Spring 2027",
+        "prerequisites": [
+            [
+                "ECE411"
+            ],
+            [
+                "ECE411H"
+            ]
+        ],
+        "sections": [
+            {
+                "section_id": "18525",
+                "instructor": "SANTOSO, S",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "T",
+                            "TH"
+                        ],
+                        "start_time": "11:00:00",
+                        "end_time": "12:30:00",
+                        "location": "PMA 5.126"
+                    },
+                    {
+                        "days": [
+                            "T"
+                        ],
+                        "start_time": "15:30:00",
+                        "end_time": "18:30:00",
+                        "location": null
+                    }
+                ]
+            },
+            {
+                "section_id": "18530",
+                "instructor": "SANTOSO, S",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "T",
+                            "TH"
+                        ],
+                        "start_time": "11:00:00",
+                        "end_time": "12:30:00",
+                        "location": "PMA 5.126"
+                    },
+                    {
+                        "days": [
+                            "TH"
+                        ],
+                        "start_time": "15:30:00",
+                        "end_time": "18:30:00",
+                        "location": null
+                    }
+                ]
+            },
+            {
+                "section_id": "18535",
+                "instructor": "SANTOSO, S",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "T",
+                            "TH"
+                        ],
+                        "start_time": "11:00:00",
+                        "end_time": "12:30:00",
+                        "location": "PMA 5.126"
+                    },
+                    {
+                        "days": [
+                            "W"
+                        ],
+                        "start_time": "17:00:00",
+                        "end_time": "20:00:00",
+                        "location": null
+                    }
+                ]
+            },
+            {
+                "section_id": "18540",
+                "instructor": "SANTOSO, S",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "T",
+                            "TH"
+                        ],
+                        "start_time": "11:00:00",
+                        "end_time": "12:30:00",
+                        "location": "PMA 5.126"
+                    },
+                    {
+                        "days": [
+                            "T"
+                        ],
+                        "start_time": "18:30:00",
+                        "end_time": "21:30:00",
+                        "location": null
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_id": "ECE372N",
+        "department": "ECE",
+        "title": "TELECOMMUNICATION NETWORKS",
+        "description": "Examine the operation of modern communication networks. Discuss the concept of layered network architecture to gain practical insights on the principal functions and services required for achieving reliable end-to-end communications. Explore networking application design and programming; service interfaces and peer-to-peer protocols; the reference model for TCP/IP; IEEE LAN (Local Area Network) architectures; network-layer and transport-layer issues; link layer with focus on contention-based access; wireless networks that cover WiFi; and basics of cellular networks. Electrical and Computer Engineering 372N and Electrical Engineering 372Nmay not both be counted.",
+        "credit_hours": 3,
+        "semester": "Spring 2027",
+        "prerequisites": [
+            [
+                "M340L",
+                "BME343",
+                "BME335"
+            ],
+            [
+                "M340L",
+                "BME343",
+                "ECE351K"
+            ],
+            [
+                "M340L",
+                "BME343",
+                "ECE351H"
+            ],
+            [
+                "M340L",
+                "BME343",
+                "M362K"
+            ],
+            [
+                "M340L",
+                "ECE313",
+                "BME335"
+            ],
+            [
+                "M340L",
+                "ECE313",
+                "ECE351K"
+            ],
+            [
+                "M340L",
+                "ECE313",
+                "ECE351H"
+            ],
+            [
+                "M340L",
+                "ECE313",
+                "M362K"
+            ],
+            [
+                "M340L",
+                "ECE313H",
+                "BME335"
+            ],
+            [
+                "M340L",
+                "ECE313H",
+                "ECE351K"
+            ],
+            [
+                "M340L",
+                "ECE313H",
+                "ECE351H"
+            ],
+            [
+                "M340L",
+                "ECE313H",
+                "M362K"
+            ],
+            [
+                "M311",
+                "BME343",
+                "BME335"
+            ],
+            [
+                "M311",
+                "BME343",
+                "ECE351K"
+            ],
+            [
+                "M311",
+                "BME343",
+                "ECE351H"
+            ],
+            [
+                "M311",
+                "BME343",
+                "M362K"
+            ],
+            [
+                "M311",
+                "ECE313",
+                "BME335"
+            ],
+            [
+                "M311",
+                "ECE313",
+                "ECE351K"
+            ],
+            [
+                "M311",
+                "ECE313",
+                "ECE351H"
+            ],
+            [
+                "M311",
+                "ECE313",
+                "M362K"
+            ],
+            [
+                "M311",
+                "ECE313H",
+                "BME335"
+            ],
+            [
+                "M311",
+                "ECE313H",
+                "ECE351K"
+            ],
+            [
+                "M311",
+                "ECE313H",
+                "ECE351H"
+            ],
+            [
+                "M311",
+                "ECE313H",
+                "M362K"
+            ]
+        ],
+        "sections": [
+            {
+                "section_id": "18545",
+                "instructor": "CHOWDHURY, K",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "M",
+                            "W"
+                        ],
+                        "start_time": "09:00:00",
+                        "end_time": "10:30:00",
+                        "location": "EER 1.518"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_id": "ECE374N",
+        "department": "ECE",
+        "title": "NEURAL ENGINEERING",
+        "description": "Examine a variety of clinical conditions and their associated neurological basis, and then analyze the engineering solutions to cope with the neurological deficits, with an emphasis on electrical and computer engineering components. Study approaches to design motor neuroprosthetics and sensory neuroprosthetics that restore lost functions. Learn principles of deep brain stimulation, neuromodulation, and brain plasticity. Explore the concepts behind technological approaches for neurorehabilitation, in particular robotics and brain-computer interfaces. Electrical and Computer Engineering 374N and Electrical Engineering 379K(Topic: Neural Engineering) may not both be counted.",
+        "credit_hours": 3,
+        "semester": "Spring 2027",
+        "prerequisites": null,
+        "sections": [
+            {
+                "section_id": "18550",
+                "instructor": "MILLAN, J",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "M",
+                            "W"
+                        ],
+                        "start_time": "17:00:00",
+                        "end_time": "18:30:00",
+                        "location": "ECJ 1.314"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_id": "ECE379K",
+        "department": "ECE",
+        "title": "ASIC DESIGN LAB I",
+        "description": "Course number may be repeated for credit when the topics vary.",
+        "credit_hours": 3,
+        "semester": "Spring 2027",
+        "prerequisites": [
+            [
+                "ECE312"
+            ],
+            [
+                "ECE312H"
+            ],
+            [
+                "ECE313"
+            ],
+            [
+                "ECE313H"
+            ]
+        ],
+        "sections": [
+            {
+                "section_id": "18560",
+                "instructor": "KULKARNI, J",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "M",
+                            "W"
+                        ],
+                        "start_time": "09:00:00",
+                        "end_time": "10:30:00",
+                        "location": "ETC 2.136"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_id": "ECE381K",
+        "department": "ECE",
+        "title": "4-STATISTICAL MCHN LEARNING",
+        "description": "Course number may be repeated for credit when the topics vary. Introduction to the theoretical underpinnings of machine learning and the derivations that transform those foundations into practical algorithms. Discuss empirical risk minimization and the probably approximately correct (PAC) learning framework; the bias-complexity tradeoff; the Vapnik-Chervonenkis dimension; Rademacher complexities; linear predictors; boosting; model selection and validation; convex learning problems; support vector machines and kernel methods; decision trees; clustering; dimensionality reduction; generative models; and variational Bayesian methods. Only one of the following may be counted: Electrical and Computer Engineering 381K (Topic 4), Electrical and Computer Engineering 381V (Topic: Statistical Machine Learning) and Electrical Engineering 381V (Topic: Statistical Machine Learning).",
+        "credit_hours": 3,
+        "semester": "Spring 2027",
+        "prerequisites": null,
+        "sections": [
+            {
+                "section_id": "18575",
+                "instructor": "TAMIR, J",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "T",
+                            "TH"
+                        ],
+                        "start_time": "11:00:00",
+                        "end_time": "12:30:00",
+                        "location": "ECJ 1.304"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_id": "ECE382C",
+        "department": "ECE",
+        "title": "TPCS IN SOFTWARE ENGR/SYS",
+        "description": "Course number may be repeated for credit when the topics vary.",
+        "credit_hours": 3,
+        "semester": "Spring 2027",
+        "prerequisites": [],
+        "sections": [
+            {
+                "section_id": "18605",
+                "instructor": "BARBER, S",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "M",
+                            "W"
+                        ],
+                        "start_time": "10:30:00",
+                        "end_time": "12:00:00",
+                        "location": "EER 1.516"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_id": "ECE382M",
+        "department": "ECE",
+        "title": "ASIC DESIGN LAB I",
+        "description": "Course number may be repeated for credit when the topics vary.",
+        "credit_hours": 3,
+        "semester": "Spring 2027",
+        "prerequisites": [],
+        "sections": [
+            {
+                "section_id": "18625",
+                "instructor": "PAN, Z",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "T",
+                            "TH"
+                        ],
+                        "start_time": "15:30:00",
+                        "end_time": "17:00:00",
+                        "location": "ECJ 1.314"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_id": "ECE382N",
+        "department": "ECE",
+        "title": "17-SUPERSCALAR MICROPROC ARCH",
+        "description": "Course number may be repeated for credit when the topics vary. Examine superscalar e processor architectures; instruction level parallelism; machine level parallelism; superscalar organization; instruction windows; reservation station; register data flow; register renaming; reorder buffers; memory disambiguation; branch prediction; value prediction; instruction reuse techniques; comparison with very long instruction word V (VLIW), single instruction-multiple data (SIMD), and multiple instruction-multiple data s (MIMD) approaches; memory systemsfor superscalar processors; design for performance and power efficiency;performance evaluation of superscalar processors; and case studies. Electrical and Computer Engineering 382N (Topic 17) and Electrical Engineering 382N (Topic 17) may not both be counted.",
+        "credit_hours": 3,
+        "semester": "Spring 2027",
+        "prerequisites": null,
+        "sections": [
+            {
+                "section_id": "18635",
+                "instructor": "PATT, Y",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "M",
+                            "W"
+                        ],
+                        "start_time": "17:00:00",
+                        "end_time": "18:30:00",
+                        "location": "ECJ 1.204"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_id": "ECE382V",
+        "department": "ECE",
+        "title": "ENTERPRISE NETWORK SECURITY",
+        "description": "Course number may be repeated for credit when the topics vary.",
+        "credit_hours": 3,
+        "semester": "Spring 2027",
+        "prerequisites": null,
+        "sections": [
+            {
+                "section_id": "18655",
+                "instructor": "YADWADKAR, N E",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "M",
+                            "W"
+                        ],
+                        "start_time": "15:00:00",
+                        "end_time": "16:30:00",
+                        "location": "BUR 224"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_id": "ECE383L",
+        "department": "ECE",
+        "title": "ELECTROMAGNETIC FIELD THEORY",
+        "description": "Examine Maxwell's equations; wave propagation in materials; guided waves; surface plasmon; photonic crystal; nonlocal metasurfaces; and basic antenna theory. Electrical and Computer Engineering 383L and Electrical Engineering 383Lmay not both be counted.",
+        "credit_hours": 3,
+        "semester": "Spring 2027",
+        "prerequisites": [],
+        "sections": [
+            {
+                "section_id": "18660",
+                "instructor": "GUO, C",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "T",
+                            "TH"
+                        ],
+                        "start_time": "15:30:00",
+                        "end_time": "17:00:00",
+                        "location": "ECJ 1.306"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_id": "ECE383V",
+        "department": "ECE",
+        "title": "MICRWVE AND RADIO FREQ ENGR",
+        "description": "Course number may be repeated for credit when the topics vary.",
+        "credit_hours": 3,
+        "semester": "Spring 2027",
+        "prerequisites": [],
+        "sections": [
+            {
+                "section_id": "18670",
+                "instructor": "WASSERMAN, D",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "M",
+                            "W"
+                        ],
+                        "start_time": "13:30:00",
+                        "end_time": "15:00:00",
+                        "location": "ECJ 1.314"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_id": "ECE384N",
+        "department": "ECE",
+        "title": "2-ACOUSTICS II",
+        "description": "Course number may be repeated for credit when the topics vary. Spherical and cylindrical waves, radiation and scattering, multipole expansions, Green's functions, waveguides, sound beams, Fourier acoustics, Kirchhoff theory of diffraction, and arrays. Only one of the following may be counted: Electrical and Computer Engineering 384N E (Topic 2), Electrical Engineering 384N (Topic 2), Mechanical Engineering 384N (Topic 2).",
+        "credit_hours": 3,
+        "semester": "Spring 2027",
+        "prerequisites": [],
+        "sections": [
+            {
+                "section_id": "18685",
+                "instructor": "HABERMAN, M E",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "T",
+                            "TH"
+                        ],
+                        "start_time": "09:30:00",
+                        "end_time": "11:00:00",
+                        "location": "ETC 5.148"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_id": "ECE385J",
+        "department": "ECE",
+        "title": "1-NEURAL ENGINEERING",
+        "description": "Course number may be repeated for cfredit when the topics vary. Examine a variety of clinical conditions and their associated neurological basis, and then analyze the engineering solutions to cope with the neurological deficits, with an emphasis on electrical and computer engineering components. Study approaches to design motor neuroprosthetics and sensory neuroprosthetics that restore lost functions. Learn principles of deep brain stimulation, neuromodulation, and brain plasticity. Explore the concepts c o f a . i c u r , i n e e ( : N u ral Engineering) and 385J (Topic 1) may not both be counted.",
+        "credit_hours": 3,
+        "semester": "Spring 2027",
+        "prerequisites": null,
+        "sections": [
+            {
+                "section_id": "18695",
+                "instructor": "RYLANDER, H",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "T",
+                            "TH"
+                        ],
+                        "start_time": "09:30:00",
+                        "end_time": "11:00:00",
+                        "location": "CMA 3.108"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_id": "ECE390V",
+        "department": "ECE",
+        "title": "STARTUP CONSULTING PRACTICM",
+        "description": "Course number may be repeated for credit when the topics vary.",
+        "credit_hours": 3,
+        "semester": "Spring 2027",
+        "prerequisites": [],
+        "sections": [
+            {
+                "section_id": "18700",
+                "instructor": "BIDOT, I",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "M"
+                        ],
+                        "start_time": "15:00:00",
+                        "end_time": "18:00:00",
+                        "location": "RRH 5.408"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_id": "ECE392L",
+        "department": "ECE",
+        "title": "COMPUTATIONAL ELECTROMAGNETICS",
+        "description": "Examine fundamental concepts in wave scattering; concepts and implementations of transfer matrices and scattering matrix; concepts andimplementations of plane-wave solvers to compute scattering from periodic structures, including rigorous coupledwave analysis and overview of photonic band theory. Discuss concepts and implementations of finite-difference and finite-element methods, including training and hands-on sessions on the use of commercial software. Explore a variety of applications of computational electromagnetics to contemporary research subjects including advanced photonic devices, metamaterials, plasmonics, and time-varying media, among others. Electrical and Computer Engineering 392L and Electrical Engineering 392Lmay not both be counted.",
+        "credit_hours": 3,
+        "semester": "Spring 2027",
+        "prerequisites": [],
+        "sections": [
+            {
+                "section_id": "18705",
+                "instructor": "GALIFFI, E",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "M",
+                            "W"
+                        ],
+                        "start_time": "15:00:00",
+                        "end_time": "16:30:00",
+                        "location": null
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_id": "ECE394",
+        "department": "ECE",
+        "title": "7-POWER ELEC DEVICES AND SYS",
+        "description": "Course number may be repeated for credit when the topics vary. Explore power electronic components and circuits; high-voltage, direct current (HVDC) converters; electronic drives for machines; AC/DC converters. Electrical and Computer Engineering 394 (Topic 7) and Electrical Engineering 394 (Topic 7) may not both be counted.",
+        "credit_hours": 3,
+        "semester": "Spring 2027",
+        "prerequisites": [],
+        "sections": [
+            {
+                "section_id": "18710",
+                "instructor": "ZHU, Y",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "T",
+                            "TH"
+                        ],
+                        "start_time": "12:30:00",
+                        "end_time": "14:00:00",
+                        "location": "PMA 5.104"
+                    },
+                    {
+                        "days": [
+                            "F"
+                        ],
+                        "start_time": "09:00:00",
+                        "end_time": "12:00:00",
+                        "location": "EER 1.808"
+                    }
+                ]
+            },
+            {
+                "section_id": "18725",
+                "instructor": "ZHU, H",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "M",
+                            "W"
+                        ],
+                        "start_time": "09:00:00",
+                        "end_time": "10:30:00",
+                        "location": "ECJ 1.306"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_id": "ECE394J",
+        "department": "ECE",
+        "title": "2-POWER SYSTEM ENGINEERING II",
+        "description": "Course number may be repeated for credit when the topics vary. Explore advanced /techniques for solving large power networks; load flow,symmetrical components, and short circuit analysis. Electrical and Computer Engineering 394J (Topic 2) and Electri- 1cal Engineering 394J (Topic 2) may not both be counted.",
+        "credit_hours": 3,
+        "semester": "Spring 2027",
+        "prerequisites": null,
+        "sections": [
+            {
+                "section_id": "18730",
+                "instructor": "SANTOSO, S",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "T",
+                            "TH"
+                        ],
+                        "start_time": "09:30:00",
+                        "end_time": "11:00:00",
+                        "location": "PMA 6.112"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_id": "ECE394L",
+        "department": "ECE",
+        "title": "POWER SYSTEMS APPARATUS/LAB",
+        "description": "0Examine the fundamentals of power systems emphasized through laboratory experiments. Explore complex power, three-phase circuits, per-unit system, transformers, synchronous machines, transmission line models, steady-state analysis, induction machines, capacitor banks, protective relaying, surge arrestors, and instrumentation. / Only one of the following may be counted: Electrical and Computer Engineering 394L, Electrical Engineering 394L, 394V (Topic: Power Systems Apparatus and Laboratory). 0",
+        "credit_hours": 3,
+        "semester": "Spring 2027",
+        "prerequisites": [],
+        "sections": [
+            {
+                "section_id": "18735",
+                "instructor": "SANTOSO, S",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "T",
+                            "TH"
+                        ],
+                        "start_time": "11:00:00",
+                        "end_time": "12:30:00",
+                        "location": "PMA 5.126"
+                    },
+                    {
+                        "days": [
+                            "TH"
+                        ],
+                        "start_time": "15:30:00",
+                        "end_time": "18:30:00",
+                        "location": null
+                    }
+                ]
+            },
+            {
+                "section_id": "18740",
+                "instructor": "SANTOSO, S",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "T",
+                            "TH"
+                        ],
+                        "start_time": "11:00:00",
+                        "end_time": "12:30:00",
+                        "location": "PMA 5.126"
+                    },
+                    {
+                        "days": [
+                            "W"
+                        ],
+                        "start_time": "17:00:00",
+                        "end_time": "20:00:00",
+                        "location": null
+                    }
+                ]
+            },
+            {
+                "section_id": "18745",
+                "instructor": "SANTOSO, S",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "T",
+                            "TH"
+                        ],
+                        "start_time": "11:00:00",
+                        "end_time": "12:30:00",
+                        "location": "PMA 5.126"
+                    },
+                    {
+                        "days": [
+                            "T"
+                        ],
+                        "start_time": "18:30:00",
+                        "end_time": "21:30:00",
+                        "location": null
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_id": "ECE396K",
+        "department": "ECE",
+        "title": "8-ULTRA-LRG-SCALE INTEG TCHNQ",
+        "description": "Course number may be repeated for credit when the topics vary. Explore the theory of electron, magnetic, and electro-optic devices. Examine integrated circuit processing; crystal growth and wafer preparation; epitaxial growth; oxidation, diffusion, and ion implantation; thin-film deposition techniques; and lithography and etching. Participate in an individual laboratory. Electrical and Computer Engineering 396K (Topic 8) and Electrical Engineering 396K (Topic 8) may not both be counted.",
+        "credit_hours": 3,
+        "semester": "Spring 2027",
+        "prerequisites": null,
+        "sections": [
+            {
+                "section_id": "18760",
+                "instructor": "DODABALAPUR, A",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "M",
+                            "W"
+                        ],
+                        "start_time": "15:00:00",
+                        "end_time": "16:30:00",
+                        "location": "EER 1.512"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_id": "ECE396M",
+        "department": "ECE",
+        "title": "2-QUANTUM INFORMATN HARDWARE",
+        "description": "Course number may be repeated for credit when the topics vary. Examine quantum mechanical principles as applied to electron devices, lasers, and electro-optics; material properties and interaction of radiation and material. Explore various hardware plat forms used for quantum information processing from an applied physics perspective. Examine the physical requirements for a hardware platform to process quantum information. Review characteristics of current hardware platforms such as superconducting quantum circuits, atomic systems, solid-state spins and optical photons. Electrical and Computer Engineering 396M (Topic 2) and Electrical Engineering 396V (Topic: Quantum Information Hardware) may not both be counted.",
+        "credit_hours": 3,
+        "semester": "Spring 2027",
+        "prerequisites": [],
+        "sections": [
+            {
+                "section_id": "18765",
+                "instructor": "SHANKAR, S",
+                "status": "unknown",
+                "meetings": [
+                    {
+                        "days": [
+                            "M",
+                            "W"
+                        ],
+                        "start_time": "09:00:00",
+                        "end_time": "10:30:00",
+                        "location": "PMA 7.112"
+                    }
+                ]
+            }
+        ]
+    }
+]

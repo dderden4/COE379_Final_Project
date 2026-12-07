@@ -1,0 +1,1869 @@
+course unique days time room instructor c
+C E 398D DEPARTMENTAL REPORT
+Hour(s) to be arranged. Offered on the credit/no credit basis only. Preparation of a re-
+port to fulfill the requirement for the master's degree under the departmental report op-
+tion. Prerequisite: Graduate standing in civil engineering and consent of the supervis-
+ing professor and the graduate adviser.
+• 17615
+C E 398R MASTER'S REPORT
+Hour(s) to be arranged. Offered on the credit/no credit basis only. Preparation of a re-
+port to fulfill the requirement for the Master of Science in Engineering degree under
+the Graduate School report option. Prerequisite: Graduate standing in civil engineering
+and consent of the supervising professor and the graduate adviser.
+• 17620
+C E 398T SUPV TEACHING IN CIVIL ENGR
+Special training in teaching methods and procedures for civil engineering courses, in-
+cluding laboratory courses; the development of new material and methods to update
+present courses. Prerequisite: Graduate standing. meets with M E 398T.
+• 17625 W 900 - 1200 ETC 7.146 BORREGO, M
+C E 399W DISSERTATION
+Hour(s) to be arranged. Offered on the credit/no credit basis only. May be repeated for
+credit. Prerequisite: Admission to candidacy for the doctoral degree.
+• 17630
+C E 699W DISSERTATION
+Hour(s) to be arranged. Offered on the credit/no credit basis only. May be repeated for
+credit. Prerequisite: Admission to candidacy for the doctoral degree.
+• 17635 C
+C E 999W DISSERTATION
+Hour(s) to be arranged. Offered on the credit/no credit basis only. May be repeated for
+credit. Prerequisite: Admission to candidacy for the doctoral degree. E
+• 17640
+E
+EVE 302 FNDTNS ENVIRONMENTAL ENGR
+Foundational principles in environmental engineering, sources of contaminants, phys-
+ics and chemistry of water, air, soil, concepts and tools for assessing sustainability.
+Prerequisite: Credit or registration for Chemistry 302. 0
+• 17695 MW 1100 - 1200 EER 1.504 KATZ, L
+M 800 - 1100 GLT 3.118
+• 17700 MW 1100 - 1200 EER 1.504 KATZ, L
+W 800 - 1100 GLT 3.118
+/
+• 17705 MW 1100 - 1200 EER 1.504 KATZ, L
+T 930 - 1230P GLT 3.118
+0
+• 17710 MW 1100 - 1200 EER 1.504 KATZ, L
+M 200 - 500P GLT 3.118
+• 17715 MW 1100 - 1200 EER 1.504 KATZ, L
+T 200 - 500P GLT 3.118
+1 E
+EVE 312 ENVIR ENGINEERING/SCIENCE
+Quantitative evaluations of environmental processes including mass and energy bal-
+ances, mass and heat transfer, chemical kinetics, water quality modeling, water treat-
+ment, indoor and outdoor air quality, and risk analyses. Prerequisite: Environmental
+Engineering 302 and credit or registration for Civil Engineering 333T or Engineering
+Studies 333T, and Mathematics 427J.
+f
+• 17720 MW 300 - 400P BUR 130 SALEH, N
+F 800 - 1100 GLT 3.106
+• 17725 MW o300 - 400P BUR 130 SALEH, N
+TH 930 - 1230P GLT 3.106
+• 17730 MW 300 - 400P BUR 130 SALEH, N
+W 1200 - 300P GLT 3.106
+• 17735 MW 300 - 400P BUR 130 SALEH, N
+F 100 - 400P GLT 3.106
+E
+s
+EVE 370 DSGN ENV COMMUNITY IMPROVMT
+Application of engineering to a project that addresses a local, nationalor international
+community or design challenge. Problem statement, project objectives, stakeholder
+ainput, technical problem solving, environmental, social and economic assessment is
+performed collaboratively within a multidisciplinary team to develop a final design for a
+comprehensive service-learning project. Prerequisite: Civil Engineering 342 or 369L.
+• 17740 MWF 100 - 200P BUR 136 DEEDS, N
+TH 330 - 530P BUR 134
+EVE 377K BIOCHEMICAL ENGINEERING
+Course number may be repeated for credit when the topics vary. Various specified
+topics or conference course. Prerequisite: Varies with the topic. meets with CHE 338.
+• 17745 TTH 800 - 930 UTC 1.146 STACHOWIAK, J
+DESIGN FOR ENVIRONMENT
+Course number may be repeated for credit when the topics vary. Various specified
+topics or conference course. Prerequisite: Varies with the topic. meets with CHE 341.
+• 17750 TTH 930 - 1100 ECJ 3.402 TULLOS, E
+ENVIRONMENT/PUBLIC HEALTH
+Course number may be repeated for credit when the topics vary. Various specified E
+topics or conference course. Prerequisite: Varies with the topic.
+• 17755 MW 1130 - 100P ECJ 3.402 KINNEY, K
+114
+course unique days time room instructor
+ENVRNMNTL TRNSPRT PHENOMENA
+Course number may be repeated for credit when the topics vary. Various specified
+topics or conference course. Prerequisite: Varies with the topic. meets with C E 397.
+• 17760 TTH 930 - 1100 ECJ 3.122 KUMAR, M
+SAVING ENERGY THROUGH ENGR
+Course number may be repeated for credit when the topics vary. Various specified
+topics or conference course. Prerequisite: Varies with the topic.
+• 17765 TTH 1230 - 200P ECJ 3.402 KOCKELMAN, K
+SEPARATN PROC/MASS TRANSFER
+Course number may be repeated for credit when the topics vary. Various specified
+topics or conference course. Prerequisite: Varies with the topic. meets with CHE 363.
+• 17770 TTH 1100 - 1230P EER 1.528 PLANTZ, A
+W 400 - 600P
+6
+7-INDEPENDENT STUDY
+Hour(s) to be arranged. Course number may be repeated for credit when the topics
+vary. Various specified topics or conference course. Conduct independent research
+with a tenure track faculty memb2er in the Fariborz Maseeh Department of Civil, Archi-
+tectural, and Environmental Engineering. Prepare a project proposal and a final report,
+each of which is evaluated by the faculty supervisor. Environmental Engineering 377K
+(Topic: Independent Study) and 177K, 277K, 377K (Topic 7) may not both be counted.
+Restricted to enviro0nmental engineering majors. Prerequisite: Varies with the topic.
+Additional prerequisite: Consent of instructor.
+• 17775
+CHANDRA FAMIL2Y DEPARTMENT OF ELECTRICAL AND COMPUTER
+ENGINEERING
+Electrical and Computer Engineering - ECE
+/
+ECE 3102 INTRO ELECTRICAL ENGINEERING
+Examine the scope and nature of professional activities of electrical engineers, includ-
+ing problem-solving techniques; analysis and design methods; engineering profes-
+sional ethics; analysis of analog resistive circuits, including Thevenin/Norton equiva-
+0lents, mesh analysis, and nodal analysis; and operational amplifiers (DC response).
+Only one of the following may be counted: Electrical and Computer Engineering 302,
+302H, Electrical Engineering 302, 302H. Prerequisite: Credit with a grade of at least
+C- or registration for Mathematics 408C or 408K.
+/ • 17830 MW 130 - 300P TELANG, N
+F 1000 - 1200
+• 17835 MW 130 - 300P TELANG, N
+0
+F 1200 - 200P
+• 17840 MW 130 - 300P TELANG, N
+F 200 - 400P
+ECE 402 INTRO ELECTRICAL ENGINEERING
+Examine the scope and nature of professional activities of electrical engineers, includ-
+ing problem-solving techniques; analysis and design methods; engineering profes-
+sional ethics; analysis of analog resistive circuits, including Thevenin/Norton equiva-
+lents, mesh analysis, and nodal analysis; and operational amplifiers (DC response).
+Only one of the following may be counted: Electrical and Computer Engineering 302,
+302H, Electrical Engineering 302, 302H. Prerequisite: Credit with a grade of at least
+C- or registration for Mathematics 408C or 408K.
+• 17842 MW 130 - 300P BUR 134 TELANG, N
+F 200 - 400P EER 1.826
+• 17843 MW 130 - 300P BUR 134 TELANG, N
+F 1200 - 200P EER 1.826
+• 17844 MW 130 - 300P BUR 134 TELANG, N
+F 1000 - 1200 EER 1.826
+ECE 306 INTRODUCTION TO COMPUTING
+Introduction to computing including bits and operations on bits, number formats,
+arithmetic and logic operations, and digital logic. Explore theVon Neumann model of
+processing including memory, arithmetic logic unit, registers, and instruction decoding
+and execution. Examine structured programming and debugging, machine and as-
+sembly language programming, the structure of an assembler, physical input/output
+through device registers, subroutine call/return; trap instruction, stacks and applica-
+tions of stacks. Only one of the following may be counted: Biomedical Engineering
+306, Electrical and Computer Engineering 306, 306H, Electrical Engineering 306,
+306H. Prerequisite: Credit with a grade of at least a C- or registration for Mathematics
+408C or 408K.
+• 17845 MW 300 - 430P TELANG, N
+F 900 - 1000
+• 17850 MW 300 - 430P TELANG, N
+F 1000 - 1100
+• 17855 MW 300 - 430P TELANG, N
+F 1100 - 1200
+• 17860 MW 300 - 430P TELANG, N
+F 1200 - 100P
+ECE 406 INTRODUCTION TO COMPUTING
+Introduction to computing including bits and operations on bits, number formats,
+arithmetic and logic operations, and digital logic. Explore theVon Neumann model of
+processing including memory, arithmetic logic unit, registers, and instruction decoding
+and execution. Examine structured programming and debugging, machine and as-
+sembly language programming, the structure of an assembler, physical input/output
+course unique days time room instructor
+through device registers, subroutine call/return; trap instruction, stacks and applica-
+tions of stacks. Only one of the following may be counted: Biomedical Engineering
+306, Electrical and Computer Engineering 306, 306H, Electrical Engineering 306,
+306H. Prerequisite: Credit with a grade of at least a C- or registration for Mathematics
+408C or 408K.
+• 17861 MW 300 - 430P ACS 0.104 TELANG, N
+F 1200 - 100P ECJ 1.304
+• 17862 MW 300 - 430P ACS 0.104 TELANG, N
+F 1100 - 1200 ECJ 1.304
+• 17863 MW 300 - 430P ACS 0.104 TELANG, N
+F 1000 - 1100 ECJ 1.304
+• 17864 MW 300 - 430P ACS 0.104 TELANG, N
+F 900 - 1000 ECJ 1.304
+ECE 107H ENGINEERING LEADERSHIP: HONORS
+Offered on the letter-grade basis only. Explore different research areas in electrical
+and computer engineering and participate in community service projects within the
+discipline.
+• 17865 TH 100 - 200P EER 0.810 TELANG, N
+ECE 411 CIRCUIT THEORY
+Examine capacitance and inductance; first- and second-order transient circuit re-
+sponse, including operational amplifier circuits; sinusoidal steady state analysis; Bode
+plots; complex power in single and balanced three-phase systems; transformers; two-
+port networks (Z-parameters and Y-parameters); and computer-aided analysis and
+design. Only one of the following may be counted: Biomedical Engineering 311, Elec-
+trical and Computer Engineering 411, 411H, Electrical Engineering 411. Prerequisite:
+One of the following with a grade of at least C-: Electrical and Computer Engineering
+302 (or Electrical Engineering 302) or 302H (or Electrical Engineering 302H); credit
+with a grade of at least C- or registration for Mathematics 427J or 427K; credit with a
+grade of at least C- or registration for Physics 303E, or Physics 303L and 105N or
+103N.
+• 17870 MW 130 - 300P EER 1.516 SWARTZLANDER, E
+T 1100 - 100P EER 0.818
+• 17875 MW 130 - 300P EER 1.516 SWARTZLANDER, E
+T 230 - 430P EER 0.818
+• 17880 MW 130 - 300P EER 1.516 SWARTZLANDER, E
+T 430 - 630P EER 0.818
+• 17885 MW 300 - 430P ECJ 1.214 JIA, Y 0
+T 900 - 1100 EER 0.818
+• 17890 MW 300 - 430P ECJ 1.214 JIA, Y
+M 430 - 630P EER 0.818
+• 17895 MW 300 - 430P ECJ 1.214 JIA, Y /
+M 630 - 830P EER 0.818
+ECE 111S TOOLS TO ENHANCE ACDMC SUCCESS 0
+Explore the components necessary to enhance academic success in engineering
+coursework including academic self-regulation, time management, self-discipline,
+goal-setting, weekly and semester planning, growth mindset, self-motivation, man-
+agement of anxiety and stress, learning and1 memory, learning strategies, retrieval
+practices, and exam preparation. Only one of the following may be counted: Electrical
+and Computer Engineering 111S, Electrical Engineering 109K (Topic: Enhancing Ac-
+ademicSuccess), 111S.
+• 17900 T 100 - 200P EER 0.810 TELANG, N
+ECE 312 SOFTWR DSGN AND IMPLEMENTATN I
+f
+Explore basic problem solving, design and implementation techniques for imperative
+programming; structured programming in the C/C++ language; programming idioms.
+Examine softwareo design principles, including modularity, coupling and cohesion;
+software engineering tools; elementary data structures; and asymptotic analysis. Only
+one of the following may be counted: Electrical and Computer Engineering 312, 312H
+Electrical Engineering 312, 312H. Prerequisite: The following coursework with a grade
+of at least C-: Biomedical Engineering 306 or Electrical and Computer Engineering
+306 (or Electrical Engineering 306) or 306H (or Electrical Engineering 306H), and
+s319K (or Electrical Engineering 319K) or 319H (or Electrical Engineering 319H).
+• 17905 MW 900 - 1030 SPEIGHT, E
+W 1000 - 1100
+• 17910 MW 900 - 1030 SPEIGHT, E
+a W 1200 - 100P
+• 17915 MW 300 - 430P ZHAO, Z
+M 1100 - 1200
+• 17920 MW 300 - 430P ZHAO, Z
+M 1200 - 100P
+ECE 412 SOFTWR DSGN AND IMPLEMENTATN I
+Explore basic problem solving, design and implementation techniques for imperative
+programming; structured programming in the C/C++ language; programming idioms.
+Examine software design principles, including modularity, coupling and cohesion;
+software engineering tools; elementary data structures; and asymptotic analysis. Only
+one of the following may be counted: Electrical and Computer Engineering 312, 312H
+Electrical Engineering 312, 312H. Prerequisite: The following coursework with a grade
+of at least C-: Biomedical Engineering 306 or Electrical and Computer Engineering
+306 (or Electrical Engineering 306) or 306H (or Electrical Engineering 306H), and
+319K (or Electrical Engineering 319K) or 319H (or Electrical Engineering 319H).
+• 17924 MW 300 - 430P ART 1.110 BAKER, J
+M 200 - 300P EER 0.818
+ECE 312 SOFTWR DSGN AND IMPLEMENTATN I
+Explore basic problem solving, design and implementation techniques for imperative
+programming; structured programming in the C/C++ language; programming idioms.
+Examine software design principles, including modularity, coupling and cohesion;
+course unique days time room instructor
+software engineering tools; elementary data structures; and asymptotic analysis. Only
+one of the following may be counted: Electrical and Computer Engineering 312, 312H,
+Electrical Engineering 312, 312H. Prerequisite: The following coursework with a grade
+s of at least C-: Biomedical Engineering 306 or Electrical and Computer Engineering
+306 (or Electrical Engineering 306) or 306H (or Electrical Engineering 306H), and
+319K (or Electrical Engineering 319K) or 319H (or Electrical Engineering 319H).
+• 17925 MW 300 - 430P ZHAO, Z
+M 200 - 300P
+ECE 412 SOFTWR DSGN AND IMPLEMENTATN I
+Explore basic problem solving, design and implementation techniques for imperative
+programming; structured programming in the C/C++ language; programming idioms.
+Examine software design principles, including modularity, coupling and cohesion;
+software engineering tools; elementary data structures; and asymptotic analysis. Only
+one of the following may be counted: E6lectrical and Computer Engineering 312, 312H,
+Electrical Engineering 312, 312H. Prerequisite: The following coursework with a grade
+of at least C-: Biomedical Engineering 306 or Electrical and Computer Engineering
+306 (or Electrical Engineering 306) or 306H (or Electrical Engineering 306H), and
+319K (or Electrical Engin2eering 319K) or 319H (or Electrical Engineering 319H).
+• 17926 MW 300 - 430P ART 1.110 BAKER, J
+M 1200 - 100P EER 0.818
+• 17927 MW 300 - 430P ART 1.110 BAKER, J
+e
+M 1100 - 1200 EER 0.818
+- 0
+• 17928 MW 900 - 1030 PAR 301 SPEIGHT, E
+W 1200 - 100P EER 0.818
+-
+• 17929 MW 900 - 1030 PAR 301 SPEIGHT, E
+W 1000 - 1100 EER 0.818
+2
+ECE 312H SOFTWR DSGN/IMPLEMNTATN I: HON
+Explore basic problem solving, design and implementation techniques for imperative
+programming; structured programming in the C/C++ language; programming idioms.
+Examine software design principles, including modularity, coupling and cohesion;
+/
+software engineering tools; elementary data structures; and asymptotic analysis. Only
+one of the following may be counted: Electrical and Computer Engineering 312, 312H,
+1
+Electrical Engineering 312, 312H. Prerequisite: Biomedical Engineering 306 or Electri-
+cal and Computer Engineering 306 (or Electrical Engineering 306) with a grade of at
+leastB+ or Electrical and Computer Engineering 306H (or Electrical Engineering 306H)
+with a grade of at least B; and credit or registrationfor Electrical and Computer Engi-
+0neering 319H.
+• 17930 MW 1200 - 130P SPEIGHT, E
+TH 900 - 1000
+• 17935 MW 1200 - 130P SPEIGHT, E
+/ TH 1000 - 1100
+• 17940 MW 1200 - 130P SPEIGHT, E
+0 TH 100 - 200P
+• 17945 MW 1200 - 130P SPEIGHT, E
+TH 700 - 800P
+• 17950 TTH 200 - 330P SANTACRUZ, P
+TH 1100 - 1200
+• 17955 TTH 200 - 330P SANTACRUZ, P
+l
+TH 1200 - 100P
+• 17960 TTH 200 - 330P SANTACRUZ, P
+TH 500 - 600P
+ECE 412H SOFTWR DSGN/IMPLEMNTATN I: HON
+Explore basic problem solving, design and implementation techniques for imperative
+programming; structured programming in the C/C++ language; programming idioms.
+Examine software design principles, including modularity, coupling and cohesion;
+software engineering tools; elementary data structures; and asymptotic analysis. Only
+y
+one of the following may be counted: Electrical and Computer Engineering 312, 312H,
+H,
+Electrical Engineering 312, 312H. Prerequisite: Biomedical Engineering 306 or Electri-
+e
+cal and Computer Engineering 306 (or Electrical Engineering 306) with a grade of at
+leastB+ or Electrical and Computer Engineering 306H (or Electrical Engineering 306H)
+with a grade of at least B; and credit or registrationfor Electrical and Computer Engi-
+neering 319H.
+• 17961 TTH 200 - 330P PMA 5.104 SANTACRUZ, P
+TH 1200 - 100P EER 0.818
+• 17962 TTH 200 - 330P PMA 5.104 SANTACRUZ, P
+TH 1100 - 1200 EER 0.818
+• 17963 TTH 200 - 330P PMA 5.104 SANTACRUZ, P
+TH 600 - 700P EER 0.818
+• 17964 TTH 200 - 330P PMA 5.104 SANTACRUZ, P
+TH 500 - 600P EER 0.818
+ECE 312H SOFTWR DSGN/IMPLEMNTATN I: HON
+Explore basic problem solving, design and implementation techniques for imperative
+programming; structured programming in the C/C++ language; programming idioms.
+Examine software design principles, including modularity, coupling and cohesion;
+y
+software engineering tools; elementary data structures; and asymptotic analysis. Only
+H,
+one of the following may be counted: Electrical and Computer Engineering 312, 312H,
+e
+Electrical Engineering 312, 312H. Prerequisite: Biomedical Engineering 306 or Electri-
+cal and Computer Engineering 306 (or Electrical Engineering 306) with a grade of at
+leastB+ or Electrical and Computer Engineering 306H (or Electrical Engineering 306H)
+with a grade of at least B; and credit or registrationfor Electrical and Computer Engi-
+neering 319H.
+• 17965 TTH 200 - 330P SANTACRUZ, P
+TH 600 - 700P
+115
+course unique days time room instructor c
+ECE 412H SOFTWR DSGN/IMPLEMNTATN I: HON
+Explore basic problem solving, design and implementation techniques for imperative
+programming; structured programming in the C/C++ language; programming idioms.
+Examine software design principles, including modularity, coupling and cohesion;
+software engineering tools; elementary data structures; and asymptotic analysis. Only E
+one of the following may be counted: Electrical and Computer Engineering 312, 312H,
+Electrical Engineering 312, 312H. Prerequisite: Biomedical Engineering 306 or Electri-
+cal and Computer Engineering 306 (or Electrical Engineering 306) with a grade of at
+leastB+ or Electrical and Computer Engineering 306H (or Electrical Engineering 306H)
+with a grade of at least B; and credit or registrationfor Electrical and Computer Engi-
+neering 319H.
+• 17966 MW 1200 - 130P UTC 3.102 SPEIGHT, E
+TH 700 - 800P EER 0.818
+• 17967 MW 1200 - 130P UTC 3.102 SPEIGHT, E
+TH 1000 - 1100 EER 0.818
+• 17968 MW 1200 - 130P UTC 3.102 SPEIGHT, E
+TH 900 - 1000 EER 0.818
+• 17969 MW 1200 - 130P UTC 3.102 SPEIGHT, E
+TH 100 - 200P EER 0.818
+ECE 313 LINEAR SYSTEMS AND SIGNALS
+Examine representation of signals and systems; system properties; sampling; Laplace
+and z-transforms; transfer functions and frequency response; convolution; stability;
+Fourier transform; feedback; and control applications. Explore computer analysis us- E
+ing MATLAB or Python. Only one of the following may be counted: Biomedical Engi-
+neering 343, Electrical and Computer Engineering 313, 313H, Electrical Engineering
+313. Prerequisite: Electrical and Computer Engineering 302 (or Electrical Engineering
+302), or Electrical and Computer Engineering 302H (or Electrical Engineering 302H)
+with a grade of at least C-; Mathematics 427J or 427K with a grade of at least C-; and
+credit with a grade of at least C- or registration for Mathematics 340L or 311.
+• 17970 TTH 930 - 1100 EER 1.516 HALL, N
+• 17975 MW 300 - 430P BUR 216 CHOWDHURY, S
+• 17980 TTH 330 - 500P ECJ 1.214 SANTACRUZ, P
+ECE 316 DIGITAL LOGIC DESIGN
+Explore boolean algebra; analysis and design of combinational and sequential logic
+circuits; state machine design and state tables and graphs; simulation of combination- E
+al and sequential circuits; applications to computer design; and hardware description
+0
+languages (HDLs) and field-programmable gate arrays (FPGAs). Electrical and Com-
+puter Engineering 316 and Electrical Engineering 316 may not both be counted. Pre-
+requisite: Biomedical Engineering 306, Computer Science 429, Electrical and Com-
+puter Engineering 306 (or Electrical Engineering 306) or 306H (or Electrical Engineer-
+ing 306H) with a grade of at least C-. /
+• 17985 MW 1030 - 1200 BUR 224 KULKARNI, J
+W 1200 - 100P EER 0.716 0
+• 17990 MW 1030 - 1200 BUR 224 KULKARNI, J
+W 100 - 200P EER 0.716
+• 17995 MW 1030 - 1200 BUR 224 KULKARNI, J
+W 200 - 300P EER 0.716 1
+• 18000 MW 1030 - 1200 BUR 224 KULKARNI, J
+W 300 - 400P EER 0.716
+• 18005 TTH 1100 - 1230P ECJ 1.214 ORSHANSKY, M
+W 1000 - 1100 EER 0. 716
+• 18010 TTH 1100 - 1230P ECJ 1.214 ORSHANSKY, M
+W 1100 - 1200 EER 0.716
+• 18015 TTH 1100 - 1230P E f CJ 1.214 ORSHANSKY, M E
+TH 100 - 200P EER 0.716
+o
+• 18020 TTH 1100 - 1230P ECJ 1.214 ORSHANSKY, M
+TH 200 - 300P EER 0.716
+• 18025 TTH 1230 - 200P ORSHANSKY, M
+T 400 - 500P EER 0.716
+• 18030 TTH 1230 - 200P ORSHANSKY, M
+W 400 - 500P EER 0.716
+• 180s35 TTH 1230 - 200P ORSHANSKY, M
+T 500 - 600P EER 0.716
+• 18040 TTH 1230 - 200P ORSHANSKY, M
+W 500 - 600P EER 0.716
+a
+ECE 319H INTRO EMBEDDED SYS: HONORS
+Examine embedded systems; machine language execution; assembly and C language
+programming; local variables and subroutines; input/output synchronization; analog to
+digital conversion and digital to analog conversion; debugging; and interrupts. Only
+one of the following may be counted: Electrical and Computer Engineering 319K,
+319H, Electrical Engineering 319K, 319H. Prerequisite: Biomedical Engineering 306 or
+Electrical and Computer Engineering 306 (or Electrical Engineering 306) with a grade
+of at leastB+ or Electrical and Computer Engineering 306H (or Electrical Engineering
+306H) with a grade of at least B; and credit or registrationfor Electrical and Computer
+Engineering 312H.
+• 18045 TTH 930 - 1100 YERRABALLI, R
+TH 1100 - 1200
+• 18050 TTH 930 - 1100 YERRABALLI, R
+W 1200 - 100P
+• 18055 TTH 930 - 1100 YERRABALLI, R
+W 100 - 200P
+• 18060 TTH 930 - 1100 YERRABALLI, R
+TH 500 - 600P E
+• 18065 TTH 200 - 330P HOLT, L
+W 1100 - 1200
+116
+course unique days time room instructor
+• 18070 TTH 200 - 330P HOLT, L
+TH 1200 - 100P
+• 18075 TTH 200 - 330P HOLT, L
+TH 100 - 200P
+ECE 419H INTRO EMBEDDED SYS: HONORS
+Examine embedded systems; machine language execution; assembly and C language
+programming; local variables and subroutines; input/output synchronization; analog to
+digital conversion and digital to analog conversion; debugging; and interrupts. Only
+one of the following may be counted: Electrical and Computer Engineering 319K,
+319H, Electrical Engineering 319K, 319H. Prerequisite: Biomedical Engineering 306 or
+Electrical and Computer Engineering 306 (or Electrical Engineering 306) with a grade
+of at leastB+ or Electrical and Computer Engineering 306H (or Electrical Engineering
+306H) with a grade of at least B; and credit or registrationfor Electrical and Computer
+Engineering 312H. 6
+• 18076 TTH 930 - 1100 BUR 136 YERRABALLI, R
+TH 500 - 600P EER 1.826
+• 18077 TTH 930 - 1100 BUR 136 YERRABALLI, R
+W 100 - 2020P EER 1.826
+• 18078 TTH 930 - 1100 BUR 136 YERRABALLI, R
+W 1200 - 100P EER 1.826
+• 18079 TTH 930 - 1100 BUR 136 YERRABALLI, R
+TH 1100 - 1200 EER 1.826
+0
+ECE 319H INTRO EMBEDDED SYS: HONORS
+Examine embedded systems; machine language execution; assembly and C language
+programming; local variables and subroutines; input/output synchronization; analog to
+digita2l conversion and digital to analog conversion; debugging; and interrupts. Only
+one of the following may be counted: Electrical and Computer Engineering 319K,
+319H, Electrical Engineering 319K, 319H. Prerequisite: Biomedical Engineering 306 or
+Electrical and Computer Engineering 306 (or Electrical Engineering 306) with a grade
+of at leastB+ or Electrical and Computer Engineering 306H (or Electrical Engineering
+/
+306H) with a grade of at least B; and credit or registrationfor Electrical and Computer
+Engineering 312H.
+1
+• 18080 TTH 200 - 330P HOLT, L
+TH 600 - 700P
+ECE 419H INTRO EMBEDDED SYS: HONORS
+0Examine embedded systems; machine language execution; assembly and C language
+programming; local variables and subroutines; input/output synchronization; analog to
+digital conversion and digital to analog conversion; debugging; and interrupts. Only
+one of the following may be counted: Electrical and Computer Engineering 319K,
+319H, Electrical Engineering 319K, 319H. Prerequisite: Biomedical Engineering 306 or
+/
+Electrical and Computer Engineering 306 (or Electrical Engineering 306) with a grade
+of at leastB+ or Electrical and Computer Engineering 306H (or Electrical Engineering
+0
+306H) with a grade of at least B; and credit or registrationfor Electrical and Computer
+Engineering 312H.
+• 18081 TTH 200 - 330P ACS 0.108 VALVANO, J
+TH 600 - 700P EER 1.826
+• 18082 TTH 200 - 330P ACS 0.108 VALVANO, J
+TH 100 - 200P EER 1.826
+• 18083 TTH 200 - 330P ACS 0.108 VALVANO, J
+TH 1200 - 100P EER 1.826
+• 18084 TTH 200 - 330P ACS 0.108 VALVANO, J
+W 1100 - 1200 EER 1.826
+ECE 319K INTRO TO EMBEDDED SYSTEMS
+Explore embedded systems; machine language execution; assembly and C language
+programming; local variables and subroutines; input/output synchronization; analog to
+digital conversion and digital to analog conversion; debugging; and interrupts. Only
+one of the following may be counted: Electrical and Computer Engineering 319K,
+319H, Electrical Engineering 319K, 319H. Prerequisite: Biomedical Engineering 306,
+Electrical and Computer Engineering 306 (or Electrical Engineering 306), 306H (or
+Electrical Engineering 306H), or Mechanical Engineering 340 and 140L with a grade
+of at least C-.
+• 18085 MW 900 - 1030 CHIN, L
+W 300 - 400P
+• 18090 MW 900 - 1030 CHIN, L
+W 400 - 500P
+• 18095 MW 900 - 1030 CHIN, L
+W 500 - 600P
+• 18100 MW 900 - 1030 CHIN, L
+W 600 - 700P
+• 18105 MW 1200 - 130P VALVANO, J
+T 1000 - 1100
+• 18110 MW 1200 - 130P VALVANO, J
+T 1100 - 1200
+• 18115 MW 1200 - 130P VALVANO, J
+T 1200 - 100P
+• 18120 MW 1200 - 130P VALVANO, J
+T 100 - 200P
+• 18125 MW 300 - 430P YERRABALLI, R
+T 200 - 300P
+• 18130 MW 300 - 430P YERRABALLI, R
+T 300 - 400P
+ECE 419K INTRO TO EMBEDDED SYSTEMS
+Explore embedded systems; machine language execution; assembly and C language
+programming; local variables and subroutines; input/output synchronization; analog to
+digital conversion and digital to analog conversion; debugging; and interrupts. Only
+course unique days time room instructor
+one of the following may be counted: Electrical and Computer Engineering 319K,
+319H, Electrical Engineering 319K, 319H. Prerequisite: Biomedical Engineering 306,
+Electrical and Computer Engineering 306 (or Electrical Engineering 306), 306H (or
+Electrical Engineering 306H), or Mechanical Engineering 340 and 140L with a grade
+of at least C-.
+• 18131 MW 300 - 430P ETC 2.136 YERRABALLI, R
+T 500 - 600P EER 1.826
+• 18132 MW 300 - 430P ETC 2.136 YERRABALLI, R
+T 400 - 500P EER 1.826
+• 18133 MW 300 - 430P ETC 2.136 YERRABALLI, R
+T 300 - 400P EER 1.826
+• 18134 MW 300 - 430P ETC 2.136 YERRABALLI, R
+T 200 - 300P EER 1.826
+ECE 319K INTRO TO EMBEDDED SYSTEMS
+Explore embedded systems; machine language execution; assembly and C language
+programming; local variables and subroutines; input/output synchronization; analog to
+digital conversion and digital to analog conversion; debugging; and interrupts. Only
+one of the following may be counted: Electrical and Computer Engineering 319K,
+319H, Electrical Engineering 319K, 319H. Prerequisite: Biomedical Engineering 306,
+Electrical and Computer Engineering 306 (or Electrical Engineering 306), 306H (or
+Electrical Engineering 306H), or Mechanical Engineering 340 and 140L with a grade
+of at least C-.
+• 18135 MW 300 - 430P YERRABALLI, R
+T 400 - 500P
+ECE 419K INTRO TO EMBEDDED SYSTEMS
+Explore embedded systems; machine language execution; assembly and C language
+programming; local variables and subroutines; input/output synchronization; analog to
+digital conversion and digital to analog conversion; debugging; and interrupts. Only
+one of the following may be counted: Electrical and Computer Engineering 319K,
+319H, Electrical Engineering 319K, 319H. Prerequisite: Biomedical Engineering 306,
+Electrical and Computer Engineering 306 (or Electrical Engineering 306), 306H (or
+Electrical Engineering 306H), or Mechanical Engineering 340 and 140L with a grade
+of at least C-.
+• 18136 TTH 1230 - 200P SANTACRUZ, P
+T 100 - 200P EER 1.826
+• 18137 TTH 1230 - 200P SANTACRUZ, P
+T 1200 - 100P EER 1.826 0
+• 18138 TTH 1230 - 200P SANTACRUZ, P
+T 1100 - 1200 EER 1.826
+• 18139 TTH 1230 - 200P SANTACRUZ, P
+T 1000 - 1100 EER 1.826 /
+ECE 319K INTRO TO EMBEDDED SYSTEMS
+0
+Explore embedded systems; machine language execution; assembly and C language
+programming; local variables and subroutines; input/output synchronization; analog to
+digital conversion and digital to analog conversion; debugging; and interrupts. Only
+one of the following may be counted: Electrical and Computer Engineering 319K,
+319H, Electrical Engineering 319K, 319H. P1rerequisite: Biomedical Engineering 306,
+Electrical and Computer Engineering 306 (or Electrical Engineering 306), 306H (or
+Electrical Engineering 306H), or Mechanical Engineering 340 and 140L with a grade
+of at least C-.
+• 18140 MW 300 - 430P YERRABALLI, R
+T 500 - 600P
+ECE 419K INTRO TO EMBEDDED SYfSTEMS
+Explore embedded systems; machine language execution; assembly and C language
+programming; locoal variables and subroutines; input/output synchronization; analog to
+digital conversion and digital to analog conversion; debugging; and interrupts. Only
+one of the following may be counted: Electrical and Computer Engineering 319K,
+319H, Electrical Engineering 319K, 319H. Prerequisite: Biomedical Engineering 306,
+Electrical a nd Computer Engineering 306 (or Electrical Engineering 306), 306H (or
+Electrical Engineering 306H), or Mechanical Engineering 340 and 140L with a grade
+sof at least C-.
+• 18141 MW 900 - 1030 ETC 2.114 CHIN, L
+W 600 - 700P EER 1.826
+• 18142 MW 900 - 1030 ETC 2.114 CHIN, L
+a W 500 - 600P EER 1.826
+• 18143 MW 900 - 1030 ETC 2.114 CHIN, L
+W 400 - 500P EER 1.826
+• 18144 MW 900 - 1030 ETC 2.114 CHIN, L
+W 300 - 400P EER 1.826
+ECE 422C SOFTWR DESIGN/IMPLEMENTATN II
+Explore methods for engineering software with a focus on abstraction; specification,
+design, implementation, and testing of object-oriented code using a modern develop-
+ment tool-set for complex systems; design and implementation of object-oriented pro-
+grams in Java; abstract data types;inheritance; polymorphism; parameterized types
+and generic programming; the operation and application of commonly used data struc
+tures; exception handling and fault tolerance; algorithm analysis; and teamworkmod-
+els. Electrical and Computer Engineering 422C and Electrical Engineering 422Cmay
+not both be counted. Prerequisite: Electrical and Computer Engineering 312 (or Elec-
+trical Engineering 312) or 312H (or Electrical Engineering 312H) with a grade of at
+least C-.
+• 18145 TTH 200 - 330P ACS 0.104 SHI, A
+F 1030 - 1200 EER 0.818
+• 18150 TTH 200 - 330P ACS 0.104 SHI, A
+F 1200 - 130P EER 0.818
+course unique days time room instructor
+• 18155 TTH 200 - 330P ACS 0.104 SHI, A
+F 130 - 300P EER 0.818
+• 18160 TTH 200 - 330P ACS 0.104 SHI, A
+W 300 - 430P EER 0.818
+• 18165 TTH 200 - 330P ACS 0.104 SHI, A
+W 430 - 600P EER 0.818
+ECE 325 ELECTROMAGNETIC ENGINEERING
+Examine electrostatics and magnetostatics; properties of conductive, dielectric, and
+magnetic materials; solutions of Maxwell's equations; uniform plane wave applica-
+tions; and frequency- and time-domain analyses of transmission lines. Electrical and
+Computer Engineering 325 and Electrical Engineering 325 may not both be counted.
+Prerequisite: Electrical and Computer Engineering 411 (or Electrical Engineering 411)
+or 411H, Mathematics 427J or 427K; and Physics 303E, orPhysics 303L and 105N or
+103N with a grade of at least C- in eac6h; and credit with a grade of at least C- or regis-
+e tration for Mathematics 427L.
+o • 18170 MW 900 - 1030 EER 1.516 BURGHOFF, D
+ECE 325K ANTENNAS AND WIRELESS PROPGATN
+Explore solutions of time-2varying Maxwell's equations with applications to antennas
+and wireless propagation; antenna theory and design, array synthesis; electromagnet-
+ic wave propagation, scattering, and diffraction; and numerical methods for solving
+Maxwell's equations. Electrical and Computer Engineering 325K and Electrical Engi-
+neering 3250Kmay not both be counted. Prerequisite: Electrical and Computer Engi-
+neering 325 (or Electrical Engineering 325) with a grade of at least C-
+• 18175 MW 900 - 1030 EER 1.512 CHEN, R
+ECE 125S INTERNSHIP IN ELEC/COMP ENGR
+e 2Hour(s) to be arranged. Offered on the pass/fail basis only. May be repeated for credit.
+o
+Practical work experience in industry or a research lab under the supervision of an
+engineer or scientist. Requires a substantial final report.
+• 18180
+/
+ECE 333T ENGINEERING COMMUNICATION
+Explore advanced engineering communication skills, with emphasis on technical doc-
+1
+uments, oral reports, and graphics. Participate in collaborative work involving online
+communication and research. Only one of the following may be counted: Aerospace
+Engineering 333T, Biomedical Engineering 333T, Communication 333T, Civil Engi-
+neering 333T,Chemical Engineering 333T, Electrical and Computer Engineering 333T,
+0Electrical Engineering 333T, Engineering Studies 333T, Mechanical Engineering
+333T, Petroleum and Geosystems Engineering 333T. Restricted to electrical engineer-
+ing majors. Prerequisite: Rhetoric and Writing 306, and Electrical and Computer Engi-
+neering 319K or 319H (or Electrical Engineering 319K or 319H) with agrade of at least
+/ C- in each.
+• 18185 MWF 1100 - 1200 PMA 5.122 FAGELSON, W
+0 • 18190 TTH 1100 - 1230P ECJ 1.222 EAZOR, H
+e
+• 18195 MW 1200 - 130P ECJ 1.222 EAZOR, H
+o
+• 18200 TTH 1230 - 200P GDC 1.406 EAZOR, H
+• 18205 MWF 100 - 200P ETC 2.102 FAGELSON, W
+ENGINEERING COMMUNICATION
+Hour(s) to be arranged. Explore advanced engineering communication skills, with em-
+phasis on technical documents, oral reports, and graphics. Participate in collaborative
+work involving online communication and research. Only one of the following may be
+counted: Aerospace Engineering 333T, Biomedical Engineering 333T, Communication
+333T, Civil Engineering 333T,Chemical Engineering 333T, Electrical and Computer
+Engineering 333T, Electrical Engineering 333T, Engineering Studies 333T, Mechani-
+cal Engineering 333T, Petroleum and Geosystems Engineering 333T. Restricted to
+e
+electrical engineering majors. Prerequisite: Rhetoric and Writing 306, and Electrical
+o
+and Computer Engineering 319K or 319H (or Electrical Engineering 319K or 319H)
+with agrade of at least C- in each. Restricted to students in the May Term Abroad Pro-
+gram; contact the Tillerson Engineering Global Leaders Center for permission to regis-
+ter for this class. Class meets May 4-June 2. Taught in Santiago, Chile. Students must
+consult with the department as travel and orientation dates may be in addition to these
+dates
+• 18209 FAGELSON, W
+ECE 334M MAGNETIC MATERIALS AND DEVICES
+Explore the fundamentals and applications of magnetic materials, in particular to
+nano-devices; examine the origin of magnetism in oxides and metals; magnetic
+switching mechanisms, and how spin structures arise such as domain walls and topo-
+logically-protected spin states; discuss applications to future computing nano-devices.
+Electrical and Computer Engineering 334M and Electrical Engineering 379K(Topic:
+Magnetic Materials and Devices) may not both be counted. Restricted to Electrical and
+Computer Engineering Majors. Prerequisite: Mathematics 427J or 427K; and Physics
+303E, or Physics 303L and Physics 105N or 103N with a grade of at least C- in each.
+• 18210 MW 900 - 1030 ECJ 1.318 INCORVIA, J
+- ECE 438 FUNDMNTLS ELEC CIRCUITS I LAB
+Explore the analysis and design of electronic circuits using semiconductor devices.
+c- Examine basic device physics and small-signal modeling for diodes, bipolar junction
+transistors, and metal-oxide-semiconductor transistors; operation region and biasing;
+basic switching circuits; single-stage and multi-stage amplifier design and analysis; in-
+put and output impedance characteristics of amplifiers; frequency response; AC and
+DC coupling techniques; and differential amplifiers and output stages. Electrical and
+Computer Engineering 438 and Electrical Engineering 438 may not both be counted.
+Prerequisite: Biomedical Engineering 311, Electrical and Computer Engineering 411
+(or Electrical Engineering 411), or 411H with a grade ofat least C-; and credit with a
+grade of at least C- or registration for one of the following: Aerospace Engineering
+333T, Biomedical Engineering333T, Chemical Engineering 333T, Civil Engineering
+333T, Electrical and Computer Engineering 333T (or Electrical Engineering 333T),
+117
+course unique days time room instructor c
+Engineering Studies 333T, Mechanical Engineering 333T, Petroleum and Geosystems E
+Engineering 333T, or Business Administration 324H.
+• 18215 TTH 1100 - 1230P CUEVAS, A
+F 900 - 1200 EER 1.828
+• 18220 TTH 1100 - 1230P CUEVAS, A
+F 1200 - 300P EER 1.828
+• 18225 TTH 1100 - 1230P CUEVAS, A
+TH 1230 - 330P EER 1.828
+ECE 438K ANALOG ELECTRONICS
+Explore the analysis and design of analog electronic circuits; transistor models; single-
+ended amplifiers; differential amplifiers; operational amplifiers; frequency response;
+feedback theory; stability analysis; circuit nonidealities; op-amp-based circuits; output
+stages; power amplifiers; passive and active analog filters; and relaxation oscillators
+Electrical and Computer Engineering 438K and Electrical Engineering 438Kmay not
+both be counted. Prerequisite: Electrical and Computer Engineering 438 (or Electrical
+Engineering 438) with a grade of at least C-.
+• 18230 TTH 1230 - 200P ECJ 1.306 CUEVAS, A
+TTH 330 - 500P EER 1.828
+• 18235 TTH 1230 - 200P ECJ 1.306 CUEVAS, A
+TTH 500 - 800P EER 1.828
+ECE 339 SOLID-STATE ELECTRONIC DEVICES
+Examine semiconductor materials; atomic orbitals to energy band structure of semi-
+conductors; charge carrier transport, electron-hole generation and recombination; p-n
+E
+junctions and Schottky barriers; bipolar and field-effect transistors; and optoelectronic
+devices. Electrical and Computer Engineering 339 and Electrical Engineering 339 may
+not both be counted. Prerequisite: Mathematics 427J or 427K with a grade of at least
+C-; Physics 303E, or Physics 303L and 105N or 103N with a grade of at least C- in
+each; and credit with a grade of C- or registration for Electrical and Computer Engi-
+neering 325 (or credit with a grade of C- for Electrical Engineering 325).
+• 18240 TTH 1100 - 1230P EER 1.518 REGISTER, L
+ECE 440 INTEG CIRC NANOMANUFAC TECHNQS
+Laboratory hour(s) to be arranged. Examine integrated circuit processing; crystal
+growth and wafer preparation; epitaxial growth; oxidation, diffusion, and ion implanta-
+tion; thin-film deposition techniques; and lithography and etching. Electrical and Com-
+puter Engineering 440 and Electrical Engineering 440 may not both be counted. Pre-
+requisite: Credit with a grade of at least a C- for Mathematics 427J or 427K; credit wi0th
+a grade of at least a C- for Physics 303E, or Physics 303L and 105N or 103N; and
+credit with a grade of at least C- or registration for Aerospace Engineering 333T, Bio-
+medical Engineering 333T, Chemical Engineering 333T, Civil Engineering 333T, Elec-
+trical and Computer Engineering 333T (or Electrical Engineering 333T), Engin
+/
+eering
+Studies 333T, Mechanical Engineering 333T, Petroleum and Geosystems Engineering
+333T, or Business Administration 324H. meets with ECE 396K (TOPIC 8).
+0
+• 18245 MW 1030 - 1200 ECJ 1.306 LI, X
+ECE 445L EMBEDDED SYSTEMS DESIGN LAB
+Explore the design of microcontroller-based embedded systems; interfacing from both
+a hardware and software perspective; and applicati1ons, including audio, data acquisi-
+tion, and communication systems. Electrical and Computer Engineering 445L and
+Electrical Engineering 445Lmay not both be counted. Prerequisite: Electrical and E
+Computer Engineering 312 (or Electrical Engineering 312) or 312H (or Electrical Engi-
+neering 312H) and 319K (or Electrical Engineering 319K) or 319H (or Electrical Engi-
+neering 319H) with a grade of at least C- in each; Electrical and Computer Engineer-
+ing411 (or Electrical Engineering 411) or 411H and 313 (or Electrical Engineering 313)
+f
+or 313H, or Biomedical Engineering 311 and 343, or Mechanical Engineering 348E
+with a grade of at least C- in each; and credit with a grade of at least C- or registration
+for Aerospace Engineeriong 333T, Biomedical Engineering 333T, Chemical Engineer-
+ing 333T, Civil Engineering 333T, Electrical and Computer Engineering 333T (or Elec-
+trical Engineering 333T), Engineering Studies 333T, Mechanical Engineering 333T,
+E
+Petroleum and Geosystems Engineering 333T, or Business Administration 324H.
+• 18250 TTH 1230 - 200P BUR 112 VALVANO, J
+MW 1030 - 1200 EER 1.806
+• 182s55 TTH 1230 - 200P BUR 112 VALVANO, J
+TTH 1100 - 1230P EER 1.806
+• 18260 TTH 1230 - 200P BUR 112 VALVANO, J
+MW 1200 - 130P EER 1.806
+a• 18265 TTH 1230 - 200P BUR 112 VALVANO, J
+MW 330 - 500P EER 1.806
+• 18270 TTH 1230 - 200P BUR 112 VALVANO, J
+TTH 330 - 500P EER 1.806 E
+• 18275 TTH 1230 - 200P BUR 112 VALVANO, J
+TTH 500 - 630P EER 1.806
+E
+118
+course unique days time room instructor
+ECE 445M EMBEDDED AND REAL-TIME SYS LAB
+Explore real-time operating systems; implementation of context switching, threads,
+multitasking, real-time scheduling, synchronization,communication, storage, file sys-
+tems, memory management, process linking and loading, hardware interfacing, and
+networking; debugging and testing; operating system performance, including latency,
+jitter, deadlines, deadlocks, and starvation; real-time systems, including data acquisi-
+tion, sensing, actuating, digital control, signal processing, androbotics. Electrical and
+Computer Engineering 445M and Electrical Engineering 445Mmay not both be count-
+ed. Prerequisite: One of the following with a grade of at least C- Electrical and Com-
+puter Engineering 306 (or Electrical Engineering 306) or 306H (or Electrical Engineer-
+ing 306H); one of the following with a grade of at least C- Electrical and Computer En-
+gineering 312 (or Electrical Engineering 312) or 312H (or Electrical Engineering
+312H); and one of the following with a grade of at least C- Electrical and Computer
+Engineering 319K (or Electrical Engineering 319K) or 319H (or Electrical Engineering
+6
+319H).
+• 18280 TTH 1230 - 200P GSB 2.126 GERSTLAUER, A
+MW 130 - 300P EER 1.806
+• 18285 TTH 1230 - 200P GSB 2.126 GERSTLAUER, A
+TTH 200 - 3320P EER 1.806
+• 18290 TTH 1230 - 200P GSB 2.126 GERSTLAUER, A
+MW 630 - 800P EER 1.806
+• 18295 TTH 1230 - 200P GSB 2.126 GERSTLAUER, A
+TTH 0 630 - 800P EER 1.806
+ECE 445S REAL-TIME DIGITAL SIG PROC LAB
+Explore digital signal processing algorithms; simulation and real-time implementation
+of audio and communication systems; filters; pulse shaping and matched filters; modu-
+2
+lation and demodulation; adaptive filters; carrier recovery; symbol synchronization;
+equalization; quantization; and data conversion. Electrical and Computer Engineering
+445S and Electrical Engineering 445Smay not both be counted. Prerequisite: Electri-
+cal and Computer Engineering 312 (or Electrical Engineering 312) or 312H (or Electri-
+/cal Engineering 312H) and 319K (or Electrical Engineering 319K) or 319H (or Electri-
+cal Engineering 319H) with a grade of at least C- in each; Biomedical Engineering
+1343, Electrical and Computer Engineering 313 (or Electrical Engineering 313),or 313H
+with a grade of at least C-; credit with a grade of at least C- or registration for Aero-
+space Engineering 333T, Biomedical Engineering 333T, Chemical Engineering 333T,
+Civil Engineering 333T, Electrical and Computer Engineering 333T (or Electrical Engi-
+0neering 333T), Engineering Studies 333T, Mechanical Engineering 333T, Petroleum
+and Geosystems Engineering 333T or Business Administration 324H; and credit with
+a grade of at least C- or registration for Biomedical Engineering 335, Electrical and
+Computer Engineering 351K (or Electrical Engineering 351K), or 351H.
+/ • 18300 MW 1030 - 1200 ECJ 1.318 EVANS, B
+F 100 - 400P EER 1.810
+• 18305 MW 1030 - 1200 ECJ 1.318 EVANS, B
+0
+T 330 - 630P EER 1.810
+• 18310 MW 1030 - 1200 ECJ 1.318 EVANS, B
+M 630 - 930P EER 1.810
+• 18315 MW 1030 - 1200 ECJ 1.318 EVANS, B
+W 630 - 930P EER 1.810
+ECE 351H PROBABLTY/RNDM PRCSES: HONORS
+Offered on the letter-grade basis only. Examine probability, random variables, statis-
+tics, and random processes,including counting, independence, conditioning, expecta-
+tion, density functions, distributions, law of large numbers, central limit theorem, confi-
+dence intervals, hypothesis testing, statistical estimation, stationary processes, Mar-
+kov chains, and ergodicity. Only one of the following may be counted: Electrical and
+Computer Engineering 351H, 351K, Electrical Engineering 351K. Prerequisite: Math-
+ematics 427J or 427K with a grade of at least B+.
+• 18320 TTH 930 - 1100 ECJ 1.214 DE VECIANA, G
+ECE 351K PROBABILITY/RANDOM PROCESSES
+Examine probability, random variables, statistics, and random processes,including
+counting, independence, conditioning, expectation, density functions, distributions, law
+of large numbers, central limit theorem, confidence intervals, hypothesis testing, statis-
+tical estimation, stationary processes, Markov chains, and ergodicity. Only one of the
+following may be counted: Electrical and Computer Engineering 351H, 351K, Electri-
+cal Engineering 351K. Prerequisite: Mathematics 427J or 427K with a grade of at least
+C-.
+• 18325 MW 1030 - 1200 ECJ 1.214 KIM, H
+• 18330 TTH 1230 - 200P PMA 6.104 SHAKKOTTAI, S
+ECE 351M DIGITAL SIGNAL PROCESSING
+Explore sampling, aliasing, truncation effects; discrete and fast Fourier transform
+methods; convolution and deconvolution; finite and infinite impulse response filter de-
+sign methods; Wiener, Kalman, noncausal, linear phase, median, and prediction fil-
+ters; and spectral estimation. Electrical and Computer Engineering 351M and Electri-
+cal Engineering 351Mmay not both be counted. Prerequisite: Biomedical Engineering
+343, Electrical and Computer Engineering 313 (or Electrical Engineering 313), or
+313H with a grade ofat least a C-, and credit with a grade of at least C- or registration
+for Biomedical Engineering 335, Electrical and Computer Engineering 351K(or credit
+with a grade of at least C- for Electrical Engineering 351K),or 351H.
+• 18335 TTH 930 - 1100 ACS 0.108 TELANG, V
+ECE 360 SPEC PROBS IN ELEC/COMP ENGR
+Hour(s) to be arranged. May be repeated for credit. Investigate special problems as
+approved by the electrical and computer engineering department. Restricted to engi-
+neering majors. Prerequisite: Consent of instructor.
+• 18340
+course unique days time room instructor
+ECE 460 SPEC PROBS IN ELEC/COMP ENGR
+Hour(s) to be arranged. May be repeated for credit. Investigate special problems as
+approved by the electrical and computer engineering department. Restricted to engi-
+neering majors. Prerequisite: Consent of instructor. Additional prerequisite: Electrical
+and Computer Engineering 319K (or Electrical Engineering 319K) or Electrical and
+Computer Engineering 319H with a grade of at least C-.
+• 18345
+ECE 360C ALGORITHMS
+Explore advanced problem-solving methods; algorithm design principles; complexity
+analysis; the study of the nature, impact, and handling of intractability; and the study o
+common algorithmic classes and their applications. Electrical and Computer Engineer
+ing 360C and Electrical Engineering 360Cmay not both be counted. Prerequisite:
+Electrical and Computer Engineering 312 (or Electrical Engineering 312), or 312H (or
+Electrical Engineering 312H) with a grade of at least C-; and Mathematics 325K,
+Computer Science 311, or 311H with a grade of at least C-.
+• 18350 TTH 1230 - 200P GARG, V
+ECE 360F INTRO TO SOFTWARE ENGINEERING
+Introduction to the discipline of software engineering. Explore softwaresystem creation
+and evolution; fundamental concepts and principles of software product and software
+process systems, including requirements, architecture and design, construction, de-
+ployment, and maintenance; and documentation and document management, meas-
+urement and evaluation, software evolution, teamwork, and project management.
+Electrical and Computer Engineering 360F and Electrical Engineering 360Fmay not
+both be counted. Prerequisite: One of the following with a grade of at least C-: Com-
+puterScience 314, 314H, or Electrical and Computer Engineering 422C (or Electrical
+Engineering 422C) and consent of instructor. meets with ECE 382C.
+• 18355 TTH 930 - 1100 EER 1.518 GLIGORIC, M
+ECE 460J DATA SCIENCE LABORATORY
+Explore predictive modeling, regression and classification, data cleaning and prepro-
+cessing, feature engineering, unsupervised methods, principal component analysis,
+data clustering, model selection and feature selection, entropy and information theory
+neural networks, deeplearning, and machine learning for signals and time-series data
+Only one of the following may be counted: Electrical and Computer Engineering 460J,
+Electrical Engineering 460J, 379K (Topic: Data ScienceLaboratory), 379K (Topic 24).
+Prerequisite: The following with a grade of at least C- in each: Biomedical Engineering
+343 or Electrical and Computer Engineering 313 (or Electrical Engineering 3103), or
+313H; and Biomedical Engineering 335, Electrical and Computer Engineering 351K
+(or Electrical Engineering 351K), 351H, or Mathematics 362K; and Mathematics 340L
+or 311. Credit with a grade of at least C- or registration for Aerospace Engineering
+333T, Biomedical Engineering 333T, Chemical Engineering 333T, Civil/ Engineering
+333T, Electrical and Computer Engineering 333T (or Electrical Engineering 333T),
+Engineering Studies 333T, Mechanical Engineering 333T, Petroleum and Geosystem
+0
+Engineering 333T, or BusinessAdministration 324H.
+• 18360 TTH 330 - 500P ECJ 1.202 CARAMANIS, C
+F 1200 - 300P CBA 4.330
+• 18365 TTH 330 - 500P ECJ 1.202 CARAMANIS, C
+1
+W 600 - 900P EER 1.512
+• 18370 TTH 330 - 500P ECJ 1.202 CARAMANIS, C
+TH 630 - 930P EER 1.512
+ECE 460M DGTL SYS DSGN HRDWR DESCR LANG
+Explore organization, design, simulation, synthesis, and testing of digital systems;
+hardware description languages (HDLs); field programmable gate arrays (FPGAs);
+f
+hardware implementation of arithmetic and other algorithmic processes; state machine
+charts; microprogramming;and microprocessor design. Electrical and Computer Engi-
+o
+neering 460M and Electrical Engineering 460Mmay not both be counted. Prerequisite
+Electrical and Computer Engineering 312 (or Electrical Engineering 312) or 312H (or
+Electrical Engineering 312H), 316 (or Electrical Engineering 316), and 319K (or Elec-
+trical Engineering 319K) or 319H (or Electrical Engineering 319H) with a grade of at
+least C- in each.
+• 18375 TTH 930 - 1100 CUEVAS, A
+s F 1200 - 300P EER 0.716
+• 18380 TTH 930 - 1100 CUEVAS, A
+F 300 - 600P EER 0.716
+• 18385 TTH 930 - 1100 CUEVAS, A
+a
+TH 330 - 630P EER 0.716
+ECE 460N COMPUTER ARCHITECTURE
+Examine characteristics of instruction set architecture and microarchitecture; physical
+and virtual memory; caches and cache design;interrupts and exceptions; integer and
+floating-point arithmetic; I/O processing; buses; pipelining, out-of-order execution,
+branch prediction, and other performance enhancements; design trade-offs; and case
+studies of commercial microprocessors. Explore behavioral-level design of a microar-
+chitecture in a laboratory setting. Electrical and Computer Engineering 460N and Elec
+trical Engineering 460Nmay not both be counted. Prerequisite: Computer Science 312
+or 312H, and 429 or 429H with a gradeof at least C- in each; or Electrical and Com-
+puter Engineering 306 (or Electrical Engineering 306) or 306H (or Electrical Engineer-
+ing 306H), 312 (or Electrical Engineering 312) or 312H (or Electrical Engineering
+312H), and 319K (or Electrical Engineering 319K) or 319H (or Electrical Engineering
+319H) with a grade of at least C- in each.
+• 18390 TTH 200 - 330P EER 1.516 DAS, P
+F 1200 - 130P ECJ 1.308
+• 18395 TTH 200 - 330P EER 1.516 DAS, P
+F 130 - 300P EER 1.512
+• 18400 TTH 200 - 330P EER 1.516 DAS, P
+F 300 - 430P ECJ 1.314
+course unique days time room instructor
+• 18405 TTH 200 - 330P EER 1.516 DAS, P
+TH 500 - 630P GDC 4.302
+ECE 360P CONCURRENT AND DISTRIBUTED SYS
+Investigate concurrency, lock-based and lock-free synchronization, resource alloca-
+tion, multi-threaded programming, distributed systems programming, mutual exclu-
+sion, global snapshots, global property evaluation, message ordering, consensus,
+Byzantine agreement, and commitprotocols. Electrical and Computer Engineering
+360P and Electrical Engineering 360Pmay not both be counted. Prerequisite: Electri-
+cal and Computer Engineering 422C (or Electrical Engineering 422C) and 360C (or
+of Electrical Engineering 360C) with a gradeof at least C-.
+r- • 18410 TTH 200 - 330P EER 1.518 GARG, V
+ECE 361E MCHN LRN/DATA ANLYTCS EDGE AI
+Examine edge computing; Internet-of-Things (IoT); cyber-physical systems; energy-
+6
+aware machine learning (ML); deep learning; model compression; knowledge distilla-
+tion; federated learning; ML security; system optimization; model-architecture co-
+design; object detection; andsocial sensing. Electrical and Computer Engineering
+361E and Electrical Engineering 379K(Topic: ML/Data Analytc for EDGE AI) may not
+n both be counted. Prerequ2isite: Electrical and Computer Engineering 460J (or Electrical
+Engineering 460J) or Computer Science 342 with a grade of at least C-.
+• 18415 TTH 330 - 500P ECJ 1.318 MARCULESCU, R
+ECE 461L SOFTWARE ENGR AND DESIGN LAB
+0
+Examine generation of concrete software engineering artifacts at all stages of the
+software life-cycle processes; stakeholder needs to systemrequirements mapping; ob-
+ject-oriented design and analysis; and test driven development. Study design princi-
+ples and methods; design and modeling tools; collaborative development environ-
+2ment; design patterns and refactoring; integration and testing tools. Examine emerging
+concepts in cloud native devops, including microservices, containers, and application
+programming interfaces (APIs). Explore design and development of at-scale software
+system using modern software development techniques, including re-usable front-end
+/and back-end components, and cloud deployment. Electrical and Computer Engineer-
+y, ing 461L and Electrical Engineering 461Lmay not both be counted. Prerequisite:
+a. 1Computer Science 314, 314H, or Electrical and Computer Engineering 422C (or Elec-
+, trical Engineering 422C) with a grade of at least C-; Mathematics 325K with a grade of
+at least C-; and credit or registration with a grade of at least C- for Aerospace Engi-
+g neering 333T,Biomedical Engineering 333T, Chemical Engineering 333T, Civil Engi-
+0neering 333T, Electrical and Computer Engineering 333T (or Electrical Engineering
+333T), Engineering Studies 333T, Mechanical Engineering 333T, Petroleum and Ge-
+L osystems Engineering 333T, or BusinessAdministration 324H.
+• 18420 TTH 500 - 630P ETC 2.136 SAMANT, A
+W 900 - 1200 EER 0.810
+/
+• 18425 TTH 500 - 630P ETC 2.136 SAMANT, A
+s W 1200 - 300P EER 0.810
+0
+• 18430 TTH 500 - 630P ETC 2.136 SAMANT, A
+F 1200 - 300P EER 0.810
+ECE 461P DATA SCIENCE PRINCIPLES
+Additional hour(s) to be arranged. Examine principles of unsupervised and supervised
+learning; exploratory data analysis; feature engineering; predictive modeling for re-
+gression and classification; clustering algorithms; neural networks and stochastic gra-
+dient descent methods; scalable models for Big Data sets; case studies; and pro-
+gramming predictive models in Python and R. Only one of following may be counted:
+Electrical and Computer Engineering 461P, Electrical Engineering 361M, 461P. Pre-
+requisite: The following with a grade of at least C- in each: Mathematics 340L or 311;
+e and Biomedical Engineering 343, Electrical and Computer Engineering 313 (or Electri-
+- cal Engineering 313), or 313H; and Biomedical Engineering 335 or Electrical and
+e: Computer Engineering 351K (or Electrical Engineering 351K), 351H, or Mathematics
+362K.
+• 18435 TTH 1230 - 200P ACS 0.104 GHOSH, J
+ECE 361Q REQUIREMENTS ENGINEERING
+Explore the methods and technology for acquiring, representing, documenting, verify-
+ing, validating, and maintaining requirements; text-based, graphic-based, and compu-
+tational requirements model representations; requirements analysis to synthesize and
+resolve conflicts among disparate stakeholder viewpoints; requirements traceability
+and evolution; and change management. Electrical and Computer Engineering 361Q
+and Electrical Engineering 361Qmay not both be counted. Prerequisite: Computer
+Science 312, 312H, Electrical and Computer Engineering 312 (or Electrical Engineer-
+ing 312) or 312H (or Electrical Engineering 312H) with a grade of at least C-. meets
+with ECE 382C (TOPIC 11).
+• 18440 MW 1030 - 1200 EER 1.516 BARBER, S
+ECE 461S OPERATING SYSTEMS
+e Laboratory hour(s) to be arranged. Introduction to operating system design and im-
+plementation; the shell; process management and system calls; memory manage-
+c- ment; thread management, scheduling, synchronization and concurrency; file sys-
+2 tems; input/output systems; virtual machines; and networking and security. Only one
+of the following may be counted: Electrical and Computer Engineering 461S, Electrical
+- Engineering 461S, Electrical Engineering 379K (Topic: Operating Systems). Prerequi-
+site: The following with a grade of at least C-: Electrical and Computer Engineering
+312 (or Electrical Engineering 312) or 312H (or Electrical Engineering 312H), 319K (or
+Electrical Engineering 319K) or 319H (or Electrical Engineering 319H) and Mathemat-
+ics 325K.
+• 18445 TTH 1230 - 200P ETC 2.136 YERRABALLI, R
+ECE 461T COMPILERS
+Course number may be repeated for credit when the topics vary. Explore program
+compilation and translation from high-level into machinelanguages; compiler structure;
+syntax analysis; semantic analysis; type systems; code generation; intermediate lan-
+119
+course unique days time room instructor c
+guage and representation; control and data flow analysis; and optimization tech-
+niques. Electrical and Computer Engineering 461T and Electrical Engineering
+479K(Topic: Compilers) may not both be counted. Restricted to electrical and comput-
+er engineering majors. Prerequisite: Electrical and Computer Engineering 306 (or
+Electrical Engineering 306) or 306H (or Electrical Engineering 306H), and 312 (or
+Electrical Engineering 312) or 312H (or Electrical Engineering 312H); or Computer
+Science 429 or 429H, and 312 or 312H, with a grade of at least C- in each.
+• 18450 TTH 1100 - 1230P ECJ 1.204 EREZ, M
+F 1030 - 1200 EER 0.810
+• 18455 TTH 1100 - 1230P ECJ 1.204 EREZ, M E
+TH 500 - 630P EER 0.810
+ECE 362K INTRO TO AUTOMATIC CONTROL
+Explore analysis of linear automatic control systems in time and frequency domains;
+stability analysis; state variable analysis of continuous-time and discrete-time systems;
+root locus; Nyquist diagrams; Bode plots; sensitivity; and lead and lag compensation.
+Electrical and Computer Engineering 362K and Electrical Engineering 362Kmay not
+both be counted. Restricted to engineering majors. Prerequisite: Upper-division stand-
+ing, Electrical and Computer Engineering 313 (or Electrical Engineering 313) or 313H,
+and Mathematics340L with a grade of at least C- in each.
+• 18460 TTH 500 - 630P ECJ 1.214 CHINCHALI, S
+ECE 462L POWER ELECTRNCS LABORATORY
+Explore the analysis, design, and operation of power electronic circuits; power conver-
+sion from AC to DC, DC to DC, and DC to AC; rectifiers, inverters, and pulse width
+modulated motor drives. Examine the use of energy from renewable sources such as
+photovoltaics and wind in a laboratory setting. Electrical and Computer Engineering
+462L and Electrical Engineering 462Lmay not both be counted. Prerequisite: Electrical
+and Computer Engineering 411 (or Electrical Engineering 411) or 411H with a grade
+of at least C-; and credit with a grade of at least C- or registration for one of the follow-
+ing: Aerospace Engineering 333T, Biomedical Engineering 333T, Chemical Engineer-
+ing 333T, Civil Engineering 333T, Electrical and Computer Engineering 333T (or Elec-
+trical Engineering 333T), Engineering Studies 333T, Mechanical Engineering 333T,
+Petroleum and Geosystems Engineering 333T, or BusinessAdministration 324H. E
+meets with ECE 394 (TOPIC 7).
+• 18465 TTH 1230 - 200P PMA 5.104 ZHU, Y
+F 900 - 1200 EER 1.808
+• 18470 TTH 1230 - 200P PMA 5.104 ZHU, Y
+F 1200 - 300P EER 1.808 0
+• 18475 TTH 1230 - 200P PMA 5.104 ZHU, Y
+TH 200 - 500P EER 1.808
+ECE 363M MICROWAVE AND RADIO FREQ ENGR
+/
+Examine design principles in microwave and radio frequency systems; transmission
+lines and waveguides; S-parameter representation; impedancematching; microwave
+0
+network analysis; microwave devices and components; and electromagnetic effects in
+high-speed and high-frequency applications. Electrical and Computer Engineering
+363M and Electrical Engineering 363Mmay not both be counted. Prerequisite: Electri-
+cal and Computer Engineering 325 (or Electrical Engineering 325) with a grade of at
+least C-. meets with ECE 383V. 1
+• 18480 MW 1030 - 1200 PMA 7.116 LU, R
+ECE 364D INTRO TO ENGINEERING DESIGN
+Introduction to the engineering design process. Explore the assessment and docu-
+mentation of engineering problems and customer needs, such as acquiring, docu-
+menting, and verifying requirements; h f igh-level system design principles; effects of E
+economic, environmental, ethical, safety, and social issues in design; writing and pre-
+senting design specifications; and effective teamwork. Only one of the following may
+be counted: Electrical anod Computer Engineering 155, Electrical Engineering 155,
+Electrical and Computer Engineering 364D, Electrical Engineering 364D. Only one of
+the following may be counted: Electrical and Computer Engineering 364E, 364D, Elec-
+trical Engineering 364D, 364E. Prerequisite: Aerospace Engineering 333T, Biomedical
+Engineering 333T , Chemical Engineering 333T, Civil Engineering 333T, Electrical and
+Computer Engineering 333T (or Electrical Engineering 333T), Engineering Studies
+333T,s Mechanical Engineering 333T, Petroleum and Geosystems Engineering 333T
+or Business Administration 324H with a grade of at least C-; and credit with a grade of
+at least C- or registration for Electrical and Computer Engineering 438 (or Electrical
+Engineering 438),440 (or Electrical Engineering 440), 445L (or Electrical Engineering
+a445L), 445S (or Electrical Engineering 445S), 460J (or Electrical Engineering 460J),
+461L (or Electrical Engineering 461L), 462L (or Electrical Engineering 462L), 468L (Or
+Electrical Engineering 468L), 368L (or Electrical Engineering 368L), or 471C (or Elec-
+trical Engineering 471C). Partially taught as a Web-based course. E
+• 18485 MW 1200 - 100P ECJ 1.202 SALEH, S
+MW 130 - 300P
+• 18490 MW 1200 - 100P ECJ 1.202 SALEH, S
+MW 300 - 430P
+ECE 464H HONORS SENIOR DESIGN PROJECT
+Additional hour(s) to be arranged. Implement the previously developed engineering
+system design, including design review, prototyping, project testing and any subse-
+quent design modifications; addressing economic, environmental, ethical, safety, and
+social issues; documentation of each of the preceding and publicly presenting design
+results; and working effectively in teams. Only one of the following may be counted:
+Electrical and Computer Engineering 464H, 464K, 464R, 464S, Electrical Engineering
+464H, 464K, 464R, 464S. Prerequisite: Electrical and Computer Engineering 364D (or
+Electrical Engineering 364D) with a grade of at least C-, and one of the following with
+a grade of at least C-: Electrical and Computer Engineering 438 (or Electrical Engi-
+neering 438), 440 (or Electrical Engineering 440), 445L (or Electrical Engineering E
+445L), 445S (or Electrical Engineering 445S),460J (or Electrical Engineering 460J),
+461L (or Electrical Engineering 461L), 462L (or Electrical Engineering 462L), 468L (Or
+120
+course unique days time room instructor
+Electrical Engineering 468L), 368L (or Electrical Engineering 368L), or 471C (or Elec-
+trical Engineering 471C). Partially taught as a Web-based course. meets with ECE
+464K.
+• 18495 MW 300 - 430P JGB 2.216 JOHNSON, B
+MW 1200 - 130P
+• 18500 MW 300 - 430P WEL 2.224 SPEIGHT, E
+MW 1200 - 130P
+• 18505 MW 300 - 430P WEL 2.224 SPEIGHT, E
+MW 130 - 300P
+ECE 464K SENIOR DESIGN PROJECT
+Additional hour(s) to be arranged. Implement the previously developed engineering
+system design, including design review, prototyping, project testing and any subse-
+quent design modifications; addressing economic, environmental, ethical, safety, and
+social issues; documentation of each of the pr6eceding and publicly presenting design
+results; and working effectively in teams. Only one of the following may be counted:
+Electrical and Computer Engineering 464H, 464K, 464R, 464S, Electrical Engineering
+464H, 464K, 464R, 464S. Prerequisite: Electrical and Computer Engineering 364D (or
+Electrical Engineering 364D) wit2h a grade of at least C-, and one of the following with
+a grade of at least C-: Electrical and Computer Engineering 438 (or Electrical Engi-
+neering 438), 440 (or Electrical Engineering 440), 445L (or Electrical Engineering
+445L), 445S (or Electrical Engineering 445S),460J (or Electrical Engineering 460J),
+461L (or Electrical Engineering 461L), 462L (or Electrical Engineering 462L), 468L (Or
+0
+Electrical Engineering 468L), 368L (or Electrical Engineering 368L), or 471C (or Elec-
+trical Engineering 471C). Partially taught as a Web-based course. meets with ECE
+464H.
+• 18510 MW 300 - 430P JGB 2.216 JOHNSON, B
+2MW 1200 - 130P
+• 18515 MW 300 - 430P WEL 2.224 SPEIGHT, E
+MW 1200 - 130P
+• 18520 MW 300 - 430P WEL 2.224 SPEIGHT, E
+/ MW 130 - 300P
+ECE 468L POWER SYSTEMS APPARATUS/LAB
+1
+Laboratory hour(s) to be arranged. Explore fundamentals of power systems empha-
+sized through laboratory experiments; complex power, three-phase circuits, per-unit
+system, transformers, synchronous machines, transmission line models, steady-state
+analysis, induction machines, capacitor banks, protective relaying, surge arrestors,
+0and instrumentation. Electrical and Computer Engineering 368L and Electrical Engi-
+neering 368Lmay not both be counted. Prerequisite: Electrical and Computer Engi-
+neering 411 (or Electrical Engineering 411) or 411H with a grade of at least C-; and
+credit with a grade of at least C- or registration for Aerospace Engineering 333T, Bio-
+/ medical Engineering 333T, Chemical Engineering 333T, Civil Engineering 333T, Elec-
+trical and Computer Engineering 333T (or Electrical Engineering 333T), Mechanical
+0 Engineering 333T, or Petroleum and Geosystems Engineering 333T, or Business Ad-
+ministration 324H. meets with ECE 468L, ECE 394L.
+• 18525 TTH 1100 - 1230P PMA 5.126 SANTOSO, S
+T 330 - 630P
+• 18530 TTH 1100 - 1230P PMA 5.126 SANTOSO, S
+TH 330 - 630P
+• 18535 TTH 1100 - 1230P PMA 5.126 SANTOSO, S
+W 500 - 800P
+• 18540 TTH 1100 - 1230P PMA 5.126 SANTOSO, S
+T 630 - 930P
+ECE 372N TELECOMMUNICATION NETWORKS
+Examine the operation of modern communication networks. Discuss the concept of
+layered network architecture to gain practical insights on the principal functions and
+services required for achieving reliable end-to-end communications. Explore network-
+ing application design and programming; service interfaces and peer-to-peer proto-
+cols; the reference model for TCP/IP; IEEE LAN (Local Area Network) architectures;
+network-layer and transport-layer issues; link layer with focus on contention-based ac-
+cess; wireless networks that cover WiFi; and basics of cellular networks. Electrical and
+Computer Engineering 372N and Electrical Engineering 372Nmay not both be count-
+ed. Prerequisite: The following with a grade of at least C- in each: Mathematics 340L
+or 311; and Biomedical Engineering 343, Electrical and Computer Engineering 313 (or
+Electrical Engineering 313), or 313H; and Biomedical Engineering 335, Electrical and
+Computer Engineering 351K (orElectrical Engineering 351K), 351H, or Mathematics
+362K.
+• 18545 MW 900 - 1030 EER 1.518 CHOWDHURY, K
+ECE 374N NEURAL ENGINEERING
+Examine a variety of clinical conditions and their associated neurological basis, and
+then analyze the engineering solutions to cope with the neurological deficits, with an
+emphasis on electrical and computer engineering components. Study approaches to
+design motor neuroprosthetics and sensory neuroprosthetics that restore lost func-
+tions. Learn principles of deep brain stimulation, neuromodulation, and brain plasticity.
+Explore the concepts behind technological approaches for neurorehabilitation, in par-
+ticular robotics and brain-computer interfaces. Electrical and Computer Engineering
+374N and Electrical Engineering 379K(Topic: Neural Engineering) may not both be
+counted. Prerequisite: Upper-division standing; Electrical and Computer Engineering
+351M (or Electrical Engineering 351M) or 445S (or ElectricalEngineering 351M); Bio-
+medical Engineering 214L, Electrical and Computer Engineering 461P (or Electrical
+Engineering 461P) or 460J (or ElectricalEngineering 460J); and consent of instructor.
+meets with BME 384J, ECE 385J (TOPIC 1).
+• 18550 MW 500 - 630P ECJ 1.314 MILLAN, J
+ECE 679HB UNDERGRADUATE HONORS THESIS
+Hour(s) to be arranged. Undertake research across two consecutive semesters under
+the supervision of an engineering faculty member. Investigate a research area, select-
+course unique days time room instructor
+ed with a faculty member with approval by the director of the Honors Program. Deliver
+an oral presentation and write a thesis. Electrical and Computer Engineering 679H
+and Electrical Engineering 679Hmay not both be counted. Restricted to students in th
+Engineering Honors Program. Prerequisite: For 679HB, Electrical and Computer En-
+gineering 679HA (or Electrical Engineering 679HA) with a grade of at least C-.
+• 18555
+ECE 379K ASIC DESIGN LAB I
+Course number may be repeated for credit when the topics vary. Prerequisite: Upper-
+division standing, Electrical and Computer Engineering 312 (or Electrical Engineering
+312), 312H (or Electrical Engineering 312H), 313 (or Electrical Engineering 313), or
+313H with a grade of at least C-, and consent of instructor. meets with ECE 382M.
+• 18560 MW 900 - 1030 ETC 2.136 KULKARNI, J
+ECE 381K 4-STATISTICAL MCHN LEARNING
+Course number may be repeated for credit when the topics vary. Introduction to the
+theoretical underpinnings of machine learning and the derivations that transform those
+foundations into practical algorithms. Discuss empirical risk minimization and the
+probably approximately correct (PAC) learning framework; the bias-complexity
+tradeoff; the Vapnik-Chervonenkis dimension; Rademacher complexities; linear pre-
+dictors; boosting; model selection and validation; convex learning problems; support
+vector machines and kernel methods; decision trees; clustering; dimensionality reduc-
+tion; generative models; and variational Bayesian methods. Only one of the following
+may be counted: Electrical and Computer Engineering 381K (Topic 4), Electrical and
+Computer Engineering 381V (Topic: Statistical Machine Learning) and Electrical Engi-
+neering 381V (Topic: Statistical Machine Learning). Prerequisite: Graduate standing;
+additional prerequisites vary with topic.
+• 18565 TTH 1230 - 200P ECJ 1.314 VIKALO, H
+11-WIRELESS COMMUNICATIONS
+Course number may be repeated for credit when the topics vary. Introduction to fun-
+damental aspects of wireless communication systems including channel modeling, di-
+versity, multiple antenna transmission andreception, beamforming, adaptive modula-
+tion. Explore multiuser communication concepts including OFDMA and SC-FDMA,
+spread spectrum and CDMA, and broadcast and MAC channels. Examine system-
+level modeling including network information theory, stochastic geometry, and network
+interference models. Electrical and Computer Engineering 381K (Topic 11) and Elec-
+trical Engineering 381K (Topic 11) may not both be counted. Prerequisite: Graduate
+standing; additional prerequisites vary with topic. Additional prerequisite: Elec0trical an
+Computer Engineering 381K (Topic 2) (or Electrical Engineering 381K (Topic 2)),
+Electrical and Computer Engineering 471C (or Electrical Engineering 471C) or Electri-
+cal and Computer Engineering 381K (Topic 17) (or Electrical Engineering 381K (Topic
+17)) or consent of instructor.
+/
+• 18570 MW 130 - 300P ECJ 1.214 ANDREWS, J
+21-COMPUTATIONAL MRI 0
+Course number may be repeated for credit when the topics vary. Introduction to Mag-
+netic Resonance Imaging (MRI), particularly focusing on computational co-design of
+the signal acquisition and post-processingalgorithms. Discuss principles of MRI, in-
+cluding basic system hardware, spin physics1, signal formation, contrast mechanisms,
+pulse sequence design, image detection, and image reconstruction. Examine ad-
+vanced image reconstruction including parallel imaging, compressed sensing, and
+machine learning; and exploration of concepts using real and synthetic data. Only one
+of the following may be counted: Biomedical Engineering 383J (Topic: Computational
+MRI), Computational Science, Engineering, and Mathematics 397 (Topic: Computa-
+tional MRI), Electrical and Computer Engineering 381K (Topic 21), Electrical and
+f
+Computer Engineering 381V (Topic: Computational MRI), Electrical Engineering 381V
+(Topic: Computational MRI). Prerequisite: Graduate standing; additional prerequisites
+vary with topic. moeets with CSE 397.
+• 18575 TTH 1100 - 1230P ECJ 1.304 TAMIR, J
+ECE 381V DEEP REINFORCEMENT LEARNING
+Course nu mber may be repeated for credit when the topics vary. Prerequisite: Gradu-
+ate standing.
+• 18580 TTH 200 - 330P GDC 4.302 ZHANG, A
+s
+SPEC TPCS IN MACHINE LRNG
+Course number may be repeated for credit when the topics vary. Prerequisite: Gradu-
+ate standing.
+a• 18585 MW 1030 - 1200 ETC 2.132 SANGHAVI, S
+ECE 382C TPCS IN SOFTWARE ENGR/SYS
+Course number may be repeated for credit when the topics vary. Prerequisite: Gradu-
+ate standing. meets with ECE 360F.
+• 18590 TTH 930 - 1100 EER 1.518 GLIGORIC, M
+3-VERIF/VALIDATN OF SOFTWARE
+Course number may be repeated for credit when the topics vary. Evaluate software fo
+correctness, efficiency, performance, and reliability. Electrical and Computer Engi-
+neering 382C (Topic 3) and Electrical Engineering 382C (Topic 3) may not both be
+counted. Prerequisite: Graduate standing. Class meets March 2-May 3.
+• 18595 TTH 1100 - 1230P ECJ 1.318 KHURSHID, S
+10-UNCONVENTIONAL COMPUTATION
+Course number may be repeated for credit when the topics vary. Explore a variety of
+perspectives on computation, focusing on provable mathematical properties of the var
+ious models, and on how to use the models to achieve desired computational behav-
+ior. Discuss mechanical and electronic analog computation; linear threshold units
+(neural networks);cellular automata, Turing machines, and uncomputability; reversible
+computing and thermodynamics of computation; and quantum computing. Only one o
+the following may be counted: Computer Science 395T (Topic: Unconventional Com-
+putation), Electrical and Computer Engineering 382C (Topic 10), Electrical and Com-
+course unique days time room instructor
+r puter Engineering 381V (Topic: Unconventional Computation), Electrical Engineering
+381V (Topic: Unconventional Computation). Prerequisite: Graduate standing. meets
+he with C S 395T.
+• 18600 TTH 500 - 630P GLT 1.102 SOLOVEICHIK, D
+11-REQUIREMENTS ENGINEERING
+Course number may be repeated for credit when the topics vary. Electrical and Com-
+puter Engineering 382C (Topic 11) and Electrical Engineering 382C (Topic 11) may
+- not both be counted. Prerequisite: Graduate standing. meets with ECE 361Q.
+• 18605 MW 1030 - 1200 EER 1.516 BARBER, S
+ECE 382M ASIC DESIGN LAB I
+Course number may be repeated for credit when the topics vary. Prerequisite: Gradu-
+ate standing. meets with ECE 379K.
+• 18610 MW 900 - 1030 ETC 2.136 KULKARNI, J
+6
+1-VLSI TESTING
+e
+Course number may be repeated for credit when the topics vary. Examine hardware
+and software reliability analysis of digital systems; testing, design for testability, self-
+diagnosis, fault-tolerant lo2gic design, error-detecting and error-correcting codes. Elec-
+trical and Computer Engineering 382M (Topic 1) and Electrical Engineering 382M
+(Topic 1) may not both be counted. Prerequisite: Graduate standing.
+-
+• 18615 MW 300 - 430P BUR 136 TOUBA, N
+25-RADIO0 FREQ INTEG CIRCT DSGN
+- Course number may be repeated for credit when the topics vary. Examine noise and
+distortion in devices and circuits; amplifier design techniques for low noise, variable
+gain, high output power, and high dynamic range; analysis and design of integrated
+2mixers and other frequency converters; voltage and current mode mixers; rectifiers; in-
+tegrated oscillators for generating fixed and variable frequencies; relevant perfor-
+mance metrics and trade-offs; noise in linear and non-linear time varying circuits; cir-
+cuit techniques for linearity enhancement; design optimization in bipolar and comple-
+-
+mentary metal-oxide-semiconductor (CMOS) technologies. Explore transceiver archi-
+/
+tectures. Only one of the following may be counted: Electrical and Computer Engi-
+neering 382M (Topic 25), Electrical Engineering 382M (Topic 25), 382V (Topic: Radio
+1
+Freq Integ Circuit Dsgn). Prerequisite: Graduate standing. Additional prerequisite:
+k
+Consent of instructor.
+• 18620 TTH 930 - 1100 ECJ 1.306 LI, S
+0d 26-VLSI CAD AND OPTIMIZATION
+Course number may be repeated for credit when the topics vary. Explore interconnect
+- and gate modeling; timing analysis; interconnect topology optimization; gate sizing;
+c buffer insertion and sizing; wire sizing and planning; crosstalk analysis and mitigation;
+clock network synthesis; interconnect planning; modern placement techniques; con-
+/
+gestion mitigation; low power optimization; design for manufacturability and reliability;
+design and computer-aided design (CAD) for emerging technologies. Only one of the
+0
+following may be counted: Electrical and Computer Engineering 382M (Topic 26),
+-
+Electrical Engineering 382M (Topic 21), 382M (Topic 26). Prerequisite: Graduate
+standing. Additional prerequisite: Consent of instructor.
+• 18625 TTH 330 - 500P ECJ 1.314 PAN, Z
+ECE 382N 17-SUPERSCALAR MICROPROC ARCH
+Course number may be repeated for credit when the topics vary. Examine superscalar
+e processor architectures; instruction level parallelism; machine level parallelism; su-
+perscalar organization; instruction windows; reservation station; register data flow;
+register renaming; reorder buffers; memory disambiguation; branch prediction; value
+prediction; instruction reuse techniques; comparison with very long instruction word
+V (VLIW), single instruction-multiple data (SIMD), and multiple instruction-multiple data
+s (MIMD) approaches; memory systemsfor superscalar processors; design for perfor-
+mance and power efficiency;performance evaluation of superscalar processors; and
+case studies. Electrical and Computer Engineering 382N (Topic 17) and Electrical En-
+gineering 382N (Topic 17) may not both be counted. Prerequisite: Graduate standing.
+• 18630 TTH 1100 - 1230P ECJ 1.314 JOHN, L
+-
+19-MICROARCHITECTURE
+Course number may be repeated for credit when the topics vary. Explore concepts in
+architecture and microarchitecture. Examine criticalpath, bread-and-butter design, par-
+titioning, timing, and pipelining; data path, state machine, microsequencer, microin-
+-
+struction, microcode, microprogramming, and CAD tools; pipelining, branch prediction,
+and out-of-order execution; trace cache, block-structured ISA, simultaneous multi-
+threading, and clustering; single instruction-multiple data (SIMD), very long instruction
+word (VLIW), decoupled access/execute (DAE), high performance switch (HPS), and
+- data flow. survey the impact of compiler technology, reduced instruction set computing
+(RISC), and predicated execution; multiprocessor issues, cache coherency, memory
+consistency, and graphics processing units (GPUs); IEEE Floating Point, and example
+state-of-the-art microarchitectures. Electrical Engineering 382N (Topic 19) and Electri-
+cal Engineering 382N (Topic 19) may not both be counted. Prerequisite: Graduate
+or
+standing.
+• 18635 MW 500 - 630P ECJ 1.204 PATT, Y
+ECE 382V ENTERPRISE NETWORK SECURITY
+Course number may be repeated for credit when the topics vary. Prerequisite: Gradu-
+ate standing.
+• 18640 TTH 1230 - 200P ECJ 1.222 TIWARI, M
+r- HMN SGNLS: SENSING/ANLYTCS
+Course number may be repeated for credit when the topics vary. Prerequisite: Gradu-
+ate standing.
+e • 18645 TTH 930 - 1100 ECJ 1.314 THOMAZ, E
+of
+121
+course unique days time room instructor c
+QNTM ERROR CORRCTN THRY/SYS
+Course number may be repeated for credit when the topics vary. Prerequisite: Gradu-
+ate standing.
+• 18650 MW 130 - 300P ETC 2.132 BAKER, J
+SYSML: CMPTR SYS/MCHNLRNG
+Course number may be repeated for credit when the topics vary. Prerequisite: Gradu-
+ate standing.
+• 18655 MW 300 - 430P BUR 224 YADWADKAR, N E
+ECE 383L ELECTROMAGNETIC FIELD THEORY
+Examine Maxwell's equations; wave propagation in materials; guided waves; surface
+plasmon; photonic crystal; nonlocal metasurfaces; and basic antenna theory. Electrical
+and Computer Engineering 383L and Electrical Engineering 383Lmay not both be
+counted. Prerequisite: Graduate standing in electrical engineering.
+• 18660 TTH 330 - 500P ECJ 1.306 GUO, C
+ECE 383V MICRWVE AND RADIO FREQ ENGR
+Course number may be repeated for credit when the topics vary. Prerequisite: Gradu-
+ate standing. meets with ECE 363M.
+• 18665 MW 1030 - 1200 PMA 7.116 LU, R
+QUANTUM ELECTRO OPTICS
+Course number may be repeated for credit when the topics vary. Prerequisite: Gradu-
+ate standing.
+• 18670 MW 130 - 300P ECJ 1.314 WASSERMAN, D
+ECE 384N 2-ACOUSTICS II
+Course number may be repeated for credit when the topics vary. Spherical and cylin-
+drical waves, radiation and scattering, multipole expansions, Green's functions, wave-
+guides, sound beams, Fourier acoustics, Kirchhoff theory of diffraction, and arrays.
+Only one of the following may be counted: Electrical and Computer Engineering 384N E
+(Topic 2), Electrical Engineering 384N (Topic 2), Mechanical Engineering 384N (Topic
+2). Prerequisite: Graduate standing and consent of instructor. same as M E 384N
+(TOPIC 2).
+• 18675 MWF 900 - 1000 ETC 5.132 HAMILTON, M
+4-NONLINEAR ACOUSTICS
+Course number may be repeated for credit when the topics vary. Waveform distortion
+and shock formation, harmonic generation and spectral interactions, effects of absorp- E
+0
+tion and dispersion, parametric arrays, Rankine-Hugoniot relations, weak shock theo-
+ry, numerical modeling, radiation pressure, and acoustic streaming. Only one of the
+following may be counted: Electrical and Computer Engineering 384N (Topic 4), Elec-
+trical Engineering 384N (Topic 4), Mechanical Engineering 384N (Topic 4). Prerequi-
+site: Graduate standing and consent of instructor. same as M E 384N (TOPIC/ 4).
+• 18680 MWF 1100 - 1200 ETC 5.132 HAMILTON, M
+0
+6-ARCHITECTURAL ACOUSTICS
+Course number may be repeated for credit when the topics vary. Human perception of
+sound, principles of room acoustics, sound-absorptive materials, transmission be-
+tween rooms, and acoustical design of enclosed sp
+1
+aces. Only one of the following
+may be counted: Electrical and Computer Engineering 384N (Topic 6), Electrical En-
+gineering 384N (Topic 6), Mechanical Engineering 384N (Topic 6). Prerequisite:
+Graduate standing and consent of instructor. same as M E 384N (TOPIC 6).
+• 18685 TTH 930 - 1100 ETC 5.148 HABERMAN, M E
+ECE 385J 1-NEURAL ENGINEERING
+Course number may be repeated for cfredit when the topics vary. Examine a variety of
+clinical conditions and their associated neurological basis, and then analyze the engi-
+neering solutions to cope with the neurological deficits, with an emphasis on electrical
+o
+and computer engineering components. Study approaches to design motor neuropros-
+thetics and sensory neuroprosthetics that restore lost functions. Learn principles of
+deep brain stimulation, neuromodulation, and brain plasticity. Explore the concepts
+b
+b
+e
+ra
+h
+in
+in
+-
+d
+c o
+te
+m
+c
+p
+h
+u
+n
+t
+o
+e
+l
+r
+o
+i
+g
+n
+i
+t
+c
+e
+a
+r
+l
+f a
+a
+c
+p
+e
+p
+s
+r
+.
+o
+E
+ac
+le
+h
+c
+e
+tr
+s
+i c
+f
+a
+o
+l
+r
+a
+n
+n
+e
+d
+u r
+C
+or
+o
+e
+m
+h
+p
+a
+u
+b
+t
+il
+e
+it
+r
+a
+E
+tio
+n
+n
+g
+,
+i n
+in
+e e
+p
+r
+a
+in
+rt
+g
+ic
+3
+u
+8
+la
+5
+r
+J
+r
+(
+o
+T
+b
+o
+o
+p
+ti
+i
+c
+c
+s
+: N
+an
+e
+d
+u ral
+Engineering) and 385J (Topic 1) may not both be counted. Prerequisite: Graduate
+standsing in engineering and consent of instructor. Additional prerequisite: Course in
+Data Mining or Data Science Principles and course in Digital Signal Processing or
+equivalent; or consent of instructor. meets with BME 384J, ECE 374N.
+• 18690 MW 500 - 630P ECJ 1.314 MILLAN, J
+a
+33-NEUROPHYS/PROSTHESIS DESIGN
+Designed to accommodate 35 or fewer students. Course number may be repeated for
+credit when the topics vary. The structure and function of the human brain. Discussion
+of selected neurological diseases in conjunction with normal neurophysiology. Study
+of neuroprosthesis treatments and design philosophy, functional neural stimulation,
+and functional muscular stimulation. Only one of the following may be counted: Bio-
+medical Engineering 385J (Topic 6), Electrical and Computer Engineering 385J (Topic
+33), Electrical Engineering 385J (Topic 33). Prerequisite: Graduate standing in engi-
+neering and consent of instructor. same as BME 384J (TOPIC 6).
+• 18695 TTH 930 - 1100 CMA 3.108 RYLANDER, H
+ECE 390V STARTUP CONSULTING PRACTICM
+Course number may be repeated for credit when the topics vary. Prerequisite: Gradu-
+ate standing. meets with M E 397, LAW 396W, ECO 395K, MAN 385 (TOPIC 77).
+• 18700 M 300 - 600P RRH 5.408 BIDOT, I
+ECE 392L COMPUTATIONAL ELECTROMAGNETICS
+Examine fundamental concepts in wave scattering; concepts and implementations of
+transfer matrices and scattering matrix; concepts andimplementations of plane-wave
+solvers to compute scattering from periodic structures, including rigorous coupled-
+wave analysis and overview of photonic band theory. Discuss concepts and imple-
+mentations of finite-difference and finite-element methods, including training and
+122
+course unique days time room instructor
+hands-on sessions on the use of commercial software. Explore a variety of applica-
+tions of computational electromagnetics to contemporary research subjects including
+advanced photonic devices, metamaterials, plasmonics, and time-varying media,
+among others. Electrical and Computer Engineering 392L and Electrical Engineering
+392Lmay not both be counted. Prerequisite: Graduate standing. meets with PHY
+395T.
+• 18705 MW 300 - 430P GALIFFI, E
+ECE 394 7-POWER ELEC DEVICES AND SYS
+Course number may be repeated for credit when the topics vary. Explore power elec-
+tronic components and circuits; high-voltage, direct current (HVDC) converters; elec-
+tronic drives for machines; AC/DC converters. Electrical and Computer Engineering
+394 (Topic 7) and Electrical Engineering 394 (Topic 7) may not both be counted. Pre-
+requisite: Graduate standing in electrical engineering, or graduate standing and con-
+sent of instructor. meets with ECE 462L. 6
+• 18710 TTH 1230 - 200P PMA 5.104 ZHU, Y
+F 900 - 1200 EER 1.808
+• 18715 TTH 1230 - 200P PMA 5.104 ZHU, Y
+F 1200 - 3020P EER 1.808
+• 18720 TTH 1230 - 200P PMA 5.104 ZHU, Y
+TH 200 - 500P EER 1.808
+15-POWER SYS OPERATNS/CONTROL
+Course number ma0y be repeated for credit when the topics vary. Only one of the fol-
+lowing may be counted: Electrical and Computer Engineering 394 (Topic 15), Electri-
+cal Engineering 394 (Topic 15), 394V (Topic: Power Sys Operatns/Control). Prerequi-
+site: Graduate standing in electrical engineering, or graduate standing and consent of
+instru2ctor.
+• 18725 MW 900 - 1030 ECJ 1.306 ZHU, H
+ECE 394J 2-POWER SYSTEM ENGINEERING II
+Course number may be repeated for credit when the topics vary. Explore advanced
+/techniques for solving large power networks; load flow,symmetrical components, and
+short circuit analysis. Electrical and Computer Engineering 394J (Topic 2) and Electri-
+1cal Engineering 394J (Topic 2) may not both be counted. Prerequisite: Graduate
+standing.
+• 18730 TTH 930 - 1100 PMA 6.112 SANTOSO, S
+ECE 394L POWER SYSTEMS APPARATUS/LAB
+0Examine the fundamentals of power systems emphasized through laboratory experi-
+ments. Explore complex power, three-phase circuits, per-unit system, transformers,
+synchronous machines, transmission line models, steady-state analysis, induction
+machines, capacitor banks, protective relaying, surge arrestors, and instrumentation.
+/ Only one of the following may be counted: Electrical and Computer Engineering 394L,
+Electrical Engineering 394L, 394V (Topic: Power Systems Apparatus and Laboratory).
+0 Prerequisite: Graduate standing. meets with ECE 468L.
+• 18735 TTH 1100 - 1230P PMA 5.126 SANTOSO, S
+TH 330 - 630P
+• 18740 TTH 1100 - 1230P PMA 5.126 SANTOSO, S
+W 500 - 800P
+• 18745 TTH 1100 - 1230P PMA 5.126 SANTOSO, S
+T 630 - 930P
+ECE 396K 8-ULTRA-LRG-SCALE INTEG TCHNQ
+Course number may be repeated for credit when the topics vary. Explore the theory of
+electron, magnetic, and electro-optic devices. Examine integrated circuit processing;
+crystal growth and wafer preparation; epitaxial growth; oxidation, diffusion, and ion im-
+plantation; thin-film deposition techniques; and lithography and etching. Participate in
+an individual laboratory. Electrical and Computer Engineering 396K (Topic 8) and
+Electrical Engineering 396K (Topic 8) may not both be counted. Prerequisite: Gradu-
+ate standing and consent of instructor. Additional prerequisite: Knowledge in solid-
+state electronic devices. meets with ECE 440.
+• 18750 MW 1030 - 1200 ECJ 1.306 LI, X
+28-MAGNETIC MATERIALS/DEVICES
+Course number may be repeated for credit when the topics vary. Explore the theory of
+electron, magnetic, and electro-optic devices. Explore the fundamentals and applica-
+tions of magnetic materials, in particular to nano-devices. Examine the origin of mag-
+netism in oxides and metals, magnetic switching mechanisms, and how spin struc-
+tures arisesuch as domain walls and topologically-protected spin states. Discuss ap-
+plications to future computing nano-devices. Only one of the following may be count-
+ed: Electrical and Computer Engineering 396K (Topic 28), Electrical Engineering 396K
+(Topic 28), 396V (Topic: Magnetic Material/Devices). Prerequisite: Graduate standing
+and consent of instructor. Additional prerequisite: Undergraduate-level course or
+background in electricity and magnetism strongly recommended; undergraduate-level
+course or background in quantum mechanics also recommended.
+• 18755 MW 900 - 1030 ECJ 1.318 INCORVIA, J
+29-THIN FILM TRANSISTORS
+Course number may be repeated for credit when the topics vary. Explore the theory of
+electron, magnetic, and electro-optic devices. Explore device physics of thin-film and
+2D transistors, charge transportphenomena, and materials aspects. Discuss organic
+polymer and amorphous inorganic semiconductors (oxides and silicon). Study organic
+polymer andamorphous inorganic semiconductors (oxides and silicon), and field effect
+transistors with 2D semiconductors such as transition metal dicalcogenides (TMDs).
+Review change of properties with layer thickness,device physics and transport, con-
+tacts, and performance characteristics and discuss unusual properties of thin film
+transistors (TFTs) such as light emission and ambipolar charge transport, lateral junc-
+tions, and ionic gating. Electrical and Computer Engineering 396K (Topic 29) and
+Electrical Engineering 396V (Topic: Thin Film Transistors) may not both be counted.
+Prerequisite: Graduate standing and consent of instructor. Additional prerequisite: Un-
+course unique days time room instructor
+dergraduate course in semiconductor devices or the equivalent, or consent of instruc-
+tor.
+• 18760 MW 300 - 430P EER 1.512 DODABALAPUR, A
+ECE 396M 2-QUANTUM INFORMATN HARDWARE
+Course number may be repeated for credit when the topics vary. Examine quantum
+mechanical principles as applied to electron devices, lasers, and electro-optics; mate-
+rial properties and interaction of radiation and material. Explore various hardware plat
+forms used for quantum information processing from an applied physics perspective.
+Examine the physical requirements for a hardware platform to process quantum in-
+formation. Review characteristics of current hardware platforms such as supercon-
+ducting quantum circuits, atomic systems, solid-state spins and optical photons. Elec-
+trical and Computer Engineering 396M (Topic 2) and Electrical Engineering 396V
+(Topic: Quantum Information Hardware) may not both be counted. Prerequisite: Grad-
+uate standing in electrical engineering or physics.
+• 18765 MW 900 - 1030 PMA 7.112 SHANKAR, S
+ECE 197C RESEARCH PROBLEMS
+Hour(s) to be arranged. Offered on the credit/no credit basis only. Select and research
+a problem with approval of the department. Electrical and Computer Engineering 197C
+and Electrical Engineering 197Cmay not both be counted. Prerequisite: Graduate
+standing in electrical engineering and consent ofthe graduate advisor.
+• 18770
+ECE 297C RESEARCH PROBLEMS
+Hour(s) to be arranged. Offered on the credit/no credit basis only. Select and research
+a problem with approval of the department. Electrical and Computer Engineering 197C
+and Electrical Engineering 197Cmay not both be counted. Prerequisite: Graduate
+standing in electrical engineering and consent ofthe graduate advisor.
+• 18775
+ECE 397C RESEARCH PROBLEMS
+Hour(s) to be arranged. Offered on the credit/no credit basis only. Select and research
+a problem with approval of the department. Electrical and Computer Engineering 197C
+and Electrical Engineering 197Cmay not both be counted. Prerequisite: Graduate
+standing in electrical engineering and consent ofthe graduate advisor.
+• 18780
+ECE 697C RESEARCH PROBLEMS
+Hour(s) to be arranged. Offered on the credit/no credit basis only. Select and 0research
+a problem with approval of the department. Electrical and Computer Engineering 197C
+and Electrical Engineering 197Cmay not both be counted. Prerequisite: Graduate
+standing in electrical engineering and consent ofthe graduate advisor.
+• 18785
+/
+ECE 997C RESEARCH PROBLEMS
+Hour(s) to be arranged. Offered on the credit/no credit ba0sis only. Select and research
+a problem with approval of the department. Electrical and Computer Engineering 197C
+and Electrical Engineering 197Cmay not both be counted. Prerequisite: Graduate
+standing in electrical engineering and consent ofthe graduate advisor.
+• 18790 1
+ECE 197M GRADUATE RESEARCH INTERNSHIP
+Hour(s) to be arranged. Offered on the credit/no credit basis only. Engage in research
+associated with enrollment in the Graduate Research Internship Program (GRIP).
+Electrical and Computer Engineering 197M and Electrical Engineering 197Mmay not
+both be counted. Prerequisite: Graduate standing in electrical engineering and con-
+sent ofinstructor. f
+• 18795
+ECE 397M GRADUATE RoESEARCH INTERNSHIP
+Hour(s) to be arranged. Offered on the credit/no credit basis only. Engage in research
+associated with enrollment in the Graduate Research Internship Program (GRIP).
+Electrical and Computer Engineering 197M and Electrical Engineering 197Mmay not
+both be co unted. Prerequisite: Graduate standing in electrical engineering and con-
+sent ofinstructor.
+s• 18800
+ECE 698A THESIS
+Hour(s) to be arranged. Offered on the credit/no credit basis only. Electrical and Com-
+aputer Engineering 698 and Electrical Engineering 698 may not both be counted. Pre-
+requisite: For 698A, graduate standing in electrical and computer engineering and
+consent of the graduate advisor; for 698B, Electrical and Computer Engineering 698A
+(or Electrical Engineering 698A).
+• 18805
+ECE 698B THESIS
+Hour(s) to be arranged. Offered on the credit/no credit basis only. Electrical and Com-
+puter Engineering 698 and Electrical Engineering 698 may not both be counted. Pre-
+requisite: For 698A, graduate standing in electrical and computer engineering and
+consent of the graduate advisor; for 698B, Electrical and Computer Engineering 698A
+(or Electrical Engineering 698A).
+• 18810
+ECE 398R MASTER'S REPORT
+Hour(s) to be arranged. Offered on the credit/no credit basis only. Prepare a report to
+fulfill the requirement for the Master's degree under the report option. Electrical and
+Computer Engineering 398R and Electrical Engineering 398Rmay not both be count-
+ed. Prerequisite: Graduate standing in electrical and computer engineering and con-
+sent of the graduate advisor.
+• 18815
+course unique days time room instructor
+- MASTER'S REPORT
+Hour(s) to be arranged. Offered on the credit/no credit basis only. Prepare a report to
+fulfill the requirement for the Master's degree under the report option. Electrical and
+Computer Engineering 398R and Electrical Engineering 398Rmay not both be count-
+ed. Prerequisite: Graduate standing in electrical and computer engineering and con-
+sent of the graduate advisor. Restricted to students in the ECE Software Engineering
+-
+t- program.
+• 18820
+ECE 398T SUPRVSD TEACHING ELECTRCL ENGR
+Hour(s) to be arranged. Offered on the credit/no credit basis only. Teach under close
+- supervision for one semester. Attend group meetings orindividual consultations, and
+submit reports as required. Electrical and Computer Engineering 398T and Electrical
+d- Engineering 398Tmay not both be counted. Prerequisite: Graduate standing and ap-
+pointment as a teaching assistant. 6
+• 18825
+ECE 399W DISSERTATION
+h Hour(s) to be arranged. Offered on the credit/no credit basis only. May be repeated for
+C credit. Prerequisite: Admi2ssion to candidacy for the doctoral degree.
+• 18830
+ECE 499W DISSERTATION
+Hour(s) to b0e arranged. Offered on the credit/no credit basis only. May be repeated for
+credit. Prerequisite: Admission to candidacy for the doctoral degree.
+h • 18835
+C
+ECE 599W DISSERTATION
+2Hour(s) to be arranged. Offered on the credit/no credit basis only. May be repeated for
+credit. Prerequisite: Admission to candidacy for the doctoral degree.
+• 18840
+ECE 699W DISSERTATION
+h
+C /Hour(s) to be arranged. Offered on the credit/no credit basis only. May be repeated for
+credit. Prerequisite: Admission to candidacy for the doctoral degree.
+1 • 18845
+ECE 799W DISSERTATION
+Hour(s) to be arranged. Offered on the credit/no credit basis only. May be repeated for
+h0 credit. Prerequisite: Admission to candidacy for the doctoral degree.
+C • 18850
+ECE 899W DISSERTATION
+Hour(s) to be arranged. Offered on the credit/no credit basis only. May be repeated for
+/ credit. Prerequisite: Admission to candidacy for the doctoral degree.
+• 18855
+h0 ECE 999W DISSERTATION
+C Hour(s) to be arranged. Offered on the credit/no credit basis only. May be repeated for
+credit. Prerequisite: Admission to candidacy for the doctoral degree.
+• 18860
+ENGINEERING MANAGEMENT PROGRAM
+h
+Engineering Management - ENM
+ENM 380E 1-MANAGING PEOPLE/ORGANIZATN
+Offered on the letter-grade basis only. Course number may be repeated for credit
+when the topics vary. Explore engineering management processes and how these
+h processes are used by administrators and managers. Introduction to frameworks from
+the social sciences that are useful for understanding what effective leaders do when
+working with others. Engineering Management 380 (Topic 1) and 380E (Topic 1) may
+not both be counted. Restricted to students in the engineering management degree
+program. Prerequisite: Graduate standing. Restricted to students in the Engineering
+Management program.
+• 18915 FS 800 - 500P ECJ 1.318 DALY, J
+2-ENGINEERING PROJECT MANGMNT
+-
+Hour(s) to be arranged. Offered on the letter-grade basis only. Course number may be
+repeated for credit when the topics vary. Explore engineering management processes
+A and how these processes are used by administrators and managers. Explore methods
+for organizing, coordinating, and controlling resources to minimize risk and conflict,
+and to maintain budgets and schedules. Discuss the evaluation of competing alterna-
+tives, organization of a project, scheduling of tasks and resources, and the role of
+management. Engineering Management 380E (Topic 2) and 383 (Topic 1) may not
+- both be counted. Restricted to students in the engineering management degree pro-
+gram. Prerequisite: Graduate standing. Restricted to students in the Engineering
+Management program.
+A • 18920 FAUST, K
+123

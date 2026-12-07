@@ -1,0 +1,1376 @@
+[
+    {
+        "line": 116,
+        "reason": "Invalid course header",
+        "text": "ECE 3102 INTRO ELECTRICAL ENGINEERING"
+    },
+    {
+        "line": 236,
+        "course_id": "ECE312",
+        "reason": "Unrecognized line after section",
+        "text": "a W 1200 - 100P"
+    },
+    {
+        "line": 281,
+        "course_id": "ECE412",
+        "reason": "Unrecognized line after section",
+        "text": "- 0"
+    },
+    {
+        "line": 304,
+        "course_id": "ECE312H",
+        "reason": "Unrecognized line after section",
+        "text": "/ TH 1000 - 1100"
+    },
+    {
+        "line": 306,
+        "course_id": "ECE312H",
+        "reason": "Unrecognized line after section",
+        "text": "0 TH 100 - 200P"
+    },
+    {
+        "line": 419,
+        "reason": "Invalid section ID",
+        "text": "• 180s35 TTH 1230 - 200P ORSHANSKY, M"
+    },
+    {
+        "line": 420,
+        "course_id": "ECE316",
+        "reason": "Unrecognized line after section",
+        "text": "T 500 - 600P EER 0.716"
+    },
+    {
+        "line": 602,
+        "course_id": "ECE419K",
+        "reason": "Unrecognized line after section",
+        "text": "a W 500 - 600P EER 1.826"
+    },
+    {
+        "line": 638,
+        "reason": "Section requires review",
+        "text": "o • 18170 MW 900 - 1030 EER 1.516 BURGHOFF, D"
+    },
+    {
+        "line": 652,
+        "reason": "Section requires review",
+        "text": "• 18180"
+    },
+    {
+        "line": 667,
+        "reason": "Section requires review",
+        "text": "0 • 18190 TTH 1100 - 1230P ECJ 1.222 EAZOR, H"
+    },
+    {
+        "line": 673,
+        "course_id": "ECE333T",
+        "reason": "Unrecognized line after section",
+        "text": "ENGINEERING COMMUNICATION"
+    },
+    {
+        "line": 674,
+        "course_id": "ECE333T",
+        "reason": "Unrecognized line after section",
+        "text": "Hour(s) to be arranged. Explore advanced engineering communication skills, with em-"
+    },
+    {
+        "line": 675,
+        "course_id": "ECE333T",
+        "reason": "Unrecognized line after section",
+        "text": "phasis on technical documents, oral reports, and graphics. Participate in collaborative"
+    },
+    {
+        "line": 676,
+        "course_id": "ECE333T",
+        "reason": "Unrecognized line after section",
+        "text": "work involving online communication and research. Only one of the following may be"
+    },
+    {
+        "line": 677,
+        "course_id": "ECE333T",
+        "reason": "Unrecognized line after section",
+        "text": "counted: Aerospace Engineering 333T, Biomedical Engineering 333T, Communication"
+    },
+    {
+        "line": 678,
+        "course_id": "ECE333T",
+        "reason": "Unrecognized line after section",
+        "text": "333T, Civil Engineering 333T,Chemical Engineering 333T, Electrical and Computer"
+    },
+    {
+        "line": 679,
+        "course_id": "ECE333T",
+        "reason": "Unrecognized line after section",
+        "text": "Engineering 333T, Electrical Engineering 333T, Engineering Studies 333T, Mechani-"
+    },
+    {
+        "line": 680,
+        "course_id": "ECE333T",
+        "reason": "Unrecognized line after section",
+        "text": "cal Engineering 333T, Petroleum and Geosystems Engineering 333T. Restricted to"
+    },
+    {
+        "line": 682,
+        "course_id": "ECE333T",
+        "reason": "Unrecognized line after section",
+        "text": "electrical engineering majors. Prerequisite: Rhetoric and Writing 306, and Electrical"
+    },
+    {
+        "line": 684,
+        "course_id": "ECE333T",
+        "reason": "Unrecognized line after section",
+        "text": "and Computer Engineering 319K or 319H (or Electrical Engineering 319K or 319H)"
+    },
+    {
+        "line": 685,
+        "course_id": "ECE333T",
+        "reason": "Unrecognized line after section",
+        "text": "with agrade of at least C- in each. Restricted to students in the May Term Abroad Pro-"
+    },
+    {
+        "line": 686,
+        "course_id": "ECE333T",
+        "reason": "Unrecognized line after section",
+        "text": "gram; contact the Tillerson Engineering Global Leaders Center for permission to regis-"
+    },
+    {
+        "line": 687,
+        "course_id": "ECE333T",
+        "reason": "Unrecognized line after section",
+        "text": "ter for this class. Class meets May 4-June 2. Taught in Santiago, Chile. Students must"
+    },
+    {
+        "line": 688,
+        "course_id": "ECE333T",
+        "reason": "Unrecognized line after section",
+        "text": "consult with the department as travel and orientation dates may be in addition to these"
+    },
+    {
+        "line": 689,
+        "course_id": "ECE333T",
+        "reason": "Unrecognized line after section",
+        "text": "dates"
+    },
+    {
+        "line": 690,
+        "reason": "Section requires review",
+        "text": "• 18209 FAGELSON, W"
+    },
+    {
+        "line": 701,
+        "reason": "Unexpected course header prefix",
+        "text": "- ECE 438 FUNDMNTLS ELEC CIRCUITS I LAB"
+    },
+    {
+        "line": 782,
+        "reason": "Invalid section ID",
+        "text": "• 182s55 TTH 1230 - 200P BUR 112 VALVANO, J"
+    },
+    {
+        "line": 783,
+        "course_id": "ECE445L",
+        "reason": "Unrecognized line after section",
+        "text": "TTH 1100 - 1230P EER 1.806"
+    },
+    {
+        "line": 786,
+        "reason": "Section requires review",
+        "text": "a• 18265 TTH 1230 - 200P BUR 112 VALVANO, J"
+    },
+    {
+        "line": 818,
+        "course_id": "ECE445M",
+        "reason": "Unrecognized line after section",
+        "text": "TTH 0 630 - 800P EER 1.806"
+    },
+    {
+        "line": 837,
+        "reason": "Section requires review",
+        "text": "/ • 18300 MW 1030 - 1200 ECJ 1.318 EVANS, B"
+    },
+    {
+        "line": 880,
+        "reason": "Section requires review",
+        "text": "• 18340"
+    },
+    {
+        "line": 888,
+        "reason": "Section requires review",
+        "text": "• 18345"
+    },
+    {
+        "line": 946,
+        "course_id": "ECE460M",
+        "reason": "Unrecognized line after section",
+        "text": "s F 1200 - 300P EER 0.716"
+    },
+    {
+        "line": 982,
+        "reason": "Section requires review",
+        "text": "r- • 18410 TTH 200 - 330P EER 1.518 GARG, V"
+    },
+    {
+        "line": 1016,
+        "course_id": "ECE461L",
+        "reason": "Unrecognized line after section",
+        "text": "s W 1200 - 300P EER 0.810"
+    },
+    {
+        "line": 1178,
+        "course_id": "ECE464K",
+        "reason": "Unrecognized line after section",
+        "text": "2MW 1200 - 130P"
+    },
+    {
+        "line": 1182,
+        "course_id": "ECE464K",
+        "reason": "Unrecognized line after section",
+        "text": "/ MW 130 - 300P"
+    },
+    {
+        "line": 1235,
+        "reason": "Invalid course header",
+        "text": "ECE 679HB UNDERGRADUATE HONORS THESIS"
+    },
+    {
+        "line": 1265,
+        "course_id": "ECE381K",
+        "reason": "Unrecognized line after section",
+        "text": "11-WIRELESS COMMUNICATIONS"
+    },
+    {
+        "line": 1266,
+        "course_id": "ECE381K",
+        "reason": "Unrecognized line after section",
+        "text": "Course number may be repeated for credit when the topics vary. Introduction to fun-"
+    },
+    {
+        "line": 1267,
+        "course_id": "ECE381K",
+        "reason": "Unrecognized line after section",
+        "text": "damental aspects of wireless communication systems including channel modeling, di-"
+    },
+    {
+        "line": 1268,
+        "course_id": "ECE381K",
+        "reason": "Unrecognized line after section",
+        "text": "versity, multiple antenna transmission andreception, beamforming, adaptive modula-"
+    },
+    {
+        "line": 1269,
+        "course_id": "ECE381K",
+        "reason": "Unrecognized line after section",
+        "text": "tion. Explore multiuser communication concepts including OFDMA and SC-FDMA,"
+    },
+    {
+        "line": 1270,
+        "course_id": "ECE381K",
+        "reason": "Unrecognized line after section",
+        "text": "spread spectrum and CDMA, and broadcast and MAC channels. Examine system-"
+    },
+    {
+        "line": 1271,
+        "course_id": "ECE381K",
+        "reason": "Unrecognized line after section",
+        "text": "level modeling including network information theory, stochastic geometry, and network"
+    },
+    {
+        "line": 1272,
+        "course_id": "ECE381K",
+        "reason": "Unrecognized line after section",
+        "text": "interference models. Electrical and Computer Engineering 381K (Topic 11) and Elec-"
+    },
+    {
+        "line": 1273,
+        "course_id": "ECE381K",
+        "reason": "Unrecognized line after section",
+        "text": "trical Engineering 381K (Topic 11) may not both be counted. Prerequisite: Graduate"
+    },
+    {
+        "line": 1274,
+        "course_id": "ECE381K",
+        "reason": "Unrecognized line after section",
+        "text": "standing; additional prerequisites vary with topic. Additional prerequisite: Elec0trical an"
+    },
+    {
+        "line": 1275,
+        "course_id": "ECE381K",
+        "reason": "Unrecognized line after section",
+        "text": "Computer Engineering 381K (Topic 2) (or Electrical Engineering 381K (Topic 2)),"
+    },
+    {
+        "line": 1276,
+        "course_id": "ECE381K",
+        "reason": "Unrecognized line after section",
+        "text": "Electrical and Computer Engineering 471C (or Electrical Engineering 471C) or Electri-"
+    },
+    {
+        "line": 1277,
+        "course_id": "ECE381K",
+        "reason": "Unrecognized line after section",
+        "text": "cal and Computer Engineering 381K (Topic 17) (or Electrical Engineering 381K (Topic"
+    },
+    {
+        "line": 1278,
+        "course_id": "ECE381K",
+        "reason": "Unrecognized line after section",
+        "text": "17)) or consent of instructor."
+    },
+    {
+        "line": 1281,
+        "course_id": "ECE381K",
+        "reason": "Unrecognized line after section",
+        "text": "21-COMPUTATIONAL MRI 0"
+    },
+    {
+        "line": 1282,
+        "course_id": "ECE381K",
+        "reason": "Unrecognized line after section",
+        "text": "Course number may be repeated for credit when the topics vary. Introduction to Mag-"
+    },
+    {
+        "line": 1283,
+        "course_id": "ECE381K",
+        "reason": "Unrecognized line after section",
+        "text": "netic Resonance Imaging (MRI), particularly focusing on computational co-design of"
+    },
+    {
+        "line": 1284,
+        "course_id": "ECE381K",
+        "reason": "Unrecognized line after section",
+        "text": "the signal acquisition and post-processingalgorithms. Discuss principles of MRI, in-"
+    },
+    {
+        "line": 1285,
+        "course_id": "ECE381K",
+        "reason": "Unrecognized line after section",
+        "text": "cluding basic system hardware, spin physics1, signal formation, contrast mechanisms,"
+    },
+    {
+        "line": 1286,
+        "course_id": "ECE381K",
+        "reason": "Unrecognized line after section",
+        "text": "pulse sequence design, image detection, and image reconstruction. Examine ad-"
+    },
+    {
+        "line": 1287,
+        "course_id": "ECE381K",
+        "reason": "Unrecognized line after section",
+        "text": "vanced image reconstruction including parallel imaging, compressed sensing, and"
+    },
+    {
+        "line": 1288,
+        "course_id": "ECE381K",
+        "reason": "Unrecognized line after section",
+        "text": "machine learning; and exploration of concepts using real and synthetic data. Only one"
+    },
+    {
+        "line": 1289,
+        "course_id": "ECE381K",
+        "reason": "Unrecognized line after section",
+        "text": "of the following may be counted: Biomedical Engineering 383J (Topic: Computational"
+    },
+    {
+        "line": 1290,
+        "course_id": "ECE381K",
+        "reason": "Unrecognized line after section",
+        "text": "MRI), Computational Science, Engineering, and Mathematics 397 (Topic: Computa-"
+    },
+    {
+        "line": 1291,
+        "course_id": "ECE381K",
+        "reason": "Unrecognized line after section",
+        "text": "tional MRI), Electrical and Computer Engineering 381K (Topic 21), Electrical and"
+    },
+    {
+        "line": 1293,
+        "course_id": "ECE381K",
+        "reason": "Unrecognized line after section",
+        "text": "Computer Engineering 381V (Topic: Computational MRI), Electrical Engineering 381V"
+    },
+    {
+        "line": 1294,
+        "course_id": "ECE381K",
+        "reason": "Unrecognized line after section",
+        "text": "(Topic: Computational MRI). Prerequisite: Graduate standing; additional prerequisites"
+    },
+    {
+        "line": 1295,
+        "course_id": "ECE381K",
+        "reason": "Unrecognized line after section",
+        "text": "vary with topic. moeets with CSE 397."
+    },
+    {
+        "line": 1302,
+        "course_id": "ECE381V",
+        "reason": "Unrecognized line after section",
+        "text": "SPEC TPCS IN MACHINE LRNG"
+    },
+    {
+        "line": 1303,
+        "course_id": "ECE381V",
+        "reason": "Unrecognized line after section",
+        "text": "Course number may be repeated for credit when the topics vary. Prerequisite: Gradu-"
+    },
+    {
+        "line": 1304,
+        "course_id": "ECE381V",
+        "reason": "Unrecognized line after section",
+        "text": "ate standing."
+    },
+    {
+        "line": 1305,
+        "reason": "Section requires review",
+        "text": "a• 18585 MW 1030 - 1200 ETC 2.132 SANGHAVI, S"
+    },
+    {
+        "line": 1310,
+        "course_id": "ECE382C",
+        "reason": "Unrecognized line after section",
+        "text": "3-VERIF/VALIDATN OF SOFTWARE"
+    },
+    {
+        "line": 1311,
+        "course_id": "ECE382C",
+        "reason": "Unrecognized line after section",
+        "text": "Course number may be repeated for credit when the topics vary. Evaluate software fo"
+    },
+    {
+        "line": 1312,
+        "course_id": "ECE382C",
+        "reason": "Unrecognized line after section",
+        "text": "correctness, efficiency, performance, and reliability. Electrical and Computer Engi-"
+    },
+    {
+        "line": 1313,
+        "course_id": "ECE382C",
+        "reason": "Unrecognized line after section",
+        "text": "neering 382C (Topic 3) and Electrical Engineering 382C (Topic 3) may not both be"
+    },
+    {
+        "line": 1314,
+        "course_id": "ECE382C",
+        "reason": "Unrecognized line after section",
+        "text": "counted. Prerequisite: Graduate standing. Class meets March 2-May 3."
+    },
+    {
+        "line": 1316,
+        "course_id": "ECE382C",
+        "reason": "Unrecognized line after section",
+        "text": "10-UNCONVENTIONAL COMPUTATION"
+    },
+    {
+        "line": 1317,
+        "course_id": "ECE382C",
+        "reason": "Unrecognized line after section",
+        "text": "Course number may be repeated for credit when the topics vary. Explore a variety of"
+    },
+    {
+        "line": 1318,
+        "course_id": "ECE382C",
+        "reason": "Unrecognized line after section",
+        "text": "perspectives on computation, focusing on provable mathematical properties of the var"
+    },
+    {
+        "line": 1319,
+        "course_id": "ECE382C",
+        "reason": "Unrecognized line after section",
+        "text": "ious models, and on how to use the models to achieve desired computational behav-"
+    },
+    {
+        "line": 1320,
+        "course_id": "ECE382C",
+        "reason": "Unrecognized line after section",
+        "text": "ior. Discuss mechanical and electronic analog computation; linear threshold units"
+    },
+    {
+        "line": 1321,
+        "course_id": "ECE382C",
+        "reason": "Unrecognized line after section",
+        "text": "(neural networks);cellular automata, Turing machines, and uncomputability; reversible"
+    },
+    {
+        "line": 1322,
+        "course_id": "ECE382C",
+        "reason": "Unrecognized line after section",
+        "text": "computing and thermodynamics of computation; and quantum computing. Only one o"
+    },
+    {
+        "line": 1323,
+        "course_id": "ECE382C",
+        "reason": "Unrecognized line after section",
+        "text": "the following may be counted: Computer Science 395T (Topic: Unconventional Com-"
+    },
+    {
+        "line": 1324,
+        "course_id": "ECE382C",
+        "reason": "Unrecognized line after section",
+        "text": "putation), Electrical and Computer Engineering 382C (Topic 10), Electrical and Com-"
+    },
+    {
+        "line": 1326,
+        "course_id": "ECE382C",
+        "reason": "Unrecognized line after section",
+        "text": "r puter Engineering 381V (Topic: Unconventional Computation), Electrical Engineering"
+    },
+    {
+        "line": 1327,
+        "course_id": "ECE382C",
+        "reason": "Unrecognized line after section",
+        "text": "381V (Topic: Unconventional Computation). Prerequisite: Graduate standing. meets"
+    },
+    {
+        "line": 1328,
+        "course_id": "ECE382C",
+        "reason": "Unrecognized line after section",
+        "text": "he with C S 395T."
+    },
+    {
+        "line": 1330,
+        "course_id": "ECE382C",
+        "reason": "Unrecognized line after section",
+        "text": "11-REQUIREMENTS ENGINEERING"
+    },
+    {
+        "line": 1331,
+        "course_id": "ECE382C",
+        "reason": "Unrecognized line after section",
+        "text": "Course number may be repeated for credit when the topics vary. Electrical and Com-"
+    },
+    {
+        "line": 1332,
+        "course_id": "ECE382C",
+        "reason": "Unrecognized line after section",
+        "text": "puter Engineering 382C (Topic 11) and Electrical Engineering 382C (Topic 11) may"
+    },
+    {
+        "line": 1333,
+        "course_id": "ECE382C",
+        "reason": "Unrecognized line after section",
+        "text": "- not both be counted. Prerequisite: Graduate standing. meets with ECE 361Q."
+    },
+    {
+        "line": 1340,
+        "course_id": "ECE382M",
+        "reason": "Unrecognized line after section",
+        "text": "1-VLSI TESTING"
+    },
+    {
+        "line": 1342,
+        "course_id": "ECE382M",
+        "reason": "Unrecognized line after section",
+        "text": "Course number may be repeated for credit when the topics vary. Examine hardware"
+    },
+    {
+        "line": 1343,
+        "course_id": "ECE382M",
+        "reason": "Unrecognized line after section",
+        "text": "and software reliability analysis of digital systems; testing, design for testability, self-"
+    },
+    {
+        "line": 1344,
+        "course_id": "ECE382M",
+        "reason": "Unrecognized line after section",
+        "text": "diagnosis, fault-tolerant lo2gic design, error-detecting and error-correcting codes. Elec-"
+    },
+    {
+        "line": 1345,
+        "course_id": "ECE382M",
+        "reason": "Unrecognized line after section",
+        "text": "trical and Computer Engineering 382M (Topic 1) and Electrical Engineering 382M"
+    },
+    {
+        "line": 1346,
+        "course_id": "ECE382M",
+        "reason": "Unrecognized line after section",
+        "text": "(Topic 1) may not both be counted. Prerequisite: Graduate standing."
+    },
+    {
+        "line": 1349,
+        "course_id": "ECE382M",
+        "reason": "Unrecognized line after section",
+        "text": "25-RADIO0 FREQ INTEG CIRCT DSGN"
+    },
+    {
+        "line": 1350,
+        "course_id": "ECE382M",
+        "reason": "Unrecognized line after section",
+        "text": "- Course number may be repeated for credit when the topics vary. Examine noise and"
+    },
+    {
+        "line": 1351,
+        "course_id": "ECE382M",
+        "reason": "Unrecognized line after section",
+        "text": "distortion in devices and circuits; amplifier design techniques for low noise, variable"
+    },
+    {
+        "line": 1352,
+        "course_id": "ECE382M",
+        "reason": "Unrecognized line after section",
+        "text": "gain, high output power, and high dynamic range; analysis and design of integrated"
+    },
+    {
+        "line": 1353,
+        "course_id": "ECE382M",
+        "reason": "Unrecognized line after section",
+        "text": "2mixers and other frequency converters; voltage and current mode mixers; rectifiers; in-"
+    },
+    {
+        "line": 1354,
+        "course_id": "ECE382M",
+        "reason": "Unrecognized line after section",
+        "text": "tegrated oscillators for generating fixed and variable frequencies; relevant perfor-"
+    },
+    {
+        "line": 1355,
+        "course_id": "ECE382M",
+        "reason": "Unrecognized line after section",
+        "text": "mance metrics and trade-offs; noise in linear and non-linear time varying circuits; cir-"
+    },
+    {
+        "line": 1356,
+        "course_id": "ECE382M",
+        "reason": "Unrecognized line after section",
+        "text": "cuit techniques for linearity enhancement; design optimization in bipolar and comple-"
+    },
+    {
+        "line": 1358,
+        "course_id": "ECE382M",
+        "reason": "Unrecognized line after section",
+        "text": "mentary metal-oxide-semiconductor (CMOS) technologies. Explore transceiver archi-"
+    },
+    {
+        "line": 1360,
+        "course_id": "ECE382M",
+        "reason": "Unrecognized line after section",
+        "text": "tectures. Only one of the following may be counted: Electrical and Computer Engi-"
+    },
+    {
+        "line": 1361,
+        "course_id": "ECE382M",
+        "reason": "Unrecognized line after section",
+        "text": "neering 382M (Topic 25), Electrical Engineering 382M (Topic 25), 382V (Topic: Radio"
+    },
+    {
+        "line": 1363,
+        "course_id": "ECE382M",
+        "reason": "Unrecognized line after section",
+        "text": "Freq Integ Circuit Dsgn). Prerequisite: Graduate standing. Additional prerequisite:"
+    },
+    {
+        "line": 1365,
+        "course_id": "ECE382M",
+        "reason": "Unrecognized line after section",
+        "text": "Consent of instructor."
+    },
+    {
+        "line": 1367,
+        "course_id": "ECE382M",
+        "reason": "Unrecognized line after section",
+        "text": "0d 26-VLSI CAD AND OPTIMIZATION"
+    },
+    {
+        "line": 1368,
+        "course_id": "ECE382M",
+        "reason": "Unrecognized line after section",
+        "text": "Course number may be repeated for credit when the topics vary. Explore interconnect"
+    },
+    {
+        "line": 1369,
+        "course_id": "ECE382M",
+        "reason": "Unrecognized line after section",
+        "text": "- and gate modeling; timing analysis; interconnect topology optimization; gate sizing;"
+    },
+    {
+        "line": 1370,
+        "course_id": "ECE382M",
+        "reason": "Unrecognized line after section",
+        "text": "c buffer insertion and sizing; wire sizing and planning; crosstalk analysis and mitigation;"
+    },
+    {
+        "line": 1371,
+        "course_id": "ECE382M",
+        "reason": "Unrecognized line after section",
+        "text": "clock network synthesis; interconnect planning; modern placement techniques; con-"
+    },
+    {
+        "line": 1373,
+        "course_id": "ECE382M",
+        "reason": "Unrecognized line after section",
+        "text": "gestion mitigation; low power optimization; design for manufacturability and reliability;"
+    },
+    {
+        "line": 1374,
+        "course_id": "ECE382M",
+        "reason": "Unrecognized line after section",
+        "text": "design and computer-aided design (CAD) for emerging technologies. Only one of the"
+    },
+    {
+        "line": 1376,
+        "course_id": "ECE382M",
+        "reason": "Unrecognized line after section",
+        "text": "following may be counted: Electrical and Computer Engineering 382M (Topic 26),"
+    },
+    {
+        "line": 1378,
+        "course_id": "ECE382M",
+        "reason": "Unrecognized line after section",
+        "text": "Electrical Engineering 382M (Topic 21), 382M (Topic 26). Prerequisite: Graduate"
+    },
+    {
+        "line": 1379,
+        "course_id": "ECE382M",
+        "reason": "Unrecognized line after section",
+        "text": "standing. Additional prerequisite: Consent of instructor."
+    },
+    {
+        "line": 1394,
+        "course_id": "ECE382N",
+        "reason": "Unrecognized line after section",
+        "text": "19-MICROARCHITECTURE"
+    },
+    {
+        "line": 1395,
+        "course_id": "ECE382N",
+        "reason": "Unrecognized line after section",
+        "text": "Course number may be repeated for credit when the topics vary. Explore concepts in"
+    },
+    {
+        "line": 1396,
+        "course_id": "ECE382N",
+        "reason": "Unrecognized line after section",
+        "text": "architecture and microarchitecture. Examine criticalpath, bread-and-butter design, par-"
+    },
+    {
+        "line": 1397,
+        "course_id": "ECE382N",
+        "reason": "Unrecognized line after section",
+        "text": "titioning, timing, and pipelining; data path, state machine, microsequencer, microin-"
+    },
+    {
+        "line": 1399,
+        "course_id": "ECE382N",
+        "reason": "Unrecognized line after section",
+        "text": "struction, microcode, microprogramming, and CAD tools; pipelining, branch prediction,"
+    },
+    {
+        "line": 1400,
+        "course_id": "ECE382N",
+        "reason": "Unrecognized line after section",
+        "text": "and out-of-order execution; trace cache, block-structured ISA, simultaneous multi-"
+    },
+    {
+        "line": 1401,
+        "course_id": "ECE382N",
+        "reason": "Unrecognized line after section",
+        "text": "threading, and clustering; single instruction-multiple data (SIMD), very long instruction"
+    },
+    {
+        "line": 1402,
+        "course_id": "ECE382N",
+        "reason": "Unrecognized line after section",
+        "text": "word (VLIW), decoupled access/execute (DAE), high performance switch (HPS), and"
+    },
+    {
+        "line": 1403,
+        "course_id": "ECE382N",
+        "reason": "Unrecognized line after section",
+        "text": "- data flow. survey the impact of compiler technology, reduced instruction set computing"
+    },
+    {
+        "line": 1404,
+        "course_id": "ECE382N",
+        "reason": "Unrecognized line after section",
+        "text": "(RISC), and predicated execution; multiprocessor issues, cache coherency, memory"
+    },
+    {
+        "line": 1405,
+        "course_id": "ECE382N",
+        "reason": "Unrecognized line after section",
+        "text": "consistency, and graphics processing units (GPUs); IEEE Floating Point, and example"
+    },
+    {
+        "line": 1406,
+        "course_id": "ECE382N",
+        "reason": "Unrecognized line after section",
+        "text": "state-of-the-art microarchitectures. Electrical Engineering 382N (Topic 19) and Electri-"
+    },
+    {
+        "line": 1407,
+        "course_id": "ECE382N",
+        "reason": "Unrecognized line after section",
+        "text": "cal Engineering 382N (Topic 19) may not both be counted. Prerequisite: Graduate"
+    },
+    {
+        "line": 1409,
+        "course_id": "ECE382N",
+        "reason": "Unrecognized line after section",
+        "text": "standing."
+    },
+    {
+        "line": 1415,
+        "course_id": "ECE382V",
+        "reason": "Unrecognized line after section",
+        "text": "r- HMN SGNLS: SENSING/ANLYTCS"
+    },
+    {
+        "line": 1416,
+        "course_id": "ECE382V",
+        "reason": "Unrecognized line after section",
+        "text": "Course number may be repeated for credit when the topics vary. Prerequisite: Gradu-"
+    },
+    {
+        "line": 1417,
+        "course_id": "ECE382V",
+        "reason": "Unrecognized line after section",
+        "text": "ate standing."
+    },
+    {
+        "line": 1418,
+        "reason": "Section requires review",
+        "text": "e • 18645 TTH 930 - 1100 ECJ 1.314 THOMAZ, E"
+    },
+    {
+        "line": 1422,
+        "course_id": "ECE382V",
+        "reason": "Unrecognized line after section",
+        "text": "QNTM ERROR CORRCTN THRY/SYS"
+    },
+    {
+        "line": 1423,
+        "course_id": "ECE382V",
+        "reason": "Unrecognized line after section",
+        "text": "Course number may be repeated for credit when the topics vary. Prerequisite: Gradu-"
+    },
+    {
+        "line": 1424,
+        "course_id": "ECE382V",
+        "reason": "Unrecognized line after section",
+        "text": "ate standing."
+    },
+    {
+        "line": 1426,
+        "course_id": "ECE382V",
+        "reason": "Unrecognized line after section",
+        "text": "SYSML: CMPTR SYS/MCHNLRNG"
+    },
+    {
+        "line": 1427,
+        "course_id": "ECE382V",
+        "reason": "Unrecognized line after section",
+        "text": "Course number may be repeated for credit when the topics vary. Prerequisite: Gradu-"
+    },
+    {
+        "line": 1428,
+        "course_id": "ECE382V",
+        "reason": "Unrecognized line after section",
+        "text": "ate standing."
+    },
+    {
+        "line": 1440,
+        "course_id": "ECE383V",
+        "reason": "Unrecognized line after section",
+        "text": "QUANTUM ELECTRO OPTICS"
+    },
+    {
+        "line": 1441,
+        "course_id": "ECE383V",
+        "reason": "Unrecognized line after section",
+        "text": "Course number may be repeated for credit when the topics vary. Prerequisite: Gradu-"
+    },
+    {
+        "line": 1442,
+        "course_id": "ECE383V",
+        "reason": "Unrecognized line after section",
+        "text": "ate standing."
+    },
+    {
+        "line": 1453,
+        "course_id": "ECE384N",
+        "reason": "Unrecognized line after section",
+        "text": "4-NONLINEAR ACOUSTICS"
+    },
+    {
+        "line": 1454,
+        "course_id": "ECE384N",
+        "reason": "Unrecognized line after section",
+        "text": "Course number may be repeated for credit when the topics vary. Waveform distortion"
+    },
+    {
+        "line": 1455,
+        "course_id": "ECE384N",
+        "reason": "Unrecognized line after section",
+        "text": "and shock formation, harmonic generation and spectral interactions, effects of absorp- E"
+    },
+    {
+        "line": 1457,
+        "course_id": "ECE384N",
+        "reason": "Unrecognized line after section",
+        "text": "tion and dispersion, parametric arrays, Rankine-Hugoniot relations, weak shock theo-"
+    },
+    {
+        "line": 1458,
+        "course_id": "ECE384N",
+        "reason": "Unrecognized line after section",
+        "text": "ry, numerical modeling, radiation pressure, and acoustic streaming. Only one of the"
+    },
+    {
+        "line": 1459,
+        "course_id": "ECE384N",
+        "reason": "Unrecognized line after section",
+        "text": "following may be counted: Electrical and Computer Engineering 384N (Topic 4), Elec-"
+    },
+    {
+        "line": 1460,
+        "course_id": "ECE384N",
+        "reason": "Unrecognized line after section",
+        "text": "trical Engineering 384N (Topic 4), Mechanical Engineering 384N (Topic 4). Prerequi-"
+    },
+    {
+        "line": 1461,
+        "course_id": "ECE384N",
+        "reason": "Unrecognized line after section",
+        "text": "site: Graduate standing and consent of instructor. same as M E 384N (TOPIC/ 4)."
+    },
+    {
+        "line": 1464,
+        "course_id": "ECE384N",
+        "reason": "Unrecognized line after section",
+        "text": "6-ARCHITECTURAL ACOUSTICS"
+    },
+    {
+        "line": 1465,
+        "course_id": "ECE384N",
+        "reason": "Unrecognized line after section",
+        "text": "Course number may be repeated for credit when the topics vary. Human perception of"
+    },
+    {
+        "line": 1466,
+        "course_id": "ECE384N",
+        "reason": "Unrecognized line after section",
+        "text": "sound, principles of room acoustics, sound-absorptive materials, transmission be-"
+    },
+    {
+        "line": 1467,
+        "course_id": "ECE384N",
+        "reason": "Unrecognized line after section",
+        "text": "tween rooms, and acoustical design of enclosed sp"
+    },
+    {
+        "line": 1469,
+        "course_id": "ECE384N",
+        "reason": "Unrecognized line after section",
+        "text": "aces. Only one of the following"
+    },
+    {
+        "line": 1470,
+        "course_id": "ECE384N",
+        "reason": "Unrecognized line after section",
+        "text": "may be counted: Electrical and Computer Engineering 384N (Topic 6), Electrical En-"
+    },
+    {
+        "line": 1471,
+        "course_id": "ECE384N",
+        "reason": "Unrecognized line after section",
+        "text": "gineering 384N (Topic 6), Mechanical Engineering 384N (Topic 6). Prerequisite:"
+    },
+    {
+        "line": 1472,
+        "course_id": "ECE384N",
+        "reason": "Unrecognized line after section",
+        "text": "Graduate standing and consent of instructor. same as M E 384N (TOPIC 6)."
+    },
+    {
+        "line": 1608,
+        "course_id": "ECE385J",
+        "reason": "Unrecognized line after section",
+        "text": "33-NEUROPHYS/PROSTHESIS DESIGN"
+    },
+    {
+        "line": 1609,
+        "course_id": "ECE385J",
+        "reason": "Unrecognized line after section",
+        "text": "Designed to accommodate 35 or fewer students. Course number may be repeated for"
+    },
+    {
+        "line": 1610,
+        "course_id": "ECE385J",
+        "reason": "Unrecognized line after section",
+        "text": "credit when the topics vary. The structure and function of the human brain. Discussion"
+    },
+    {
+        "line": 1611,
+        "course_id": "ECE385J",
+        "reason": "Unrecognized line after section",
+        "text": "of selected neurological diseases in conjunction with normal neurophysiology. Study"
+    },
+    {
+        "line": 1612,
+        "course_id": "ECE385J",
+        "reason": "Unrecognized line after section",
+        "text": "of neuroprosthesis treatments and design philosophy, functional neural stimulation,"
+    },
+    {
+        "line": 1613,
+        "course_id": "ECE385J",
+        "reason": "Unrecognized line after section",
+        "text": "and functional muscular stimulation. Only one of the following may be counted: Bio-"
+    },
+    {
+        "line": 1614,
+        "course_id": "ECE385J",
+        "reason": "Unrecognized line after section",
+        "text": "medical Engineering 385J (Topic 6), Electrical and Computer Engineering 385J (Topic"
+    },
+    {
+        "line": 1615,
+        "course_id": "ECE385J",
+        "reason": "Unrecognized line after section",
+        "text": "33), Electrical Engineering 385J (Topic 33). Prerequisite: Graduate standing in engi-"
+    },
+    {
+        "line": 1616,
+        "course_id": "ECE385J",
+        "reason": "Unrecognized line after section",
+        "text": "neering and consent of instructor. same as BME 384J (TOPIC 6)."
+    },
+    {
+        "line": 1650,
+        "course_id": "ECE394",
+        "reason": "Unrecognized line after section",
+        "text": "15-POWER SYS OPERATNS/CONTROL"
+    },
+    {
+        "line": 1651,
+        "course_id": "ECE394",
+        "reason": "Unrecognized line after section",
+        "text": "Course number ma0y be repeated for credit when the topics vary. Only one of the fol-"
+    },
+    {
+        "line": 1652,
+        "course_id": "ECE394",
+        "reason": "Unrecognized line after section",
+        "text": "lowing may be counted: Electrical and Computer Engineering 394 (Topic 15), Electri-"
+    },
+    {
+        "line": 1653,
+        "course_id": "ECE394",
+        "reason": "Unrecognized line after section",
+        "text": "cal Engineering 394 (Topic 15), 394V (Topic: Power Sys Operatns/Control). Prerequi-"
+    },
+    {
+        "line": 1654,
+        "course_id": "ECE394",
+        "reason": "Unrecognized line after section",
+        "text": "site: Graduate standing in electrical engineering, or graduate standing and consent of"
+    },
+    {
+        "line": 1655,
+        "course_id": "ECE394",
+        "reason": "Unrecognized line after section",
+        "text": "instru2ctor."
+    },
+    {
+        "line": 1688,
+        "course_id": "ECE396K",
+        "reason": "Unrecognized line after section",
+        "text": "28-MAGNETIC MATERIALS/DEVICES"
+    },
+    {
+        "line": 1689,
+        "course_id": "ECE396K",
+        "reason": "Unrecognized line after section",
+        "text": "Course number may be repeated for credit when the topics vary. Explore the theory of"
+    },
+    {
+        "line": 1690,
+        "course_id": "ECE396K",
+        "reason": "Unrecognized line after section",
+        "text": "electron, magnetic, and electro-optic devices. Explore the fundamentals and applica-"
+    },
+    {
+        "line": 1691,
+        "course_id": "ECE396K",
+        "reason": "Unrecognized line after section",
+        "text": "tions of magnetic materials, in particular to nano-devices. Examine the origin of mag-"
+    },
+    {
+        "line": 1692,
+        "course_id": "ECE396K",
+        "reason": "Unrecognized line after section",
+        "text": "netism in oxides and metals, magnetic switching mechanisms, and how spin struc-"
+    },
+    {
+        "line": 1693,
+        "course_id": "ECE396K",
+        "reason": "Unrecognized line after section",
+        "text": "tures arisesuch as domain walls and topologically-protected spin states. Discuss ap-"
+    },
+    {
+        "line": 1694,
+        "course_id": "ECE396K",
+        "reason": "Unrecognized line after section",
+        "text": "plications to future computing nano-devices. Only one of the following may be count-"
+    },
+    {
+        "line": 1695,
+        "course_id": "ECE396K",
+        "reason": "Unrecognized line after section",
+        "text": "ed: Electrical and Computer Engineering 396K (Topic 28), Electrical Engineering 396K"
+    },
+    {
+        "line": 1696,
+        "course_id": "ECE396K",
+        "reason": "Unrecognized line after section",
+        "text": "(Topic 28), 396V (Topic: Magnetic Material/Devices). Prerequisite: Graduate standing"
+    },
+    {
+        "line": 1697,
+        "course_id": "ECE396K",
+        "reason": "Unrecognized line after section",
+        "text": "and consent of instructor. Additional prerequisite: Undergraduate-level course or"
+    },
+    {
+        "line": 1698,
+        "course_id": "ECE396K",
+        "reason": "Unrecognized line after section",
+        "text": "background in electricity and magnetism strongly recommended; undergraduate-level"
+    },
+    {
+        "line": 1699,
+        "course_id": "ECE396K",
+        "reason": "Unrecognized line after section",
+        "text": "course or background in quantum mechanics also recommended."
+    },
+    {
+        "line": 1701,
+        "course_id": "ECE396K",
+        "reason": "Unrecognized line after section",
+        "text": "29-THIN FILM TRANSISTORS"
+    },
+    {
+        "line": 1702,
+        "course_id": "ECE396K",
+        "reason": "Unrecognized line after section",
+        "text": "Course number may be repeated for credit when the topics vary. Explore the theory of"
+    },
+    {
+        "line": 1703,
+        "course_id": "ECE396K",
+        "reason": "Unrecognized line after section",
+        "text": "electron, magnetic, and electro-optic devices. Explore device physics of thin-film and"
+    },
+    {
+        "line": 1704,
+        "course_id": "ECE396K",
+        "reason": "Unrecognized line after section",
+        "text": "2D transistors, charge transportphenomena, and materials aspects. Discuss organic"
+    },
+    {
+        "line": 1705,
+        "course_id": "ECE396K",
+        "reason": "Unrecognized line after section",
+        "text": "polymer and amorphous inorganic semiconductors (oxides and silicon). Study organic"
+    },
+    {
+        "line": 1706,
+        "course_id": "ECE396K",
+        "reason": "Unrecognized line after section",
+        "text": "polymer andamorphous inorganic semiconductors (oxides and silicon), and field effect"
+    },
+    {
+        "line": 1707,
+        "course_id": "ECE396K",
+        "reason": "Unrecognized line after section",
+        "text": "transistors with 2D semiconductors such as transition metal dicalcogenides (TMDs)."
+    },
+    {
+        "line": 1708,
+        "course_id": "ECE396K",
+        "reason": "Unrecognized line after section",
+        "text": "Review change of properties with layer thickness,device physics and transport, con-"
+    },
+    {
+        "line": 1709,
+        "course_id": "ECE396K",
+        "reason": "Unrecognized line after section",
+        "text": "tacts, and performance characteristics and discuss unusual properties of thin film"
+    },
+    {
+        "line": 1710,
+        "course_id": "ECE396K",
+        "reason": "Unrecognized line after section",
+        "text": "transistors (TFTs) such as light emission and ambipolar charge transport, lateral junc-"
+    },
+    {
+        "line": 1711,
+        "course_id": "ECE396K",
+        "reason": "Unrecognized line after section",
+        "text": "tions, and ionic gating. Electrical and Computer Engineering 396K (Topic 29) and"
+    },
+    {
+        "line": 1712,
+        "course_id": "ECE396K",
+        "reason": "Unrecognized line after section",
+        "text": "Electrical Engineering 396V (Topic: Thin Film Transistors) may not both be counted."
+    },
+    {
+        "line": 1713,
+        "course_id": "ECE396K",
+        "reason": "Unrecognized line after section",
+        "text": "Prerequisite: Graduate standing and consent of instructor. Additional prerequisite: Un-"
+    },
+    {
+        "line": 1715,
+        "course_id": "ECE396K",
+        "reason": "Unrecognized line after section",
+        "text": "dergraduate course in semiconductor devices or the equivalent, or consent of instruc-"
+    },
+    {
+        "line": 1716,
+        "course_id": "ECE396K",
+        "reason": "Unrecognized line after section",
+        "text": "tor."
+    },
+    {
+        "line": 1735,
+        "reason": "Section requires review",
+        "text": "• 18770"
+    },
+    {
+        "line": 1741,
+        "reason": "Section requires review",
+        "text": "• 18775"
+    },
+    {
+        "line": 1747,
+        "reason": "Section requires review",
+        "text": "• 18780"
+    },
+    {
+        "line": 1753,
+        "reason": "Section requires review",
+        "text": "• 18785"
+    },
+    {
+        "line": 1760,
+        "reason": "Section requires review",
+        "text": "• 18790 1"
+    },
+    {
+        "line": 1767,
+        "reason": "Section requires review",
+        "text": "• 18795"
+    },
+    {
+        "line": 1774,
+        "reason": "Section requires review",
+        "text": "s• 18800"
+    },
+    {
+        "line": 1781,
+        "reason": "Section requires review",
+        "text": "• 18805"
+    },
+    {
+        "line": 1788,
+        "reason": "Section requires review",
+        "text": "• 18810"
+    },
+    {
+        "line": 1795,
+        "reason": "Section requires review",
+        "text": "• 18815"
+    },
+    {
+        "line": 1797,
+        "course_id": "ECE398R",
+        "reason": "Unrecognized line after section",
+        "text": "- MASTER'S REPORT"
+    },
+    {
+        "line": 1798,
+        "course_id": "ECE398R",
+        "reason": "Unrecognized line after section",
+        "text": "Hour(s) to be arranged. Offered on the credit/no credit basis only. Prepare a report to"
+    },
+    {
+        "line": 1799,
+        "course_id": "ECE398R",
+        "reason": "Unrecognized line after section",
+        "text": "fulfill the requirement for the Master's degree under the report option. Electrical and"
+    },
+    {
+        "line": 1800,
+        "course_id": "ECE398R",
+        "reason": "Unrecognized line after section",
+        "text": "Computer Engineering 398R and Electrical Engineering 398Rmay not both be count-"
+    },
+    {
+        "line": 1801,
+        "course_id": "ECE398R",
+        "reason": "Unrecognized line after section",
+        "text": "ed. Prerequisite: Graduate standing in electrical and computer engineering and con-"
+    },
+    {
+        "line": 1802,
+        "course_id": "ECE398R",
+        "reason": "Unrecognized line after section",
+        "text": "sent of the graduate advisor. Restricted to students in the ECE Software Engineering"
+    },
+    {
+        "line": 1804,
+        "course_id": "ECE398R",
+        "reason": "Unrecognized line after section",
+        "text": "t- program."
+    },
+    {
+        "line": 1805,
+        "reason": "Section requires review",
+        "text": "• 18820"
+    },
+    {
+        "line": 1812,
+        "reason": "Section requires review",
+        "text": "• 18825"
+    },
+    {
+        "line": 1816,
+        "reason": "Section requires review",
+        "text": "• 18830"
+    },
+    {
+        "line": 1820,
+        "reason": "Section requires review",
+        "text": "h • 18835"
+    },
+    {
+        "line": 1825,
+        "reason": "Section requires review",
+        "text": "• 18840"
+    },
+    {
+        "line": 1830,
+        "reason": "Section requires review",
+        "text": "1 • 18845"
+    },
+    {
+        "line": 1834,
+        "reason": "Section requires review",
+        "text": "C • 18850"
+    },
+    {
+        "line": 1838,
+        "reason": "Section requires review",
+        "text": "• 18855"
+    },
+    {
+        "line": 1839,
+        "reason": "Unexpected course header prefix",
+        "text": "h0 ECE 999W DISSERTATION"
+    },
+    {
+        "line": 1842,
+        "reason": "Section requires review",
+        "text": "• 18860"
+    }
+]
