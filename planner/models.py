@@ -33,13 +33,17 @@ class Course(BaseModel):
     id: str
     name: str
     credits: int
-    prereqs: list[str] = []   # all required (AND); stored per course, not per section
+    prereqs: list[str] = []   # all required (AND); this is what the verifiers check
+    # Alternative routes from the scraper, e.g. [["A","B"],["C"]] = (A and B) or C.
+    # Catalog.for_student() picks one route per student and copies it into `prereqs`.
+    prereq_options: list[list[str]] | None = None
     description: str = ""
     sections: list[Section]
 
 
 class Catalog(BaseModel):
     courses: dict[str, Course]
+    titles: dict[str, str] = {}   # names of courses not offered this semester (e.g. prerequisites)
 
     @property
     def sections(self) -> dict[str, Section]:
@@ -47,6 +51,33 @@ class Catalog(BaseModel):
 
     def course_of(self, section_id: str) -> Course:
         return self.courses[self.sections[section_id].course_id]
+
+    def known_ids(self) -> set[str]:
+        """Every course ID a student could have completed: offered, titled, or named as a prerequisite."""
+        ids = set(self.courses) | set(self.titles)
+        for c in self.courses.values():
+            ids |= set(c.prereqs)
+            for route in c.prereq_options or []:
+                ids |= set(route)
+        return ids
+
+    def title_of(self, course_id: str) -> str:
+        if course_id in self.courses:
+            return self.courses[course_id].name
+        return self.titles.get(course_id, course_id)
+
+    def for_student(self, completed: list[str]) -> "Catalog":
+        """Pick one prerequisite route per course: the first one this student has fully completed,
+        otherwise the first one. The verifier may then reject a schedule a different route would
+        allow, but it can never accept one the student isn't qualified for."""
+        done = set(completed)
+        courses = {}
+        for cid, c in self.courses.items():
+            if c.prereq_options:
+                route = next((r for r in c.prereq_options if set(r) <= done), c.prereq_options[0])
+                c = c.model_copy(update={"prereqs": list(route)})
+            courses[cid] = c
+        return Catalog(courses=courses, titles=self.titles)
 
 
 class StudentPreferences(BaseModel):

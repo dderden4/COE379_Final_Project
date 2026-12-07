@@ -25,7 +25,8 @@ class ParseError(Exception):
 
 
 def parse_request(text: str, catalog: Catalog, llm, attempts: int = 2) -> StudentPreferences:
-    listing = "\n".join(f"{c.id}: {c.name}" for c in catalog.courses.values())
+    # All known course IDs, including ones not offered this semester, so "I took Calc I" can map.
+    listing = "\n".join(f"{cid}: {catalog.title_of(cid)}" for cid in sorted(catalog.known_ids()))
     messages = [{"role": "system", "content": PROMPT.format(catalog=listing)},
                 {"role": "user", "content": text}]
     schema = StudentPreferences.model_json_schema()
@@ -37,9 +38,10 @@ def parse_request(text: str, catalog: Catalog, llm, attempts: int = 2) -> Studen
         except ValidationError as e:   # bad JSON, wrong types, or min > max
             last_error = str(e)
             continue
-        unknown = [c for c in prefs.completed_courses if c not in catalog.courses]
+        known = catalog.known_ids()
+        unknown = [c for c in prefs.completed_courses if c not in known]
         if unknown:
             log.warning("Dropping completed courses not in catalog: %s", unknown)
-            prefs.completed_courses = [c for c in prefs.completed_courses if c in catalog.courses]
+            prefs.completed_courses = [c for c in prefs.completed_courses if c in known]
         return prefs
     raise ParseError(f"Could not parse the request: {last_error}")

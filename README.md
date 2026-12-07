@@ -41,6 +41,12 @@ Settings live in `planner/config.py`, and each can be overridden with a `PLANNER
 (e.g. `PLANNER_CHAT_MODEL=qwen3:14b`). The app uses the Lean verifier by default; set
 `PLANNER_VERIFIER=python` to use the Python reference checker instead.
 
+The app loads the 10-course practice catalog (`data/synthetic_catalog.json`) by default. To use a
+catalog in the scraper format (`docs/catalog_format.md`), point `PLANNER_CATALOG` at it, e.g.
+`PLANNER_CATALOG=data/nick_sample_catalog.json uv run streamlit run app.py`.
+`data/nick_sample_catalog.json` is Nick's generated sample data (20 ECE/M courses, not real UT
+listings), copied from his `nick-work` branch.
+
 ## Layout
 
 ```
@@ -54,7 +60,8 @@ planner/
   agent.py      steps 3–5: select via tool call → verify → feedback, bounded
   verifier.py   Verifier interface, LeanVerifier (runs Victoria's Lean program), Python reference checker
   baseline.py   LLM-only baseline for the evaluation
-data/synthetic_catalog.json   course catalog from docs/concrete_test_inputs.md
+data/synthetic_catalog.json   practice catalog from docs/concrete_test_inputs.md (the default)
+data/nick_sample_catalog.json Nick's generated sample in the scraper format
 formal_methods/   Victoria's Lean verifier (specification, proofs, executable)
 app.py        Streamlit UI
 eval/         evaluation scenarios and script

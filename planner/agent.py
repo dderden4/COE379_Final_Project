@@ -89,6 +89,9 @@ def plan(request: str, *, llm, verifier: Verifier, catalog: Catalog,
     except ParseError as e:
         return PlanResult(status="error", schedule=None, preferences=None, attempts=[], message=str(e))
 
+    # Resolve "or" prerequisites for this student, so both verifiers check one fixed route.
+    catalog = catalog.for_student(prefs.completed_courses)
+
     # 2. Retrieve
     courses = retrieve(request, prefs, catalog, llm)
     allowed = [s.id for c in courses for s in c.sections]

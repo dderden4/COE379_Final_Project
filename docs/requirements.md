@@ -29,11 +29,13 @@ before being presented as a verified schedule to the student.
 
 A schedule will only be presented as verified if:
 
-- All selected courses exist in the trusted course catalog.
+- All selected sections exist in the trusted course catalog.
 - All prerequisite requirements are satisfied.
 - Total credit hours are greater than or equal to the minimum.
 - Total credit hours are less than or equal to the maximum.
 - No class times overlap.
+- No course appears twice (two sections of the same course).
+- All meeting times are well-formed (start before end, within one day).
 
 ## Assumptions
 
@@ -42,9 +44,10 @@ A schedule will only be presented as verified if:
 - AI-generated schedules are treated as untrusted until verified.
 - Initial development and testing will use a synthetic course dataset.
 - Optional student preferences are distinguished from mandatory constraints.
-- The maximum number of revision attempts will be determined during implementation.
+- The maximum number of revision attempts is 3 (`MAX_ATTEMPTS` in `planner/config.py`).
 
 ## Use of AI
 
 ChatGPT was used to assist with drafting and formatting the documentation
 and ensuring all relevant project requirements and considerations were included.
+

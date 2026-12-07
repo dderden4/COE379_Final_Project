@@ -20,7 +20,7 @@
 | 6 | Agentic Workflow | Evan | 1:00 |
 | 7 | Formal Methods Component | Victoria | 1:15 |
 | 8 | Formal Guarantees | Victoria | 1:00 |
-| 9 | System Demonstration | Nick | 0:30 |
+| 9 | System Demonstration | Evan | 0:30 |
 | 10 | Testing, Evaluation, and Conclusion | Dilynn | 1:15 |
 | | **Total** | | **9:00** |
 
@@ -111,7 +111,7 @@
 
 ### Slide 9: System Demonstration
 
-**Speaker:** Nick
+**Speaker:** Evan
 
 - Example student request
 - Generated candidate schedule
@@ -136,8 +136,8 @@
 | Team Member | Speaking Time |
 |---|---|
 | Dilynn | 2:15 |
-| Nick | 2:15 |
-| Evan | 2:15 |
+| Nick | 1:45 |
+| Evan | 2:45 |
 | Victoria | 2:15 |
 | **Total** | **9:00** |
 

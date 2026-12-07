@@ -21,6 +21,7 @@ def plan_baseline(request: str, *, llm, catalog: Catalog,
     except ParseError as e:
         return PlanResult(status="error", schedule=None, preferences=None, attempts=[], message=str(e))
 
+    catalog = catalog.for_student(prefs.completed_courses)
     messages = [{"role": "system", "content": system_prompt(
                     prefs, list(catalog.courses.values()),
                     'Answer with JSON: {"section_ids": [your chosen section IDs]}.')},

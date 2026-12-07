@@ -31,7 +31,7 @@ TEMPERATURE = 0.3
 def judge(ids, truth, catalog, judge_verifier):
     """Facts about one proposed schedule, measured against the correct values."""
     hallucinated = any(i not in catalog.sections for i in ids)
-    valid = bool(ids) and judge_verifier.verify(ids, truth, catalog).valid
+    valid = bool(ids) and judge_verifier.verify(ids, truth, catalog.for_student(truth.completed_courses)).valid
     days = {d for i in ids if i in catalog.sections for m in catalog.sections[i].meetings for d in m.day_set()}
     pref_ok = not (set(truth.avoid_days) & days) if truth.avoid_days else None
     return {"ids": ids, "valid": valid, "hallucinated": hallucinated, "pref_ok": pref_ok}

@@ -17,8 +17,11 @@ TOP_K = int(_get("TOP_K", "8"))
 DEFAULT_MIN_CREDITS = int(_get("DEFAULT_MIN_CREDITS", "12"))
 DEFAULT_MAX_CREDITS = int(_get("DEFAULT_MAX_CREDITS", "17"))
 
+# Which catalog file the app and eval load.
+_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+CATALOG = _get("CATALOG", os.path.join(_ROOT, "data", "synthetic_catalog.json"))
+
 # Which verifier the app and eval use: "lean" (Victoria's formal verifier) or "python" (reference stand-in).
 VERIFIER = _get("VERIFIER", "lean")
-_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LEAN_BINARY = _get("LEAN_BINARY", os.path.join(_ROOT, "formal_methods", ".lake", "build", "bin", "schedule_verifier"))
 LEAN_TIMEOUT = float(_get("LEAN_TIMEOUT", "10"))
