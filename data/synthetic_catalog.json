@@ -1,0 +1,239 @@
+{
+  "_note": "Synthetic catalog from docs/concrete_test_inputs.md; descriptions and -02 sections added.",
+  "courses": [
+    {
+      "id": "C101",
+      "name": "Calculus I",
+      "credits": 3,
+      "prereqs": [],
+      "description": "Limits, derivatives, and an introduction to integrals of single-variable functions.",
+      "sections": [
+        {
+          "id": "C101-01",
+          "course_id": "C101",
+          "meetings": [
+            {
+              "days": "MWF",
+              "start": "09:00",
+              "end": "10:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C102",
+      "name": "Calculus II",
+      "credits": 3,
+      "prereqs": [
+        "C101"
+      ],
+      "description": "Integration techniques, sequences, series, and applications of integrals.",
+      "sections": [
+        {
+          "id": "C102-01",
+          "course_id": "C102",
+          "meetings": [
+            {
+              "days": "MWF",
+              "start": "10:00",
+              "end": "11:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C103",
+      "name": "Calculus III",
+      "credits": 3,
+      "prereqs": [
+        "C102"
+      ],
+      "description": "Multivariable calculus: partial derivatives, multiple integrals, and vector calculus.",
+      "sections": [
+        {
+          "id": "C103-01",
+          "course_id": "C103",
+          "meetings": [
+            {
+              "days": "MWF",
+              "start": "11:00",
+              "end": "12:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C104",
+      "name": "Physics I",
+      "credits": 3,
+      "prereqs": [],
+      "description": "Mechanics: kinematics, Newton's laws, energy, and momentum.",
+      "sections": [
+        {
+          "id": "C104-01",
+          "course_id": "C104",
+          "meetings": [
+            {
+              "days": "TTh",
+              "start": "09:00",
+              "end": "10:30"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C105",
+      "name": "Physics II",
+      "credits": 3,
+      "prereqs": [
+        "C104"
+      ],
+      "description": "Electricity and magnetism: fields, circuits, and electromagnetic waves.",
+      "sections": [
+        {
+          "id": "C105-01",
+          "course_id": "C105",
+          "meetings": [
+            {
+              "days": "TTh",
+              "start": "10:30",
+              "end": "12:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C106",
+      "name": "Statics",
+      "credits": 3,
+      "prereqs": [
+        "C101"
+      ],
+      "description": "Equilibrium of rigid bodies, trusses, frames, and distributed loads.",
+      "sections": [
+        {
+          "id": "C106-01",
+          "course_id": "C106",
+          "meetings": [
+            {
+              "days": "MWF",
+              "start": "09:30",
+              "end": "10:30"
+            }
+          ]
+        },
+        {
+          "id": "C106-02",
+          "course_id": "C106",
+          "meetings": [
+            {
+              "days": "TTh",
+              "start": "16:00",
+              "end": "17:30"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C107",
+      "name": "Dynamics",
+      "credits": 3,
+      "prereqs": [
+        "C106"
+      ],
+      "description": "Motion of particles and rigid bodies, work-energy and impulse-momentum methods.",
+      "sections": [
+        {
+          "id": "C107-01",
+          "course_id": "C107",
+          "meetings": [
+            {
+              "days": "TTh",
+              "start": "13:00",
+              "end": "14:30"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C108",
+      "name": "Introduction to Programming",
+      "credits": 3,
+      "prereqs": [],
+      "description": "Programming fundamentals in Python: variables, control flow, functions, and data structures.",
+      "sections": [
+        {
+          "id": "C108-01",
+          "course_id": "C108",
+          "meetings": [
+            {
+              "days": "MWF",
+              "start": "13:00",
+              "end": "14:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C109",
+      "name": "Engineering Design",
+      "credits": 3,
+      "prereqs": [
+        "C108"
+      ],
+      "description": "Team-based engineering design process, prototyping, and project documentation.",
+      "sections": [
+        {
+          "id": "C109-01",
+          "course_id": "C109",
+          "meetings": [
+            {
+              "days": "TTh",
+              "start": "14:30",
+              "end": "16:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C110",
+      "name": "Technical Communication",
+      "credits": 3,
+      "prereqs": [],
+      "description": "Writing and presenting technical reports, proposals, and documentation.",
+      "sections": [
+        {
+          "id": "C110-01",
+          "course_id": "C110",
+          "meetings": [
+            {
+              "days": "MWF",
+              "start": "14:00",
+              "end": "15:00"
+            }
+          ]
+        },
+        {
+          "id": "C110-02",
+          "course_id": "C110",
+          "meetings": [
+            {
+              "days": "TTh",
+              "start": "16:00",
+              "end": "17:30"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

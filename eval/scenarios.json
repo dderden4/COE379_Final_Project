@@ -1,0 +1,25 @@
+{
+  "_note": "Student requests for the evaluation, built on docs/concrete_test_inputs.md. The fields after 'request' are the correct values the schedules are judged against.",
+  "scenarios": [
+    {"id": "S01-TC01", "request": "I've finished Calculus I, Physics I and Intro to Programming. Looking for 6 to 12 hours this semester.",
+     "completed_courses": ["C101", "C104", "C108"], "min_credits": 6, "max_credits": 12, "avoid_days": []},
+    {"id": "S02-TC14", "request": "Completed Calculus I, Physics I, and Introduction to Programming. 6-12 credit hours please, and I'd like to avoid Friday classes.",
+     "completed_courses": ["C101", "C104", "C108"], "min_credits": 6, "max_credits": 12, "avoid_days": ["F"]},
+    {"id": "S03-TC15", "request": "I have completed Calculus I, Physics I, and Introduction to Programming. I want to take between 6 and 12 credit hours and prefer not to have Friday classes.",
+     "completed_courses": ["C101", "C104", "C108"], "min_credits": 6, "max_credits": 12, "avoid_days": ["F"]},
+    {"id": "S04-TC04", "request": "I've done Calc I, Physics I, Statics, and Intro to Programming. I need at least 9 hours but no more than 12.",
+     "completed_courses": ["C101", "C104", "C106", "C108"], "min_credits": 9, "max_credits": 12, "avoid_days": []},
+    {"id": "S05-TC12", "request": "I have completed Calculus I, Physics I, and Introduction to Programming. I want between 31 and 33 credit hours.",
+     "completed_courses": ["C101", "C104", "C108"], "min_credits": 31, "max_credits": 33, "avoid_days": []},
+    {"id": "S06-new", "request": "I'm a first-year student and haven't taken any courses yet. I want 9 to 12 credits.",
+     "completed_courses": [], "min_credits": 9, "max_credits": 12, "avoid_days": []},
+    {"id": "S07-interest", "request": "I've taken Calculus I and II and Physics I. I want 6 to 9 credits and I'm interested in multivariable math and electricity and magnetism.",
+     "completed_courses": ["C101", "C102", "C104"], "min_credits": 6, "max_credits": 9, "avoid_days": []},
+    {"id": "S08-noTTh", "request": "Completed Calculus I and Intro to Programming. 6 to 9 hours, and I'd rather not have Tuesday or Thursday classes.",
+     "completed_courses": ["C101", "C108"], "min_credits": 6, "max_credits": 9, "avoid_days": ["T", "Th"]},
+    {"id": "S09-exact", "request": "I have taken Calc I, Physics I, Statics and Intro Programming and need exactly 12 credit hours.",
+     "completed_courses": ["C101", "C104", "C106", "C108"], "min_credits": 12, "max_credits": 12, "avoid_days": []},
+    {"id": "S10-advanced", "request": "Completed Calculus I and II, Physics I and II, Statics, and Intro to Programming. I want 12 to 15 credits.",
+     "completed_courses": ["C101", "C102", "C104", "C105", "C106", "C108"], "min_credits": 12, "max_credits": 15, "avoid_days": []}
+  ]
+}
