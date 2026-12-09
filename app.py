@@ -33,7 +33,7 @@ with st.sidebar:
 st.title("🎓 AI College Course Planner")
 # A starting request that makes sense for the chosen catalog (the student can edit it).
 EXAMPLES = {
-    "UT ECE Spring 2027 (Nick's scraper)": "I've completed ECE 302, ECE 306, ECE 312 and M 325K. I want 6 to 8 "
+    "UT ECE Spring 2027 (Nick's scraper)": "I've completed ECE 302, ECE 306, ECE 312 and M 325K. I want 10 to 16 "
                                            "credit hours and I'm interested in algorithms.",
     "Nick's generated sample (20 courses)": "I've completed Introduction to Computing and Differential and "
                                             "Integral Calculus. I want 6 to 10 credit hours.",
