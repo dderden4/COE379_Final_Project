@@ -63,18 +63,43 @@ potential improvements to the application.
 
 ## Evaluation Results
 
-Results will be recorded following system implementation
-and integration.
+Results from `uv run python eval/run_eval.py --n 3 --verifier lean` (run `20261206_1805`). The
+setup was 10 student scenarios (`eval/scenarios.json`, built from the concrete test inputs) ×
+3 runs each with different random seeds, so 30 requests per configuration, using `qwen3:8b`
+through Ollama at temperature 0.3. The **AI + Formal Methods** column uses Victoria's Lean
+verifier in the revision loop, with at most 3 attempts. Every schedule in both columns was
+re-checked against the scenario's correct values by the Python reference checker, so a mistake
+in reading the request cannot make an invalid schedule count as valid.
 
 | Metric | LLM-Only Baseline | AI + Formal Methods |
 |---|---|---|
-| Schedule Validity Rate | TBD | TBD |
-| Hallucination Rate | TBD | TBD |
-| Preference Satisfaction | TBD | TBD |
-| Revision Success Rate | N/A | TBD |
-| Schedule Generation Success Rate | TBD | TBD |
-| Average Generation Attempts | TBD | TBD |
-| Invalid Output Rate | TBD | TBD |
+| Schedule Validity Rate | 50.0% (15/30) | 100.0% (22/22) |
+| Hallucination Rate | 0.0% (0/30) | 0.0% (0/22) |
+| Preference Satisfaction | 33.3% (3/9) | 0.0% (0/7) |
+| Revision Success Rate | N/A | 71.4% (20/28) |
+| Schedule Generation Success Rate | 50.0% (15/30) | 73.3% (22/30) |
+| Average Generation Attempts | 1.00 | 2.23 |
+| Invalid Output Rate | 50.0% (15/30) | 0.0% (0/30) |
+
+How to read the table:
+
+- **Schedule Validity Rate** and **Hallucination Rate** count the schedules actually shown to the
+  student. For AI + FM that means only verified schedules (22). The 8 requests with no verified
+  schedule after 3 attempts show nothing and instead tell the student that no valid schedule was
+  found.
+- **Counted per attempt** (every draft, including rejected ones), AI + FM validity is 32.8%
+  (22/67), and its first drafts were valid in only 2 of 30 runs, against 15 of 30 for the
+  baseline. The improvement comes from verification and revision, not from better first drafts.
+- **Preference Satisfaction** counts only the "avoid these days" preference, in the 3 scenarios
+  that have one. Revisions that fix mandatory violations often move a class onto an avoided day,
+  which is why AI + FM scores lower here.
+- **The 3 runs of the impossible request** (31–33 credits) correctly end with no schedule.
+  These are counted as generation failures.
+- **Parse accuracy** (completed courses and credit range read correctly from the request) was
+  90% (27/30) in both configurations.
+- Every schedule the Lean verifier accepted also passed the Python reference checker.
+- Full per-run data: `results/eval_20261206_1805.json`. All metrics and their formulas:
+  `results/eval_summary.md`.
 
 ## Expected Outcomes
 
