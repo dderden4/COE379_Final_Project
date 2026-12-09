@@ -94,3 +94,28 @@ def test_tc12_impossible_request_literal():
     assert len(result.attempts) == 3
     assert all("min_credits" in {v.kind for v in a.verification.violations} for a in result.attempts)
     assert result.message == "No valid schedule found after 3 attempts."
+
+
+def test_rejection_fed_back_as_tool_result():
+    # Regression: feedback used to echo the attempt as plain text "submit_schedule({...})",
+    # and the model learned to copy that text instead of making a real tool call.
+    result, fake = run([tool(["C103-01", "C105-01"]), tool(["C102-01", "C105-01"])])
+    second = fake.calls[2]
+    call_msg, tool_msg = second[-2], second[-1]
+    assert call_msg["role"] == "assistant"
+    assert call_msg["tool_calls"][0]["id"] == "call_1"
+    assert call_msg["tool_calls"][0]["function"]["name"] == "submit_schedule"
+    assert '"C103-01"' in call_msg["tool_calls"][0]["function"]["arguments"]
+    assert tool_msg["role"] == "tool"
+    assert tool_msg["tool_call_id"] == "call_1"
+    assert "C103 requires C102" in tool_msg["content"]
+    assert not any(str(m.get("content", "")).startswith("submit_schedule(") for m in second)
+    assert result.status == "verified"
+
+
+def test_text_reply_fed_back_as_user_message():
+    result, fake = run([text("I suggest C102 and C105"), tool(["C102-01", "C105-01"])])
+    second = fake.calls[2]
+    assert second[-2] == {"role": "assistant", "content": "I suggest C102 and C105"}
+    assert second[-1]["role"] == "user"
+    assert "must call submit_schedule" in second[-1]["content"]

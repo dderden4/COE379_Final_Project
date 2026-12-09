@@ -11,6 +11,7 @@ from planner import config
 
 
 class ToolCall(BaseModel):
+    id: str = ""     # the call's ID, so the result can be sent back as a "tool" message
     name: str
     arguments: str   # a JSON string, exactly as the model produced it (may be malformed)
 
@@ -44,7 +45,7 @@ class LLM:
         call = None
         if msg.tool_calls:
             fn = msg.tool_calls[0].function   # we only ever offer one tool, so use the first call
-            call = ToolCall(name=fn.name, arguments=fn.arguments or "")
+            call = ToolCall(id=msg.tool_calls[0].id or "", name=fn.name, arguments=fn.arguments or "")
         return ChatReply(content=msg.content or "", tool_call=call)
 
     def embed(self, texts: list[str]) -> list[list[float]]:

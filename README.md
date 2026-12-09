@@ -41,8 +41,16 @@ Settings live in `planner/config.py`, and each can be overridden with a `PLANNER
 (e.g. `PLANNER_CHAT_MODEL=qwen3:14b`). The app uses the Lean verifier by default; set
 `PLANNER_VERIFIER=python` to use the Python reference checker instead.
 
-The app loads the 10-course practice catalog (`data/synthetic_catalog.json`) by default. To use a
-catalog in the scraper format (`docs/catalog_format.md`), point `PLANNER_CATALOG` at it, e.g.
+The app's sidebar has a **catalog picker**:
+- **Practice catalog (10 courses):** `data/synthetic_catalog.json`, the default. All tests and the
+  evaluation use it.
+- **UT ECE Spring 2027 (Nick's scraper):** `parser/data/ut_catalog_spring2027.json`. These are real
+  UT ECE course offerings parsed from the department PDF by `parser/build_catalog.py`: 67 courses,
+  of which 54 are usable (13 have prerequisites the parser couldn't read), with 129 sections.
+- **Nick's generated sample (20 courses).**
+
+The catalog format is in `docs/catalog_format.md`. Outside the app, point `PLANNER_CATALOG` at a
+file, e.g.
 `PLANNER_CATALOG=data/nick_sample_catalog.json uv run streamlit run app.py`.
 `data/nick_sample_catalog.json` is Nick's generated sample data (20 ECE/M courses, not real UT
 listings), copied from his `nick-work` branch.
@@ -63,6 +71,7 @@ planner/
 data/synthetic_catalog.json   practice catalog from docs/concrete_test_inputs.md (the default)
 data/nick_sample_catalog.json Nick's generated sample in the scraper format
 formal_methods/   Victoria's Lean verifier (specification, proofs, executable)
+parser/       Nick's scraper: UT course PDF → data/ut_catalog_spring2027.json
 app.py        Streamlit UI
 eval/         evaluation scenarios and script
 results/      evaluation output

@@ -1,0 +1,2202 @@
+{
+  "meta": {
+    "model": "qwen3:8b",
+    "embed_model": "nomic-embed-text",
+    "loop_verifier": "Lean verifier (formally proved checker)",
+    "judge": "Python reference checker",
+    "temperature": 0.3,
+    "runs_per_scenario": 3,
+    "scenarios": 10
+  },
+  "runs": [
+    {
+      "scenario": "S01-TC01",
+      "system": "baseline",
+      "seed": 0,
+      "status": "no_schedule",
+      "parse_correct": true,
+      "attempts": [
+        {
+          "ids": [
+            "C102-01",
+            "C105-01",
+            "C106-01",
+            "C110-01"
+          ],
+          "valid": false,
+          "hallucinated": false,
+          "pref_ok": null
+        }
+      ],
+      "presented": {
+        "ids": [
+          "C102-01",
+          "C105-01",
+          "C106-01",
+          "C110-01"
+        ],
+        "valid": false,
+        "hallucinated": false,
+        "pref_ok": null
+      }
+    },
+    {
+      "scenario": "S01-TC01",
+      "system": "full",
+      "seed": 0,
+      "status": "verified",
+      "parse_correct": true,
+      "attempts": [
+        {
+          "ids": [
+            "C102-01",
+            "C105-01",
+            "C106-01",
+            "C110-01"
+          ],
+          "valid": false,
+          "hallucinated": false,
+          "pref_ok": null
+        },
+        {
+          "ids": [
+            "C102-01",
+            "C105-01",
+            "C110-01"
+          ],
+          "valid": true,
+          "hallucinated": false,
+          "pref_ok": null
+        }
+      ],
+      "presented": {
+        "ids": [
+          "C102-01",
+          "C105-01",
+          "C110-01"
+        ],
+        "valid": true,
+        "hallucinated": false,
+        "pref_ok": null
+      }
+    },
+    {
+      "scenario": "S02-TC14",
+      "system": "baseline",
+      "seed": 0,
+      "status": "no_schedule",
+      "parse_correct": true,
+      "attempts": [
+        {
+          "ids": [
+            "C102-01",
+            "C105-01",
+            "C107-01",
+            "C110-01"
+          ],
+          "valid": false,
+          "hallucinated": false,
+          "pref_ok": false
+        }
+      ],
+      "presented": {
+        "ids": [
+          "C102-01",
+          "C105-01",
+          "C107-01",
+          "C110-01"
+        ],
+        "valid": false,
+        "hallucinated": false,
+        "pref_ok": false
+      }
+    },
+    {
+      "scenario": "S02-TC14",
+      "system": "full",
+      "seed": 0,
+      "status": "verified",
+      "parse_correct": true,
+      "attempts": [
+        {
+          "ids": [
+            "C102-01",
+            "C106-01",
+            "C105-01",
+            "C109-01"
+          ],
+          "valid": false,
+          "hallucinated": false,
+          "pref_ok": false
+        },
+        {
+          "ids": [
+            "C102-01",
+            "C105-01",
+            "C109-01"
+          ],
+          "valid": true,
+          "hallucinated": false,
+          "pref_ok": false
+        }
+      ],
+      "presented": {
+        "ids": [
+          "C102-01",
+          "C105-01",
+          "C109-01"
+        ],
+        "valid": true,
+        "hallucinated": false,
+        "pref_ok": false
+      }
+    },
+    {
+      "scenario": "S03-TC15",
+      "system": "baseline",
+      "seed": 0,
+      "status": "no_schedule",
+      "parse_correct": true,
+      "attempts": [
+        {
+          "ids": [
+            "C102-01",
+            "C105-01",
+            "C106-02",
+            "C109-01",
+            "C110-01"
+          ],
+          "valid": false,
+          "hallucinated": false,
+          "pref_ok": false
+        }
+      ],
+      "presented": {
+        "ids": [
+          "C102-01",
+          "C105-01",
+          "C106-02",
+          "C109-01",
+          "C110-01"
+        ],
+        "valid": false,
+        "hallucinated": false,
+        "pref_ok": false
+      }
+    },
+    {
+      "scenario": "S03-TC15",
+      "system": "full",
+      "seed": 0,
+      "status": "verified",
+      "parse_correct": true,
+      "attempts": [
+        {
+          "ids": [
+            "C102-01",
+            "C105-01",
+            "C106-01",
+            "C109-01"
+          ],
+          "valid": false,
+          "hallucinated": false,
+          "pref_ok": false
+        },
+        {
+          "ids": [
+            "C102-01",
+            "C105-01",
+            "C109-01"
+          ],
+          "valid": true,
+          "hallucinated": false,
+          "pref_ok": false
+        }
+      ],
+      "presented": {
+        "ids": [
+          "C102-01",
+          "C105-01",
+          "C109-01"
+        ],
+        "valid": true,
+        "hallucinated": false,
+        "pref_ok": false
+      }
+    },
+    {
+      "scenario": "S04-TC04",
+      "system": "baseline",
+      "seed": 0,
+      "status": "no_schedule",
+      "parse_correct": true,
+      "attempts": [
+        {
+          "ids": [
+            "C102-01",
+            "C105-01",
+            "C107-01",
+            "C110-01"
+          ],
+          "valid": true,
+          "hallucinated": false,
+          "pref_ok": null
+        }
+      ],
+      "presented": {
+        "ids": [
+          "C102-01",
+          "C105-01",
+          "C107-01",
+          "C110-01"
+        ],
+        "valid": true,
+        "hallucinated": false,
+        "pref_ok": null
+      }
+    },
+    {
+      "scenario": "S04-TC04",
+      "system": "full",
+      "seed": 0,
+      "status": "no_schedule",
+      "parse_correct": true,
+      "attempts": [
+        {
+          "ids": [
+            "C102-01",
+            "C103-01",
+            "C105-01",
+            "C109-01"
+          ],
+          "valid": false,
+          "hallucinated": false,
+          "pref_ok": null
+        },
+        {
+          "ids": [
+            "C102-01",
+            "C103-01",
+            "C105-01",
+            "C109-01"
+          ],
+          "valid": false,
+          "hallucinated": false,
+          "pref_ok": null
+        },
+        {
+          "ids": [
+            "C102-01",
+            "C103-01",
+            "C105-01",
+            "C109-01"
+          ],
+          "valid": false,
+          "hallucinated": false,
+          "pref_ok": null
+        }
+      ],
+      "presented": null
+    },
+    {
+      "scenario": "S05-TC12",
+      "system": "baseline",
+      "seed": 0,
+      "status": "no_schedule",
+      "parse_correct": true,
+      "attempts": [
+        {
+          "ids": [
+            "C102-01",
+            "C105-01",
+            "C106-02",
+            "C107-01",
+            "C109-01",
+            "C110-01"
+          ],
+          "valid": false,
+          "hallucinated": false,
+          "pref_ok": null
+        }
+      ],
+      "presented": {
+        "ids": [
+          "C102-01",
+          "C105-01",
+          "C106-02",
+          "C107-01",
+          "C109-01",
+          "C110-01"
+        ],
+        "valid": false,
+        "hallucinated": false,
+        "pref_ok": null
+      }
+    },
+    {
+      "scenario": "S05-TC12",
+      "system": "full",
+      "seed": 0,
+      "status": "no_schedule",
+      "parse_correct": true,
+      "attempts": [
+        {
+          "ids": [
+            "C102-01",
+            "C106-01",
+            "C105-01",
+            "C107-01",
+            "C109-01",
+            "C110-01"
+          ],
+          "valid": false,
+          "hallucinated": false,
+          "pref_ok": null
+        },
+        {
+          "ids": [
+            "C102-01",
+            "C106-01",
+            "C105-01",
+            "C109-01",
+            "C110-01"
+          ],
+          "valid": false,
+          "hallucinated": false,
+          "pref_ok": null
+        },
+        {
+          "ids": [
+            "C102-01",
+            "C106-01",
+            "C105-01",
+            "C109-01",
+            "C110-01",
+            "C103-01"
+          ],
+          "valid": false,
+          "hallucinated": false,
+          "pref_ok": null
+        }
+      ],
+      "presented": null
+    },
+    {
+      "scenario": "S06-new",
+      "system": "baseline",
+      "seed": 0,
+      "status": "no_schedule",
+      "parse_correct": true,
+      "attempts": [
+        {
+          "ids": [
+            "C101-01",
+            "C104-01",
+            "C108-01",
+            "C110-01"
+          ],
+          "valid": true,
+          "hallucinated": false,
+          "pref_ok": null
+        }
+      ],
+      "presented": {
+        "ids": [
+          "C101-01",
+          "C104-01",
+          "C108-01",
+          "C110-01"
+        ],
+        "valid": true,
+        "hallucinated": false,
+        "pref_ok": null
+      }
+    },
+    {
+      "scenario": "S06-new",
+      "system": "full",
+      "seed": 0,
+      "status": "no_schedule",
+      "parse_correct": true,
+      "attempts": [
+        {
+          "ids": [
+            "C101-01",
+            "C104-01",
+            "C102-01",
+            "C103-01"
+          ],
+          "valid": false,
+          "hallucinated": false,
+          "pref_ok": null
+        },
+        {
+          "ids": [
+            "C101-01",
+            "C104-01",
+            "C102-01",
+            "C103-01"
+          ],
+          "valid": false,
+          "hallucinated": false,
+          "pref_ok": null
+        },
+        {
+          "ids": [
+            "C101-01",
+            "C102-01",
+            "C103-01",
+            "C104-01"
+          ],
+          "valid": false,
+          "hallucinated": false,
+          "pref_ok": null
+        }
+      ],
+      "presented": null
+    },
+    {
+      "scenario": "S07-interest",
+      "system": "baseline",
+      "seed": 0,
+      "status": "no_schedule",
+      "parse_correct": false,
+      "attempts": [
+        {
+          "ids": [
+            "C103-01",
+            "C105-01"
+          ],
+          "valid": true,
+          "hallucinated": false,
+          "pref_ok": null
+        }
+      ],
+      "presented": {
+        "ids": [
+          "C103-01",
+          "C105-01"
+        ],
+        "valid": true,
+        "hallucinated": false,
+        "pref_ok": null
+      }
+    },
+    {
+      "scenario": "S07-interest",
+      "system": "full",
+      "seed": 0,
+      "status": "verified",
+      "parse_correct": false,
+      "attempts": [
+        {
+          "ids": [
+            "C103-01",
+            "C104-01",
+            "C106-01"
+          ],
+          "valid": true,
+          "hallucinated": false,
+          "pref_ok": null
+        }
+      ],
+      "presented": {
+        "ids": [
+          "C103-01",
+          "C104-01",
+          "C106-01"
+        ],
+        "valid": true,
+        "hallucinated": false,
+        "pref_ok": null
+      }
+    },
+    {
+      "scenario": "S08-noTTh",
+      "system": "baseline",
+      "seed": 0,
+      "status": "no_schedule",
+      "parse_correct": true,
+      "attempts": [
+        {
+          "ids": [
+            "C102-01",
+            "C106-01",
+            "C110-01"
+          ],
+          "valid": false,
+          "hallucinated": false,
+          "pref_ok": true
+        }
+      ],
+      "presented": {
+        "ids": [
+          "C102-01",
+          "C106-01",
+          "C110-01"
+        ],
+        "valid": false,
+        "hallucinated": false,
+        "pref_ok": true
+      }
+    },
+    {
+      "scenario": "S08-noTTh",
+      "system": "full",
+      "seed": 0,
+      "status": "verified",
+      "parse_correct": true,
+      "attempts": [
+        {
+          "ids": [
+            "C102-01",
+            "C106-01",
+            "C110-01"
+          ],
+          "valid": false,
+          "hallucinated": false,
+          "pref_ok": true
+        },
+        {
+          "ids": [
+            "C102-01",
+            "C106-01",
+            "C110-01"
+          ],
+          "valid": false,
+          "hallucinated": false,
+          "pref_ok": true
+        },
+        {
+          "ids": [
+            "C102-01",
+            "C106-02",
+            "C110-01"
+          ],
+          "valid": true,
+          "hallucinated": false,
+          "pref_ok": false
+        }
+      ],
+      "presented": {
+        "ids": [
+          "C102-01",
+          "C106-02",
+          "C110-01"
+        ],
+        "valid": true,
+        "hallucinated": false,
+        "pref_ok": false
+      }
+    },
+    {
+      "scenario": "S09-exact",
+      "system": "baseline",
+      "seed": 0,
+      "status": "no_schedule",
+      "parse_correct": true,
+      "attempts": [
+        {
+          "ids": [
+            "C102-01",
+            "C105-01",
+            "C107-01",
+            "C109-01"
+          ],
+          "valid": true,
+          "hallucinated": false,
+          "pref_ok": null
+        }
+      ],
+      "presented": {
+        "ids": [
+          "C102-01",
+          "C105-01",
+          "C107-01",
+          "C109-01"
+        ],
+        "valid": true,
+        "hallucinated": false,
+        "pref_ok": null
+      }
+    },
+    {
+      "scenario": "S09-exact",
+      "system": "full",
+      "seed": 0,
+      "status": "verified",
+      "parse_correct": true,
+      "attempts": [
+        {
+          "ids": [
+            "C102-01",
+            "C103-01",
+            "C105-01",
+            "C107-01",
+            "C109-01"
+          ],
+          "valid": false,
+          "hallucinated": false,
+          "pref_ok": null
+        },
+        {
+          "ids": [
+            "C102-01",
+            "C105-01",
+            "C107-01",
+            "C110-01"
+          ],
+          "valid": true,
+          "hallucinated": false,
+          "pref_ok": null
+        }
+      ],
+      "presented": {
+        "ids": [
+          "C102-01",
+          "C105-01",
+          "C107-01",
+          "C110-01"
+        ],
+        "valid": true,
+        "hallucinated": false,
+        "pref_ok": null
+      }
+    },
+    {
+      "scenario": "S10-advanced",
+      "system": "baseline",
+      "seed": 0,
+      "status": "no_schedule",
+      "parse_correct": true,
+      "attempts": [
+        {
+          "ids": [
+            "C103-01",
+            "C107-01",
+            "C109-01",
+            "C110-01"
+          ],
+          "valid": true,
+          "hallucinated": false,
+          "pref_ok": null
+        }
+      ],
+      "presented": {
+        "ids": [
+          "C103-01",
+          "C107-01",
+          "C109-01",
+          "C110-01"
+        ],
+        "valid": true,
+        "hallucinated": false,
+        "pref_ok": null
+      }
+    },
+    {
+      "scenario": "S10-advanced",
+      "system": "full",
+      "seed": 0,
+      "status": "verified",
+      "parse_correct": true,
+      "attempts": [
+        {
+          "ids": [
+            "C103-01",
+            "C107-01",
+            "C110-01"
+          ],
+          "valid": false,
+          "hallucinated": false,
+          "pref_ok": null
+        },
+        {
+          "ids": [
+            "C103-01",
+            "C107-01",
+            "C110-01",
+            "C109-01"
+          ],
+          "valid": true,
+          "hallucinated": false,
+          "pref_ok": null
+        }
+      ],
+      "presented": {
+        "ids": [
+          "C103-01",
+          "C107-01",
+          "C110-01",
+          "C109-01"
+        ],
+        "valid": true,
+        "hallucinated": false,
+        "pref_ok": null
+      }
+    },
+    {
+      "scenario": "S01-TC01",
+      "system": "baseline",
+      "seed": 1,
+      "status": "no_schedule",
+      "parse_correct": true,
+      "attempts": [
+        {
+          "ids": [
+            "C102-01",
+            "C105-01",
+            "C106-02",
+            "C109-01",
+            "C110-01"
+          ],
+          "valid": false,
+          "hallucinated": false,
+          "pref_ok": null
+        }
+      ],
+      "presented": {
+        "ids": [
+          "C102-01",
+          "C105-01",
+          "C106-02",
+          "C109-01",
+          "C110-01"
+        ],
+        "valid": false,
+        "hallucinated": false,
+        "pref_ok": null
+      }
+    },
+    {
+      "scenario": "S01-TC01",
+      "system": "full",
+      "seed": 1,
+      "status": "verified",
+      "parse_correct": true,
+      "attempts": [
+        {
+          "ids": [
+            "C102-01",
+            "C105-01",
+            "C106-01",
+            "C110-01"
+          ],
+          "valid": false,
+          "hallucinated": false,
+          "pref_ok": null
+        },
+        {
+          "ids": [
+            "C102-01",
+            "C105-01",
+            "C110-01"
+          ],
+          "valid": true,
+          "hallucinated": false,
+          "pref_ok": null
+        }
+      ],
+      "presented": {
+        "ids": [
+          "C102-01",
+          "C105-01",
+          "C110-01"
+        ],
+        "valid": true,
+        "hallucinated": false,
+        "pref_ok": null
+      }
+    },
+    {
+      "scenario": "S02-TC14",
+      "system": "baseline",
+      "seed": 1,
+      "status": "no_schedule",
+      "parse_correct": true,
+      "attempts": [
+        {
+          "ids": [
+            "C102-01",
+            "C105-01",
+            "C107-01",
+            "C110-01"
+          ],
+          "valid": false,
+          "hallucinated": false,
+          "pref_ok": false
+        }
+      ],
+      "presented": {
+        "ids": [
+          "C102-01",
+          "C105-01",
+          "C107-01",
+          "C110-01"
+        ],
+        "valid": false,
+        "hallucinated": false,
+        "pref_ok": false
+      }
+    },
+    {
+      "scenario": "S02-TC14",
+      "system": "full",
+      "seed": 1,
+      "status": "verified",
+      "parse_correct": true,
+      "attempts": [
+        {
+          "ids": [
+            "C102-01",
+            "C105-01",
+            "C106-01",
+            "C110-01"
+          ],
+          "valid": false,
+          "hallucinated": false,
+          "pref_ok": false
+        },
+        {
+          "ids": [
+            "C102-01",
+            "C105-01",
+            "C106-02",
+            "C110-01"
+          ],
+          "valid": true,
+          "hallucinated": false,
+          "pref_ok": false
+        }
+      ],
+      "presented": {
+        "ids": [
+          "C102-01",
+          "C105-01",
+          "C106-02",
+          "C110-01"
+        ],
+        "valid": true,
+        "hallucinated": false,
+        "pref_ok": false
+      }
+    },
+    {
+      "scenario": "S03-TC15",
+      "system": "baseline",
+      "seed": 1,
+      "status": "no_schedule",
+      "parse_correct": true,
+      "attempts": [
+        {
+          "ids": [
+            "C102-01",
+            "C105-01",
+            "C106-02",
+            "C109-01",
+            "C110-01"
+          ],
+          "valid": false,
+          "hallucinated": false,
+          "pref_ok": false
+        }
+      ],
+      "presented": {
+        "ids": [
+          "C102-01",
+          "C105-01",
+          "C106-02",
+          "C109-01",
+          "C110-01"
+        ],
+        "valid": false,
+        "hallucinated": false,
+        "pref_ok": false
+      }
+    },
+    {
+      "scenario": "S03-TC15",
+      "system": "full",
+      "seed": 1,
+      "status": "verified",
+      "parse_correct": true,
+      "attempts": [
+        {
+          "ids": [
+            "C102-01",
+            "C105-01",
+            "C106-01",
+            "C109-01"
+          ],
+          "valid": false,
+          "hallucinated": false,
+          "pref_ok": false
+        },
+        {
+          "ids": [
+            "C102-01",
+            "C105-01",
+            "C109-01"
+          ],
+          "valid": true,
+          "hallucinated": false,
+          "pref_ok": false
+        }
+      ],
+      "presented": {
+        "ids": [
+          "C102-01",
+          "C105-01",
+          "C109-01"
+        ],
+        "valid": true,
+        "hallucinated": false,
+        "pref_ok": false
+      }
+    },
+    {
+      "scenario": "S04-TC04",
+      "system": "baseline",
+      "seed": 1,
+      "status": "no_schedule",
+      "parse_correct": true,
+      "attempts": [
+        {
+          "ids": [
+            "C102-01",
+            "C105-01",
+            "C107-01",
+            "C110-01"
+          ],
+          "valid": true,
+          "hallucinated": false,
+          "pref_ok": null
+        }
+      ],
+      "presented": {
+        "ids": [
+          "C102-01",
+          "C105-01",
+          "C107-01",
+          "C110-01"
+        ],
+        "valid": true,
+        "hallucinated": false,
+        "pref_ok": null
+      }
+    },
+    {
+      "scenario": "S04-TC04",
+      "system": "full",
+      "seed": 1,
+      "status": "no_schedule",
+      "parse_correct": true,
+      "attempts": [
+        {
+          "ids": [
+            "C102-01",
+            "C103-01",
+            "C105-01",
+            "C107-01"
+          ],
+          "valid": false,
+          "hallucinated": false,
+          "pref_ok": null
+        },
+        {
+          "ids": [
+            "C102-01",
+            "C103-01",
+            "C105-01",
+            "C109-01"
+          ],
+          "valid": false,
+          "hallucinated": false,
+          "pref_ok": null
+        },
+        {
+          "ids": [
+            "C102-01",
+            "C103-01",
+            "C105-01",
+            "C110-01"
+          ],
+          "valid": false,
+          "hallucinated": false,
+          "pref_ok": null
+        }
+      ],
+      "presented": null
+    },
+    {
+      "scenario": "S05-TC12",
+      "system": "baseline",
+      "seed": 1,
+      "status": "no_schedule",
+      "parse_correct": true,
+      "attempts": [
+        {
+          "ids": [
+            "C102-01",
+            "C105-01",
+            "C106-02",
+            "C107-01",
+            "C109-01",
+            "C110-01"
+          ],
+          "valid": false,
+          "hallucinated": false,
+          "pref_ok": null
+        }
+      ],
+      "presented": {
+        "ids": [
+          "C102-01",
+          "C105-01",
+          "C106-02",
+          "C107-01",
+          "C109-01",
+          "C110-01"
+        ],
+        "valid": false,
+        "hallucinated": false,
+        "pref_ok": null
+      }
+    },
+    {
+      "scenario": "S05-TC12",
+      "system": "full",
+      "seed": 1,
+      "status": "no_schedule",
+      "parse_correct": true,
+      "attempts": [
+        {
+          "ids": [
+            "C102-01",
+            "C106-01",
+            "C105-01",
+            "C107-01",
+            "C109-01",
+            "C110-01"
+          ],
+          "valid": false,
+          "hallucinated": false,
+          "pref_ok": null
+        },
+        {
+          "ids": [
+            "C102-01",
+            "C106-01",
+            "C105-01",
+            "C107-01",
+            "C109-01",
+            "C110-01",
+            "C103-01"
+          ],
+          "valid": false,
+          "hallucinated": false,
+          "pref_ok": null
+        },
+        {
+          "ids": [
+            "C106-01",
+            "C102-01",
+            "C103-01",
+            "C105-01",
+            "C107-01",
+            "C109-01",
+            "C110-01"
+          ],
+          "valid": false,
+          "hallucinated": false,
+          "pref_ok": null
+        }
+      ],
+      "presented": null
+    },
+    {
+      "scenario": "S06-new",
+      "system": "baseline",
+      "seed": 1,
+      "status": "no_schedule",
+      "parse_correct": true,
+      "attempts": [
+        {
+          "ids": [
+            "C101-01",
+            "C104-01",
+            "C108-01",
+            "C110-01"
+          ],
+          "valid": true,
+          "hallucinated": false,
+          "pref_ok": null
+        }
+      ],
+      "presented": {
+        "ids": [
+          "C101-01",
+          "C104-01",
+          "C108-01",
+          "C110-01"
+        ],
+        "valid": true,
+        "hallucinated": false,
+        "pref_ok": null
+      }
+    },
+    {
+      "scenario": "S06-new",
+      "system": "full",
+      "seed": 1,
+      "status": "no_schedule",
+      "parse_correct": true,
+      "attempts": [
+        {
+          "ids": [
+            "C101-01",
+            "C104-01",
+            "C102-01",
+            "C103-01"
+          ],
+          "valid": false,
+          "hallucinated": false,
+          "pref_ok": null
+        },
+        {
+          "ids": [
+            "C101-01",
+            "C104-01",
+            "C102-01",
+            "C103-01"
+          ],
+          "valid": false,
+          "hallucinated": false,
+          "pref_ok": null
+        },
+        {
+          "ids": [
+            "C101-01",
+            "C102-01",
+            "C103-01",
+            "C104-01",
+            "C105-01"
+          ],
+          "valid": false,
+          "hallucinated": false,
+          "pref_ok": null
+        }
+      ],
+      "presented": null
+    },
+    {
+      "scenario": "S07-interest",
+      "system": "baseline",
+      "seed": 1,
+      "status": "no_schedule",
+      "parse_correct": false,
+      "attempts": [
+        {
+          "ids": [
+            "C103-01",
+            "C105-01"
+          ],
+          "valid": true,
+          "hallucinated": false,
+          "pref_ok": null
+        }
+      ],
+      "presented": {
+        "ids": [
+          "C103-01",
+          "C105-01"
+        ],
+        "valid": true,
+        "hallucinated": false,
+        "pref_ok": null
+      }
+    },
+    {
+      "scenario": "S07-interest",
+      "system": "full",
+      "seed": 1,
+      "status": "verified",
+      "parse_correct": false,
+      "attempts": [
+        {
+          "ids": [
+            "C103-01",
+            "C104-01",
+            "C106-01"
+          ],
+          "valid": true,
+          "hallucinated": false,
+          "pref_ok": null
+        }
+      ],
+      "presented": {
+        "ids": [
+          "C103-01",
+          "C104-01",
+          "C106-01"
+        ],
+        "valid": true,
+        "hallucinated": false,
+        "pref_ok": null
+      }
+    },
+    {
+      "scenario": "S08-noTTh",
+      "system": "baseline",
+      "seed": 1,
+      "status": "no_schedule",
+      "parse_correct": true,
+      "attempts": [
+        {
+          "ids": [
+            "C102-01",
+            "C106-01",
+            "C110-01"
+          ],
+          "valid": false,
+          "hallucinated": false,
+          "pref_ok": true
+        }
+      ],
+      "presented": {
+        "ids": [
+          "C102-01",
+          "C106-01",
+          "C110-01"
+        ],
+        "valid": false,
+        "hallucinated": false,
+        "pref_ok": true
+      }
+    },
+    {
+      "scenario": "S08-noTTh",
+      "system": "full",
+      "seed": 1,
+      "status": "verified",
+      "parse_correct": true,
+      "attempts": [
+        {
+          "ids": [
+            "C102-01",
+            "C106-01",
+            "C110-01"
+          ],
+          "valid": false,
+          "hallucinated": false,
+          "pref_ok": true
+        },
+        {
+          "ids": [
+            "C102-01",
+            "C106-01",
+            "C110-01"
+          ],
+          "valid": false,
+          "hallucinated": false,
+          "pref_ok": true
+        },
+        {
+          "ids": [
+            "C102-01",
+            "C106-02",
+            "C110-01"
+          ],
+          "valid": true,
+          "hallucinated": false,
+          "pref_ok": false
+        }
+      ],
+      "presented": {
+        "ids": [
+          "C102-01",
+          "C106-02",
+          "C110-01"
+        ],
+        "valid": true,
+        "hallucinated": false,
+        "pref_ok": false
+      }
+    },
+    {
+      "scenario": "S09-exact",
+      "system": "baseline",
+      "seed": 1,
+      "status": "no_schedule",
+      "parse_correct": true,
+      "attempts": [
+        {
+          "ids": [
+            "C102-01",
+            "C105-01",
+            "C107-01",
+            "C109-01"
+          ],
+          "valid": true,
+          "hallucinated": false,
+          "pref_ok": null
+        }
+      ],
+      "presented": {
+        "ids": [
+          "C102-01",
+          "C105-01",
+          "C107-01",
+          "C109-01"
+        ],
+        "valid": true,
+        "hallucinated": false,
+        "pref_ok": null
+      }
+    },
+    {
+      "scenario": "S09-exact",
+      "system": "full",
+      "seed": 1,
+      "status": "verified",
+      "parse_correct": true,
+      "attempts": [
+        {
+          "ids": [
+            "C102-01",
+            "C103-01",
+            "C105-01",
+            "C107-01",
+            "C109-01"
+          ],
+          "valid": false,
+          "hallucinated": false,
+          "pref_ok": null
+        },
+        {
+          "ids": [
+            "C102-01",
+            "C105-01",
+            "C107-01",
+            "C109-01"
+          ],
+          "valid": true,
+          "hallucinated": false,
+          "pref_ok": null
+        }
+      ],
+      "presented": {
+        "ids": [
+          "C102-01",
+          "C105-01",
+          "C107-01",
+          "C109-01"
+        ],
+        "valid": true,
+        "hallucinated": false,
+        "pref_ok": null
+      }
+    },
+    {
+      "scenario": "S10-advanced",
+      "system": "baseline",
+      "seed": 1,
+      "status": "no_schedule",
+      "parse_correct": true,
+      "attempts": [
+        {
+          "ids": [
+            "C103-01",
+            "C107-01",
+            "C109-01",
+            "C110-01"
+          ],
+          "valid": true,
+          "hallucinated": false,
+          "pref_ok": null
+        }
+      ],
+      "presented": {
+        "ids": [
+          "C103-01",
+          "C107-01",
+          "C109-01",
+          "C110-01"
+        ],
+        "valid": true,
+        "hallucinated": false,
+        "pref_ok": null
+      }
+    },
+    {
+      "scenario": "S10-advanced",
+      "system": "full",
+      "seed": 1,
+      "status": "verified",
+      "parse_correct": true,
+      "attempts": [
+        {
+          "ids": [
+            "C103-01",
+            "C107-01",
+            "C110-01"
+          ],
+          "valid": false,
+          "hallucinated": false,
+          "pref_ok": null
+        },
+        {
+          "ids": [
+            "C103-01",
+            "C107-01",
+            "C110-01",
+            "C109-01"
+          ],
+          "valid": true,
+          "hallucinated": false,
+          "pref_ok": null
+        }
+      ],
+      "presented": {
+        "ids": [
+          "C103-01",
+          "C107-01",
+          "C110-01",
+          "C109-01"
+        ],
+        "valid": true,
+        "hallucinated": false,
+        "pref_ok": null
+      }
+    },
+    {
+      "scenario": "S01-TC01",
+      "system": "baseline",
+      "seed": 2,
+      "status": "no_schedule",
+      "parse_correct": true,
+      "attempts": [
+        {
+          "ids": [
+            "C102-01",
+            "C105-01",
+            "C106-01",
+            "C110-01"
+          ],
+          "valid": false,
+          "hallucinated": false,
+          "pref_ok": null
+        }
+      ],
+      "presented": {
+        "ids": [
+          "C102-01",
+          "C105-01",
+          "C106-01",
+          "C110-01"
+        ],
+        "valid": false,
+        "hallucinated": false,
+        "pref_ok": null
+      }
+    },
+    {
+      "scenario": "S01-TC01",
+      "system": "full",
+      "seed": 2,
+      "status": "verified",
+      "parse_correct": true,
+      "attempts": [
+        {
+          "ids": [
+            "C102-01",
+            "C105-01",
+            "C106-01",
+            "C110-01"
+          ],
+          "valid": false,
+          "hallucinated": false,
+          "pref_ok": null
+        },
+        {
+          "ids": [
+            "C102-01",
+            "C105-01",
+            "C106-02",
+            "C110-01"
+          ],
+          "valid": true,
+          "hallucinated": false,
+          "pref_ok": null
+        }
+      ],
+      "presented": {
+        "ids": [
+          "C102-01",
+          "C105-01",
+          "C106-02",
+          "C110-01"
+        ],
+        "valid": true,
+        "hallucinated": false,
+        "pref_ok": null
+      }
+    },
+    {
+      "scenario": "S02-TC14",
+      "system": "baseline",
+      "seed": 2,
+      "status": "no_schedule",
+      "parse_correct": true,
+      "attempts": [
+        {
+          "ids": [
+            "C102-01",
+            "C105-01",
+            "C107-01",
+            "C110-01"
+          ],
+          "valid": false,
+          "hallucinated": false,
+          "pref_ok": false
+        }
+      ],
+      "presented": {
+        "ids": [
+          "C102-01",
+          "C105-01",
+          "C107-01",
+          "C110-01"
+        ],
+        "valid": false,
+        "hallucinated": false,
+        "pref_ok": false
+      }
+    },
+    {
+      "scenario": "S02-TC14",
+      "system": "full",
+      "seed": 2,
+      "status": "verified",
+      "parse_correct": true,
+      "attempts": [
+        {
+          "ids": [
+            "C102-01",
+            "C106-01",
+            "C105-01",
+            "C109-01"
+          ],
+          "valid": false,
+          "hallucinated": false,
+          "pref_ok": false
+        },
+        {
+          "ids": [
+            "C102-01",
+            "C105-01",
+            "C109-01"
+          ],
+          "valid": true,
+          "hallucinated": false,
+          "pref_ok": false
+        }
+      ],
+      "presented": {
+        "ids": [
+          "C102-01",
+          "C105-01",
+          "C109-01"
+        ],
+        "valid": true,
+        "hallucinated": false,
+        "pref_ok": false
+      }
+    },
+    {
+      "scenario": "S03-TC15",
+      "system": "baseline",
+      "seed": 2,
+      "status": "no_schedule",
+      "parse_correct": true,
+      "attempts": [
+        {
+          "ids": [
+            "C102-01",
+            "C105-01",
+            "C106-02",
+            "C109-01",
+            "C110-01"
+          ],
+          "valid": false,
+          "hallucinated": false,
+          "pref_ok": false
+        }
+      ],
+      "presented": {
+        "ids": [
+          "C102-01",
+          "C105-01",
+          "C106-02",
+          "C109-01",
+          "C110-01"
+        ],
+        "valid": false,
+        "hallucinated": false,
+        "pref_ok": false
+      }
+    },
+    {
+      "scenario": "S03-TC15",
+      "system": "full",
+      "seed": 2,
+      "status": "verified",
+      "parse_correct": true,
+      "attempts": [
+        {
+          "ids": [
+            "C102-01",
+            "C105-01",
+            "C106-01",
+            "C109-01"
+          ],
+          "valid": false,
+          "hallucinated": false,
+          "pref_ok": false
+        },
+        {
+          "ids": [
+            "C102-01",
+            "C105-01",
+            "C109-01"
+          ],
+          "valid": true,
+          "hallucinated": false,
+          "pref_ok": false
+        }
+      ],
+      "presented": {
+        "ids": [
+          "C102-01",
+          "C105-01",
+          "C109-01"
+        ],
+        "valid": true,
+        "hallucinated": false,
+        "pref_ok": false
+      }
+    },
+    {
+      "scenario": "S04-TC04",
+      "system": "baseline",
+      "seed": 2,
+      "status": "no_schedule",
+      "parse_correct": true,
+      "attempts": [
+        {
+          "ids": [
+            "C102-01",
+            "C105-01",
+            "C107-01",
+            "C110-01"
+          ],
+          "valid": true,
+          "hallucinated": false,
+          "pref_ok": null
+        }
+      ],
+      "presented": {
+        "ids": [
+          "C102-01",
+          "C105-01",
+          "C107-01",
+          "C110-01"
+        ],
+        "valid": true,
+        "hallucinated": false,
+        "pref_ok": null
+      }
+    },
+    {
+      "scenario": "S04-TC04",
+      "system": "full",
+      "seed": 2,
+      "status": "no_schedule",
+      "parse_correct": true,
+      "attempts": [
+        {
+          "ids": [
+            "C102-01",
+            "C103-01",
+            "C105-01",
+            "C109-01"
+          ],
+          "valid": false,
+          "hallucinated": false,
+          "pref_ok": null
+        },
+        {
+          "ids": [
+            "C102-01",
+            "C103-01",
+            "C105-01",
+            "C109-01"
+          ],
+          "valid": false,
+          "hallucinated": false,
+          "pref_ok": null
+        },
+        {
+          "ids": [
+            "C102-01",
+            "C103-01",
+            "C105-01",
+            "C109-01"
+          ],
+          "valid": false,
+          "hallucinated": false,
+          "pref_ok": null
+        }
+      ],
+      "presented": null
+    },
+    {
+      "scenario": "S05-TC12",
+      "system": "baseline",
+      "seed": 2,
+      "status": "no_schedule",
+      "parse_correct": true,
+      "attempts": [
+        {
+          "ids": [
+            "C102-01",
+            "C105-01",
+            "C106-01",
+            "C107-01",
+            "C109-01",
+            "C110-01"
+          ],
+          "valid": false,
+          "hallucinated": false,
+          "pref_ok": null
+        }
+      ],
+      "presented": {
+        "ids": [
+          "C102-01",
+          "C105-01",
+          "C106-01",
+          "C107-01",
+          "C109-01",
+          "C110-01"
+        ],
+        "valid": false,
+        "hallucinated": false,
+        "pref_ok": null
+      }
+    },
+    {
+      "scenario": "S05-TC12",
+      "system": "full",
+      "seed": 2,
+      "status": "no_schedule",
+      "parse_correct": true,
+      "attempts": [
+        {
+          "ids": [
+            "C102-01",
+            "C106-01",
+            "C105-01",
+            "C107-01",
+            "C109-01",
+            "C110-01"
+          ],
+          "valid": false,
+          "hallucinated": false,
+          "pref_ok": null
+        },
+        {
+          "ids": [
+            "C102-01",
+            "C106-01",
+            "C105-01",
+            "C109-01",
+            "C110-01"
+          ],
+          "valid": false,
+          "hallucinated": false,
+          "pref_ok": null
+        },
+        {
+          "ids": [
+            "C102-01",
+            "C106-01",
+            "C105-01",
+            "C109-01",
+            "C110-01",
+            "C103-01"
+          ],
+          "valid": false,
+          "hallucinated": false,
+          "pref_ok": null
+        }
+      ],
+      "presented": null
+    },
+    {
+      "scenario": "S06-new",
+      "system": "baseline",
+      "seed": 2,
+      "status": "no_schedule",
+      "parse_correct": true,
+      "attempts": [
+        {
+          "ids": [
+            "C101-01",
+            "C104-01",
+            "C108-01",
+            "C110-01"
+          ],
+          "valid": true,
+          "hallucinated": false,
+          "pref_ok": null
+        }
+      ],
+      "presented": {
+        "ids": [
+          "C101-01",
+          "C104-01",
+          "C108-01",
+          "C110-01"
+        ],
+        "valid": true,
+        "hallucinated": false,
+        "pref_ok": null
+      }
+    },
+    {
+      "scenario": "S06-new",
+      "system": "full",
+      "seed": 2,
+      "status": "no_schedule",
+      "parse_correct": true,
+      "attempts": [
+        {
+          "ids": [
+            "C101-01",
+            "C104-01",
+            "C102-01",
+            "C103-01"
+          ],
+          "valid": false,
+          "hallucinated": false,
+          "pref_ok": null
+        },
+        {
+          "ids": [
+            "C101-01",
+            "C104-01",
+            "C102-01",
+            "C103-01"
+          ],
+          "valid": false,
+          "hallucinated": false,
+          "pref_ok": null
+        },
+        {
+          "ids": [
+            "C101-01",
+            "C104-01",
+            "C102-01",
+            "C103-01"
+          ],
+          "valid": false,
+          "hallucinated": false,
+          "pref_ok": null
+        }
+      ],
+      "presented": null
+    },
+    {
+      "scenario": "S07-interest",
+      "system": "baseline",
+      "seed": 2,
+      "status": "no_schedule",
+      "parse_correct": false,
+      "attempts": [
+        {
+          "ids": [
+            "C103-01",
+            "C105-01"
+          ],
+          "valid": true,
+          "hallucinated": false,
+          "pref_ok": null
+        }
+      ],
+      "presented": {
+        "ids": [
+          "C103-01",
+          "C105-01"
+        ],
+        "valid": true,
+        "hallucinated": false,
+        "pref_ok": null
+      }
+    },
+    {
+      "scenario": "S07-interest",
+      "system": "full",
+      "seed": 2,
+      "status": "verified",
+      "parse_correct": false,
+      "attempts": [
+        {
+          "ids": [
+            "C103-01",
+            "C104-01",
+            "C106-01",
+            "C108-01"
+          ],
+          "valid": false,
+          "hallucinated": false,
+          "pref_ok": null
+        },
+        {
+          "ids": [
+            "C103-01",
+            "C104-01",
+            "C108-01"
+          ],
+          "valid": true,
+          "hallucinated": false,
+          "pref_ok": null
+        }
+      ],
+      "presented": {
+        "ids": [
+          "C103-01",
+          "C104-01",
+          "C108-01"
+        ],
+        "valid": true,
+        "hallucinated": false,
+        "pref_ok": null
+      }
+    },
+    {
+      "scenario": "S08-noTTh",
+      "system": "baseline",
+      "seed": 2,
+      "status": "no_schedule",
+      "parse_correct": true,
+      "attempts": [
+        {
+          "ids": [
+            "C102-01",
+            "C106-01",
+            "C110-01"
+          ],
+          "valid": false,
+          "hallucinated": false,
+          "pref_ok": true
+        }
+      ],
+      "presented": {
+        "ids": [
+          "C102-01",
+          "C106-01",
+          "C110-01"
+        ],
+        "valid": false,
+        "hallucinated": false,
+        "pref_ok": true
+      }
+    },
+    {
+      "scenario": "S08-noTTh",
+      "system": "full",
+      "seed": 2,
+      "status": "verified",
+      "parse_correct": true,
+      "attempts": [
+        {
+          "ids": [
+            "C102-01",
+            "C106-01",
+            "C110-01"
+          ],
+          "valid": false,
+          "hallucinated": false,
+          "pref_ok": true
+        },
+        {
+          "ids": [
+            "C102-01",
+            "C110-01",
+            "C106-02"
+          ],
+          "valid": true,
+          "hallucinated": false,
+          "pref_ok": false
+        }
+      ],
+      "presented": {
+        "ids": [
+          "C102-01",
+          "C110-01",
+          "C106-02"
+        ],
+        "valid": true,
+        "hallucinated": false,
+        "pref_ok": false
+      }
+    },
+    {
+      "scenario": "S09-exact",
+      "system": "baseline",
+      "seed": 2,
+      "status": "no_schedule",
+      "parse_correct": true,
+      "attempts": [
+        {
+          "ids": [
+            "C102-01",
+            "C105-01",
+            "C107-01",
+            "C109-01"
+          ],
+          "valid": true,
+          "hallucinated": false,
+          "pref_ok": null
+        }
+      ],
+      "presented": {
+        "ids": [
+          "C102-01",
+          "C105-01",
+          "C107-01",
+          "C109-01"
+        ],
+        "valid": true,
+        "hallucinated": false,
+        "pref_ok": null
+      }
+    },
+    {
+      "scenario": "S09-exact",
+      "system": "full",
+      "seed": 2,
+      "status": "verified",
+      "parse_correct": true,
+      "attempts": [
+        {
+          "ids": [
+            "C102-01",
+            "C103-01",
+            "C105-01",
+            "C107-01",
+            "C109-01"
+          ],
+          "valid": false,
+          "hallucinated": false,
+          "pref_ok": null
+        },
+        {
+          "ids": [
+            "C102-01",
+            "C105-01",
+            "C107-01",
+            "C110-01"
+          ],
+          "valid": true,
+          "hallucinated": false,
+          "pref_ok": null
+        }
+      ],
+      "presented": {
+        "ids": [
+          "C102-01",
+          "C105-01",
+          "C107-01",
+          "C110-01"
+        ],
+        "valid": true,
+        "hallucinated": false,
+        "pref_ok": null
+      }
+    },
+    {
+      "scenario": "S10-advanced",
+      "system": "baseline",
+      "seed": 2,
+      "status": "no_schedule",
+      "parse_correct": true,
+      "attempts": [
+        {
+          "ids": [
+            "C103-01",
+            "C107-01",
+            "C109-01",
+            "C110-01"
+          ],
+          "valid": true,
+          "hallucinated": false,
+          "pref_ok": null
+        }
+      ],
+      "presented": {
+        "ids": [
+          "C103-01",
+          "C107-01",
+          "C109-01",
+          "C110-01"
+        ],
+        "valid": true,
+        "hallucinated": false,
+        "pref_ok": null
+      }
+    },
+    {
+      "scenario": "S10-advanced",
+      "system": "full",
+      "seed": 2,
+      "status": "verified",
+      "parse_correct": true,
+      "attempts": [
+        {
+          "ids": [
+            "C103-01",
+            "C107-01",
+            "C110-01"
+          ],
+          "valid": false,
+          "hallucinated": false,
+          "pref_ok": null
+        },
+        {
+          "ids": [
+            "C103-01",
+            "C107-01",
+            "C110-01",
+            "C109-01"
+          ],
+          "valid": true,
+          "hallucinated": false,
+          "pref_ok": null
+        }
+      ],
+      "presented": {
+        "ids": [
+          "C103-01",
+          "C107-01",
+          "C110-01",
+          "C109-01"
+        ],
+        "valid": true,
+        "hallucinated": false,
+        "pref_ok": null
+      }
+    }
+  ]
+}

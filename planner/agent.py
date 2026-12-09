@@ -136,12 +136,21 @@ def plan(request: str, *, llm, verifier: Verifier, catalog: Catalog,
             return PlanResult(status="verified", schedule=schedule, preferences=prefs, attempts=attempts,
                               message=f"Verified by {result.verifier_name}.")
 
-        # 5. Revise: show the model what it proposed and exactly what was wrong.
-        messages.append({"role": "assistant", "content": f"submit_schedule({raw})"})
+        # 5. Revise: send the verifier's exact violations back to the model.
         problems = "\n- ".join(v.message for v in result.violations)
-        messages.append({"role": "user", "content":
-                         f"Attempt {n} was rejected:\n- {problems}\n"
-                         "Submit a corrected schedule using only the allowed section IDs."})
+        feedback = (f"Attempt {n} was rejected:\n- {problems}\n"
+                    "Submit a corrected schedule using only the allowed section IDs.")
+        if reply.tool_call is not None:
+            # Standard tool-use format: the model's call, then the result of that call.
+            # (Writing the call back as plain text taught the model to answer in text.)
+            call_id = reply.tool_call.id or f"call_{n}"
+            messages.append({"role": "assistant", "content": "", "tool_calls": [{
+                "id": call_id, "type": "function",
+                "function": {"name": reply.tool_call.name, "arguments": reply.tool_call.arguments}}]})
+            messages.append({"role": "tool", "tool_call_id": call_id, "content": feedback})
+        else:
+            messages.append({"role": "assistant", "content": reply.content})
+            messages.append({"role": "user", "content": feedback})
 
     return PlanResult(status="no_schedule", schedule=None, preferences=prefs, attempts=attempts,
                       message=f"No valid schedule found after {max_attempts} attempts.")

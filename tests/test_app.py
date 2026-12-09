@@ -33,3 +33,22 @@ def test_model_missing_message(monkeypatch):
     at = _run_with_error(monkeypatch, exc)
     assert not at.exception
     assert "Model not available" in at.error[0].value
+
+
+def test_catalog_picker_switches_catalog():
+    at = AppTest.from_file(APP, default_timeout=30)
+    at.run()
+    picker = at.sidebar.selectbox[0]
+    assert picker.value.startswith("Practice")
+    assert "10 courses" in " ".join(c.value for c in at.sidebar.caption)
+    picker.select(next(o for o in picker.options if o.startswith("UT ECE"))).run()
+    assert "54 courses" in " ".join(c.value for c in at.sidebar.caption)
+
+
+def test_example_request_follows_catalog():
+    at = AppTest.from_file(APP, default_timeout=30)
+    at.run()
+    assert "Calculus I" in at.text_area[0].value
+    picker = at.sidebar.selectbox[0]
+    picker.select(next(o for o in picker.options if o.startswith("UT ECE"))).run()
+    assert "ECE 306" in at.text_area[0].value

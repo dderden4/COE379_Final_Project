@@ -21,6 +21,13 @@ DEFAULT_MAX_CREDITS = int(_get("DEFAULT_MAX_CREDITS", "17"))
 _ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CATALOG = _get("CATALOG", os.path.join(_ROOT, "data", "synthetic_catalog.json"))
 
+# Catalogs offered in the app's sidebar picker (label -> file). The first is the default.
+CATALOGS = {
+    "Practice catalog (10 courses)": CATALOG,
+    "UT ECE Spring 2027 (Nick's scraper)": os.path.join(_ROOT, "parser", "data", "ut_catalog_spring2027.json"),
+    "Nick's generated sample (20 courses)": os.path.join(_ROOT, "data", "nick_sample_catalog.json"),
+}
+
 # Which verifier the app and eval use: "lean" (Victoria's formal verifier) or "python" (reference stand-in).
 VERIFIER = _get("VERIFIER", "lean")
 LEAN_BINARY = _get("LEAN_BINARY", os.path.join(_ROOT, "formal_methods", ".lake", "build", "bin", "schedule_verifier"))

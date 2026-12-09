@@ -14,12 +14,14 @@ TC15 = ("I have completed Calculus I, Physics I, and Introduction to Programming
 
 st.set_page_config(page_title="AI Course Planner", page_icon="🎓", layout="wide")
 
-catalog = load_catalog()
 verifier = make_verifier()
 llm = LLM()
 
 with st.sidebar:
     st.header("System")
+    catalog_name = st.selectbox("Course catalog", list(config.CATALOGS))
+    catalog = load_catalog(config.CATALOGS[catalog_name])
+    st.caption(f"{len(catalog.courses)} courses, {len(catalog.sections)} sections")
     st.write(f"**Model:** `{config.CHAT_MODEL}`")
     st.write(f"**Embeddings:** `{config.EMBED_MODEL}`")
     st.write(f"**Verifier:** {verifier.name}")
@@ -29,7 +31,15 @@ with st.sidebar:
                    "`cd formal_methods && MACOSX_DEPLOYMENT_TARGET=14.0 lake build`")
 
 st.title("🎓 AI College Course Planner")
-request = st.text_area("Describe what you need this semester", TC15, height=100)
+# A starting request that makes sense for the chosen catalog (the student can edit it).
+EXAMPLES = {
+    "UT ECE Spring 2027 (Nick's scraper)": "I've completed ECE 302, ECE 306, ECE 312 and M 325K. I want 6 to 8 "
+                                           "credit hours and I'm interested in algorithms.",
+    "Nick's generated sample (20 courses)": "I've completed Introduction to Computing and Differential and "
+                                            "Integral Calculus. I want 6 to 10 credit hours.",
+}
+request = st.text_area("Describe what you need this semester", EXAMPLES.get(catalog_name, TC15),
+                       height=100, key=f"request-{catalog_name}")
 
 override = st.checkbox("Override credit range")
 col1, col2 = st.columns(2)

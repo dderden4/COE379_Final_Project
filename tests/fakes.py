@@ -32,4 +32,4 @@ def as_json(obj) -> ChatReply:
 
 def tool(section_ids, rationale="ok") -> ChatReply:
     args = json.dumps({"section_ids": section_ids, "rationale": rationale})
-    return ChatReply(tool_call=ToolCall(name="submit_schedule", arguments=args))
+    return ChatReply(tool_call=ToolCall(id="call_1", name="submit_schedule", arguments=args))
