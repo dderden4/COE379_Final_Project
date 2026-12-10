@@ -87,4 +87,8 @@ README) was drafted with
 plan, drafting the code and tests, and drafting this README and `docs/ai_component.md`.
 Evan Kuo made the design decisions (local Ollama, a fixed Python pipeline instead of a
 free-form agent, section-level scheduling, Streamlit) and reviewed and ran the code.
-Details are in `docs/ai_component.md`. The final report is not AI-written.
+Details are in `docs/ai_component.md`. 
+
+The course catalog processing components (the files under parser/, including the PDF and text parsers, prerequisite mappings, normalization functions, data models, and catalog generation script) was developed with assistance from ChatGPT (GPT-6.2). It was used for design discussions, debugging extraction and formatting issues, and converting natural-language prerequisites into structured logical requirements. Nick made the implementation decisions, reviewed and ran the code, and addressed data quality issues throughout the development of the final UT ECE Spring 2027 course catalog.
+
+The final report is not AI-written.
